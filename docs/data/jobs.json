@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T14:31:34",
+  "generated_at": "2026-12-01T15:01:38",
   "soon_days": 7,
   "counts": {
-    "total": 84,
-    "open": 48,
+    "total": 85,
+    "open": 49,
     "closed": 36,
     "new": 9,
-    "soon": 14,
+    "soon": 15,
     "by_firm": {
       "삼일": 3,
-      "삼정": 6,
+      "삼정": 7,
       "안진": 15,
       "한영": 22,
       "로컬": 35,
@@ -17,12 +17,12 @@
     },
     "by_qualification": {
       "수습CPA": 40,
-      "자격무관": 44
+      "자격무관": 45
     },
     "by_emp_kind": {
       "인턴": 27,
       "정규직": 38,
-      "계약직": 7,
+      "계약직": 8,
       "파트타임": 12
     }
   },
@@ -178,6 +178,25 @@
       "url": "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/DetailInit.hr?jobopen_id=KPMG00000000000000000000001017&receive_div_cd=N",
       "dday": 5,
       "first_seen": "2026-11-16T20:01:37"
+    },
+    {
+      "source": "samjong",
+      "source_label": "삼정KPMG",
+      "firm": "삼정",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "계약직",
+      "status": "open",
+      "is_new": false,
+      "title": "[QRM-RM] 품질관리실 독립성팀 계약직 채용",
+      "company": "삼정KPMG",
+      "deadline": "2026-12-06",
+      "posted_date": "2026-11-20",
+      "location": "",
+      "emp_type": "신입",
+      "url": "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/DetailInit.hr?jobopen_id=KPMG00000000000000000000001025&receive_div_cd=N",
+      "dday": 5,
+      "first_seen": "2026-12-01T15:01:38"
     },
     {
       "source": "hanyoung",

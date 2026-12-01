@@ -1375,7 +1375,8 @@
     "uid": "kicpa_susup:1796120457746",
     "first_seen": "2026-12-01T19:31:25",
     "last_seen": "2026-12-01",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-01"
   },
   "samjong:KPMG00000000000000000000001035": {
     "source": "samjong",
@@ -1393,6 +1394,7 @@
     "uid": "samjong:KPMG00000000000000000000001035",
     "first_seen": "2026-12-01T19:31:25",
     "last_seen": "2026-12-01",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-01"
   }
 }

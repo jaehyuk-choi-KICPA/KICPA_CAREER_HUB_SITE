@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T15:01:38",
+  "generated_at": "2026-12-01T15:31:34",
   "soon_days": 7,
   "counts": {
     "total": 85,
     "open": 49,
     "closed": 36,
-    "new": 9,
+    "new": 8,
     "soon": 15,
     "by_firm": {
       "삼일": 3,
@@ -871,7 +871,7 @@
       "qualification": "수습CPA",
       "emp_kind": "정규직",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "수습회계사채용",
       "company": "함께하는세무회계",
       "deadline": "2026-12-31",

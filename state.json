@@ -1281,7 +1281,8 @@
     "uid": "anjin:5261",
     "first_seen": "2026-12-01T11:31:41",
     "last_seen": "2026-12-01",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-01"
   },
   "hanyoung:136169": {
     "source": "hanyoung",
@@ -1299,6 +1300,7 @@
     "uid": "hanyoung:136169",
     "first_seen": "2026-12-01T11:31:41",
     "last_seen": "2026-12-01",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-01"
   }
 }

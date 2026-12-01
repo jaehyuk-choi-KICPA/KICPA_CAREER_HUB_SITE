@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-01T11:01:39",
+  "generated_at": "2026-12-01T11:31:41",
   "soon_days": 7,
   "counts": {
-    "total": 82,
-    "open": 46,
+    "total": 84,
+    "open": 48,
     "closed": 36,
-    "new": 9,
-    "soon": 13,
+    "new": 11,
+    "soon": 14,
     "by_firm": {
       "삼일": 3,
       "삼정": 6,
-      "안진": 14,
-      "한영": 21,
+      "안진": 15,
+      "한영": 22,
       "로컬": 35,
       "기타": 3
     },
     "by_qualification": {
       "수습CPA": 40,
-      "자격무관": 42
+      "자격무관": 44
     },
     "by_emp_kind": {
       "인턴": 27,
-      "정규직": 37,
-      "계약직": 6,
+      "정규직": 38,
+      "계약직": 7,
       "파트타임": 12
     }
   },
@@ -216,6 +216,25 @@
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135779",
       "dday": 5,
       "first_seen": "2026-11-26T17:02:05"
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "계약직",
+      "status": "open",
+      "is_new": true,
+      "title": "감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력]",
+      "company": "EY한영",
+      "deadline": "2026-12-06",
+      "posted_date": "2026-12-01",
+      "location": "",
+      "emp_type": "신입/경력",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169",
+      "dday": 5,
+      "first_seen": "2026-12-01T11:31:41"
     },
     {
       "source": "kicpa_susup",
@@ -558,6 +577,25 @@
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5251",
       "dday": 22,
       "first_seen": "2026-11-19T16:06:33"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "택스",
+      "qualification": "자격무관",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": true,
+      "title": "세무자문부문 국제조세그룹 신입 및 경력직 채용",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-24",
+      "posted_date": "2026-12-01",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5261",
+      "dday": 23,
+      "first_seen": "2026-12-01T11:31:41"
     },
     {
       "source": "kicpa_susup",

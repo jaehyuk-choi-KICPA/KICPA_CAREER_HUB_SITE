@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T17:31:28",
+  "generated_at": "2026-12-02T18:02:23",
   "soon_days": 7,
   "counts": {
     "total": 90,
     "open": 57,
     "closed": 33,
-    "new": 9,
+    "new": 8,
     "soon": 21,
     "by_firm": {
       "삼일": 3,
@@ -396,7 +396,7 @@
       "qualification": "자격무관",
       "emp_kind": "정규직",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "세무부문 통합세무팀",
       "company": "EY한영",
       "deadline": "2026-12-08",

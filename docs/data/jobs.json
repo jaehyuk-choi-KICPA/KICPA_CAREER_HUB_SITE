@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-02T17:01:44",
+  "generated_at": "2026-12-02T17:31:28",
   "soon_days": 7,
   "counts": {
-    "total": 89,
-    "open": 55,
-    "closed": 34,
-    "new": 7,
-    "soon": 19,
+    "total": 90,
+    "open": 57,
+    "closed": 33,
+    "new": 9,
+    "soon": 21,
     "by_firm": {
       "삼일": 3,
       "삼정": 8,
       "안진": 16,
       "한영": 23,
-      "로컬": 36,
+      "로컬": 37,
       "기타": 3
     },
     "by_qualification": {
-      "수습CPA": 42,
+      "수습CPA": 43,
       "자격무관": 47
     },
     "by_emp_kind": {
       "인턴": 28,
       "정규직": 39,
       "계약직": 8,
-      "파트타임": 14
+      "파트타임": 15
     }
   },
   "postings": [
@@ -85,6 +85,25 @@
       "first_seen": "2026-11-27T14:31:22"
     },
     {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": true,
+      "title": "EY-Parthenon Strategy팀 신입/경력직 채용",
+      "company": "EY한영",
+      "deadline": "2026-12-03",
+      "posted_date": "2026-12-02",
+      "location": "",
+      "emp_type": "신입/경력",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/121761",
+      "dday": 1,
+      "first_seen": "2026-12-02T17:31:28"
+    },
+    {
       "source": "kicpa_cpa",
       "source_label": "구인(CPA)",
       "firm": "로컬",
@@ -140,6 +159,25 @@
       "url": "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/DetailInit.hr?jobopen_id=KPMG00000000000000000000001035&receive_div_cd=N",
       "dday": 2,
       "first_seen": "2026-12-01T19:31:25"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[동성회계법인] 신입(수습)회계사 채용 공고",
+      "company": "동성회계법인",
+      "deadline": "2026-12-04",
+      "posted_date": "2026-12-02",
+      "location": "서울 서초구",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796199524417",
+      "dday": 2,
+      "first_seen": "2026-12-02T17:31:28"
     },
     {
       "source": "samjong",
@@ -1450,25 +1488,6 @@
       "emp_type": "인턴",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131812",
       "dday": -9,
-      "first_seen": ""
-    },
-    {
-      "source": "hanyoung",
-      "source_label": "EY한영",
-      "firm": "한영",
-      "field": "기타",
-      "qualification": "자격무관",
-      "emp_kind": "정규직",
-      "status": "closed",
-      "is_new": false,
-      "title": "EY-Parthenon Strategy팀 신입/경력직 채용",
-      "company": "EY한영",
-      "deadline": "2026-11-26",
-      "posted_date": "2026-07-10",
-      "location": "",
-      "emp_type": "신입/경력",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/121761",
-      "dday": -6,
       "first_seen": ""
     },
     {

@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-02T14:01:34",
+  "generated_at": "2026-12-02T14:31:41",
   "soon_days": 7,
   "counts": {
-    "total": 88,
-    "open": 54,
+    "total": 89,
+    "open": 55,
     "closed": 34,
-    "new": 6,
-    "soon": 18,
+    "new": 8,
+    "soon": 19,
     "by_firm": {
       "삼일": 3,
       "삼정": 8,
-      "안진": 15,
+      "안진": 16,
       "한영": 23,
       "로컬": 36,
       "기타": 3
     },
     "by_qualification": {
-      "수습CPA": 41,
+      "수습CPA": 42,
       "자격무관": 47
     },
     "by_emp_kind": {
       "인턴": 28,
       "정규직": 39,
       "계약직": 8,
-      "파트타임": 13
+      "파트타임": 14
     }
   },
   "postings": [
@@ -45,25 +45,6 @@
       "url": "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/DetailInit.hr?jobopen_id=KPMG00000000000000000000001026&receive_div_cd=N",
       "dday": 0,
       "first_seen": "2026-11-23T13:31:46"
-    },
-    {
-      "source": "hanyoung",
-      "source_label": "EY한영",
-      "firm": "한영",
-      "field": "감사",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "open",
-      "is_new": false,
-      "title": "감사부문 포렌식팀 인턴(전환형)",
-      "company": "EY한영",
-      "deadline": "2026-12-02",
-      "posted_date": "2026-11-24",
-      "location": "",
-      "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131142",
-      "dday": 0,
-      "first_seen": "2026-11-24T14:31:27"
     },
     {
       "source": "hanyoung",
@@ -259,25 +240,6 @@
       "source": "hanyoung",
       "source_label": "EY한영",
       "firm": "한영",
-      "field": "감사",
-      "qualification": "자격무관",
-      "emp_kind": "계약직",
-      "status": "open",
-      "is_new": false,
-      "title": "감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력]",
-      "company": "EY한영",
-      "deadline": "2026-12-06",
-      "posted_date": "2026-12-01",
-      "location": "",
-      "emp_type": "신입/경력",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169",
-      "dday": 4,
-      "first_seen": "2026-12-01T11:31:41"
-    },
-    {
-      "source": "hanyoung",
-      "source_label": "EY한영",
-      "firm": "한영",
       "field": "딜",
       "qualification": "자격무관",
       "emp_kind": "인턴",
@@ -292,6 +254,25 @@
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136227",
       "dday": 4,
       "first_seen": "2026-12-01T16:31:31"
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "계약직",
+      "status": "open",
+      "is_new": false,
+      "title": "감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력]",
+      "company": "EY한영",
+      "deadline": "2026-12-06",
+      "posted_date": "2026-12-01",
+      "location": "",
+      "emp_type": "신입/경력",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169",
+      "dday": 4,
+      "first_seen": "2026-12-01T11:31:41"
     },
     {
       "source": "kicpa_susup",
@@ -332,6 +313,25 @@
       "first_seen": "2026-11-30T16:31:47"
     },
     {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "회계감사부문 Part-time 회계사 채용",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-07",
+      "posted_date": "2026-12-02",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5263",
+      "dday": 5,
+      "first_seen": "2026-12-02T14:31:41"
+    },
+    {
       "source": "hanyoung",
       "source_label": "EY한영",
       "firm": "한영",
@@ -368,6 +368,25 @@
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/130610",
       "dday": 6,
       "first_seen": "2026-12-01T17:31:31"
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": true,
+      "title": "감사부문 포렌식팀 인턴(전환형)",
+      "company": "EY한영",
+      "deadline": "2026-12-09",
+      "posted_date": "2026-12-02",
+      "location": "",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131142",
+      "dday": 7,
+      "first_seen": "2026-12-02T14:31:41"
     },
     {
       "source": "kicpa_cpa",

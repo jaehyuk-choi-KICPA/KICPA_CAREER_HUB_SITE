@@ -1,94 +1,22 @@
 {
-  "generated_at": "2026-12-03T23:32:24",
+  "generated_at": "2026-12-04T00:01:41",
   "items": [
     {
-      "source": "gnews_세무",
-      "source_label": "잡포스트",
-      "title": "신세계 G마켓, 서울국세청 조사1국 세무조사 착수…성수동 승부수 파장 촉각",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HbWRRQWctX3Nza2xxUTBPX2N1ZUVVQXNsLU9ueVc3UjBPbFNrWEptc3NyMW9WVk1wTGwxQzR3V0QwVC1wVHM2WXRQeE42MXgtSVM0cUJTbHp1RmhMUC1rOHVZaUlKV3RibHppNWJn0gFyQVVfeXFMTnhxMGNDbXdkQWY3dUV5TEY4T3UxX24zenJBLURaRXpHZno5d2xkckFUVzNXdl92X1oxcnBPNzdtQXVOOWEtblV3SU9fbEh0c2VpN05xRzQ1UGJySi1kemVrc2U3RHJSbWRYSXcxNUYxaHhB?oc=5",
-      "published": "2026-12-03",
-      "published_at": "2026-12-03T12:21:38",
-      "summary": "",
-      "category": "세무"
-    },
-    {
-      "source": "gnews_세무",
-      "source_label": "국제i저널",
-      "title": "경상남도, 지방세 세무조사에 생성형 AI 활용",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wdXRsbzlmelhLVWN6TTdxeVhFdHFHOW5YdkFwbmpua3RHV3p2SGV3LV9pZUhCNThPMjQ3QkVfRmtxZTBwM3FPaFJTZ0ZnbUZTUGo1MFNpVFVtaHhNT0JTZ0VEVE50bkE?oc=5",
-      "published": "2026-12-03",
-      "published_at": "2026-12-03T11:21:33",
-      "summary": "",
-      "category": "세무",
-      "dupes": [
-        {
-          "title": "경남도, 지방세 세무조사에 AI 도입…조사기법 고도화 추진",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zYlZPWS1lamJWUk9COHZqWVZ5bGFNNENtWnJhazdkcnZHV2NDQzI4TTVMVWhzTkk0b0pYMnJIVkRGWUZEMEJBb1RmakNiaDRaUjVfMDBWTjVEWmtERmVoUGFadFRjemRHZHNaQ1psTGYtQQ?oc=5",
-          "source_label": "웹이코노미",
-          "published": "2026-12-03"
-        },
-        {
-          "title": "경남도, 지방세 세무조사에 AI 활용... 조사기법 고도화",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xcl9pWHQ1YkhCeEtaaXVHb3J4MTJlUk5NdzFzcWp5MHlfdHRMd3lJMHlYVWFST2JhQ0JiN0I1c01LaXFCU19hVTNKQTFaN0dJclRIdl9CbmhvUUNw?oc=5",
-          "source_label": "누리일보",
-          "published": "2026-12-03"
-        },
-        {
-          "title": "경상남도, 지방세 세무조사에 인공지능 도입…조사 정확성·효율성 높인다",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10WEpFSWJGb2daemVXOTFLVmN4RWNuMDU2WGY0dFlYSGNQVDQ5dlFBNXpMMTJkSE9RU3pwRUE3ME9KOEwzMGd2R2lBbmVTTXdKeXltT09VWWpJZkFqYktVc21Fazdnb3g1d2dJT1IzVGhjMk0?oc=5",
-          "source_label": "코리아이글뉴스",
-          "published": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "source": "gnews_세무",
-      "source_label": "일요신문",
-      "title": "[단독] DL 이해욱, 실적 악화 속 거액 성과급 수령하다 법인세 토해냈다",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uSC1JTmpLVDdOcmN3R2cxMVN1VEhEeVFKSE5BYVlYN3VIYmNGOEtRdUFwZ1BRY1VBYWtnNDMxeUNpbE9ORTRRRHd0Q3BGMXA1YVVHTUtTVDkydUNXdk1zbEpBbTQtUQ?oc=5",
-      "published": "2026-12-03",
-      "published_at": "2026-12-03T08:04:17",
-      "summary": "",
-      "category": "세무"
-    },
-    {
       "source": "gnews_감사_2",
-      "source_label": "뉴스필드",
-      "title": "고려아연 출자 펀드 250억 투자 앞서 최윤범 회장·현직 증선위원 개인투자 의혹",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNTkdmZ0x1dE50TndQX1NWWHlCT1Y4aHdMRWVUNnFMVU9NTjdRcHZmcXd3ZHNCWkp3aDJudmpkeF9PMlFuWmYwYVlxSVFhRXk1RldmVWxUNGlWU2taempOQ2hNZFlPcUsybWk3TE5KMlZQMnBhVjhqODVaX2ZKdWRBT3NzNVBXVkJudkRRXzBIemFRZngxRzNXYUhRVk9uVTNhSXdERnVfZmc0UWRFZFZwSnNZNEpBRWJ4TmIxa0llb0hxdkppTGVoZlo2bDVZYlFkU3U4ZDB3THB5eHNhenloNzhfb1Z4RlhvWmJJUDJHNy1tTUtud1I1QUw1c2VYSVBKN3E3UnFTeWd6UllDY2pCNGVRdml3NlFzcGVVRmRodzlDTVk4aGx4TkFUZWNUZ1NxMnl4VTFMZDgzVlRWRmQteg?oc=5",
+      "source_label": "머니투데이",
+      "title": "\"PRS는 대출\" 금융당국, 회계처리 기준 손본다...기업은 자금조달 '비상'",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUSmhWQWNlYi05cTZQSW1maE5WaXVMcW1FaEJheGxWYW9YMkN5dVRnWmQ5Y0RwLUdlZDZ5QzRJSHZCVGRTQWhidzE5VnpLT1VoUHZmdXNUWUlycTJ6Q1JtY3B2R0RhQjg50gFuQVVfeXFMTkg2anExMnltRDNqdDJuZnNveGxzM0FTUW5UYkdNZG53YVV4ZFdaSGtMcHQwUzE4M25fQXBTTjFJYVRfYnNpODM0NThBS3RrampVUWVQS2RfZHR2YWhZN0pyT2RTRlpOX2JQTFg5Y0E?oc=5",
       "published": "2026-12-03",
-      "published_at": "2026-12-03T07:58:12",
+      "published_at": "2026-12-03T14:58:12",
       "summary": "",
       "category": "감사",
       "dupes": [
         {
-          "title": "[단독] 논란의 고려아연 투자 엔터사, 현직 증선위원도 초기 주주였다",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wM2J3b3Ftb1MyR3l6a3R0b2Vkc1BXVlRPdHprZ1d3cko1aXVSU09feTBGRFJHNXN1YjROWi1ycmxTX1pxa2c2MXJ0Q1U3MDhKRERtNGxBSF9Udw?oc=5",
-          "source_label": "한국경제",
-          "published": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "source": "gnews_세무",
-      "source_label": "파이낸셜뉴스",
-      "title": "지방교부세 보강 이어 법인세 지방이양까지..재정분권 논의 본격화",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sRl9idU82TXhBRG9qcXdNdDduQ1A0QjFoTUpOV0I4a2lVZ3NXZTF2TWN3RDlMZzNIa01oekVXQXV2bHF6M1hxaGc4UXY1M0tyTlFvVlAtSjBRUQ?oc=5",
-      "published": "2026-12-03",
-      "published_at": "2026-12-03T07:52:02",
-      "summary": "",
-      "category": "세무"
-    },
-    {
-      "source": "gnews_감사",
-      "source_label": "공감신문",
-      "title": "금감원 \"PRS 위험 양도자에 남으면 대출채권 인식\"·회계기준 제시",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mWTRKNGh4TFJPdGQ3bE5XOFNOeDZHUDlsU1ppUTl3aFJhLVN6RVo2WHZNUWFOb29Oc1U2eFJEMS1DWnBZZHY0bU84dG5wa2lNSHNBMHA3VHZBVUFxeEFuUzV4SnhiSU1w?oc=5",
-      "published": "2026-12-03",
-      "published_at": "2026-12-03T07:15:47",
-      "summary": "",
-      "category": "감사",
-      "dupes": [
+          "title": "금감원 \"PRS 위험 양도자에 남으면 대출채권 인식\"·회계기준 제시",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mWTRKNGh4TFJPdGQ3bE5XOFNOeDZHUDlsU1ppUTl3aFJhLVN6RVo2WHZNUWFOb29Oc1U2eFJEMS1DWnBZZHY0bU84dG5wa2lNSHNBMHA3VHZBVUFxeEFuUzV4SnhiSU1w?oc=5",
+          "source_label": "공감신문",
+          "published": "2026-12-03"
+        },
         {
           "title": "금감원 \"PRS 위험·보상 양도자에 남으면 대출채권 분류\"",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96YVhtd3VFRE41OEZBTnc1OU90THF1UU53OWtPUjEzbkVIWk5PWTJ6TzZTdUZBZ0dSR1BhN1E2ZFJ2YXZ3Qm1uN1pFSHlINFN0X3lfa0p4MFRhSDFpdGptTFdXamRjR1lUM29tbzhn?oc=5",
@@ -195,6 +123,12 @@
           "title": "금감원, 18일 회계현안 설명회…중점 점검사항·감독 방향 안내",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2dkFZX2hweEQzN1RfenJlVEY3Y2RJVVZ6R3N0RjVMOThOMm1VcjVDMEg4bl9JLUJCdXF4c2l2SldlR2E3bXNSZDNGQmdnbVFoVXNJamtnWjR2WGl1MXJneW53NA?oc=5",
           "source_label": "뉴스1",
+          "published": "2026-12-02"
+        },
+        {
+          "title": "금감원, 위험 남긴 PRS 계약 양수자 '대출채권' 회계처리 기준 제시",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZQ0FlVzQ1dG1nZG1oT1dRdktVc0RpOHNpcC1JWmU2UEFMQnZNVzlBc0FCTWgtY2tJM19HbEdhMy1lNmRuWkl4UjBLS1FpSkNQdm8zc19mV3VOVGVQTEJHNFRvajc?oc=5",
+          "source_label": "Dosya Haber",
           "published": "2026-12-02"
         },
         {
@@ -318,12 +252,6 @@
           "published": "2026-12-01"
         },
         {
-          "title": "\"PRS는 대출\" 금융당국, 회계처리 기준 손본다...기업은 자금조달 '비상'",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUSmhWQWNlYi05cTZQSW1maE5WaXVMcW1FaEJheGxWYW9YMkN5dVRnWmQ5Y0RwLUdlZDZ5QzRJSHZCVGRTQWhidzE5VnpLT1VoUHZmdXNUWUlycTJ6Q1JtY3B2R0RhQjg50gFuQVVfeXFMTkg2anExMnltRDNqdDJuZnNveGxzM0FTUW5UYkdNZG53YVV4ZFdaSGtMcHQwUzE4M25fQXBTTjFJYVRfYnNpODM0NThBS3RrampVUWVQS2RfZHR2YWhZN0pyT2RTRlpOX2JQTFg5Y0E?oc=5",
-          "source_label": "머니투데이",
-          "published": "2026-12-01"
-        },
-        {
           "title": "“횡령 방지 내부통제 공시 확대”…금감원, 기업 회계관리 강화",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGb3dXNEhpWWRwYVA0eV9yeVBuODZHNVhKY2Q1TVQ3TUlYdUpfNGhqdV9yLVpuYjh1U0ZqUlZycWlTZF80V1h5aXhITWt2enRPQVNLNkdWUmFsVGVfX0JMR3JTcmc?oc=5",
           "source_label": "디지털데일리",
@@ -432,12 +360,6 @@
           "published": "2026-12-01"
         },
         {
-          "title": "내부회계 대상 기업, 횡령 방지책·점검 결과 공시해야",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rcjBXbE1QWFFLTHR3c2l2S183UXNSUjA3Q0lqaU1USlozMlpzeDd6TjhMM3YybjJrWmF0MW5UenZTRmhBRXI0d0xhc0M1SFB4OFHSAVNBVV95cUxPWjg5OEZNWmZ0UUJIUU5PZE9lYnB6WXlncUNXbWszeWtxSjl3cXBib3RlYjJ1cHBqaU92WmxYUDdpTndhWFVRMWctOEIybXhYSl9zSQ?oc=5",
-          "source_label": "서울경제",
-          "published": "2026-12-01"
-        },
-        {
           "title": "금융감독원이 회계심사에서 회계감리로 전환한 사건을 무혐의 종결로 이끌어낸 사례",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZRFdYcmtFb3ZBcVo4Ykh1QTdwOEpVNTUwUmVURUVPMkNsenJzUWJMeGdFVWFWWDVNdURvbDNJWk91elBXWjFXTWkyYzFKTXF2VEhURHV3?oc=5",
           "source_label": "법무법인 세종",
@@ -507,6 +429,76 @@
     },
     {
       "source": "gnews_세무",
+      "source_label": "잡포스트",
+      "title": "신세계 G마켓, 서울국세청 조사1국 세무조사 착수…성수동 승부수 파장 촉각",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HbWRRQWctX3Nza2xxUTBPX2N1ZUVVQXNsLU9ueVc3UjBPbFNrWEptc3NyMW9WVk1wTGwxQzR3V0QwVC1wVHM2WXRQeE42MXgtSVM0cUJTbHp1RmhMUC1rOHVZaUlKV3RibHppNWJn0gFyQVVfeXFMTnhxMGNDbXdkQWY3dUV5TEY4T3UxX24zenJBLURaRXpHZno5d2xkckFUVzNXdl92X1oxcnBPNzdtQXVOOWEtblV3SU9fbEh0c2VpN05xRzQ1UGJySi1kemVrc2U3RHJSbWRYSXcxNUYxaHhB?oc=5",
+      "published": "2026-12-03",
+      "published_at": "2026-12-03T12:21:38",
+      "summary": "",
+      "category": "세무"
+    },
+    {
+      "source": "gnews_세무",
+      "source_label": "국제i저널",
+      "title": "경상남도, 지방세 세무조사에 생성형 AI 활용",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wdXRsbzlmelhLVWN6TTdxeVhFdHFHOW5YdkFwbmpua3RHV3p2SGV3LV9pZUhCNThPMjQ3QkVfRmtxZTBwM3FPaFJTZ0ZnbUZTUGo1MFNpVFVtaHhNT0JTZ0VEVE50bkE?oc=5",
+      "published": "2026-12-03",
+      "published_at": "2026-12-03T11:21:33",
+      "summary": "",
+      "category": "세무",
+      "dupes": [
+        {
+          "title": "경남도, 지방세 세무조사에 AI 도입…조사기법 고도화 추진",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zYlZPWS1lamJWUk9COHZqWVZ5bGFNNENtWnJhazdkcnZHV2NDQzI4TTVMVWhzTkk0b0pYMnJIVkRGWUZEMEJBb1RmakNiaDRaUjVfMDBWTjVEWmtERmVoUGFadFRjemRHZHNaQ1psTGYtQQ?oc=5",
+          "source_label": "웹이코노미",
+          "published": "2026-12-03"
+        },
+        {
+          "title": "경남도, 지방세 세무조사에 AI 활용... 조사기법 고도화",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xcl9pWHQ1YkhCeEtaaXVHb3J4MTJlUk5NdzFzcWp5MHlfdHRMd3lJMHlYVWFST2JhQ0JiN0I1c01LaXFCU19hVTNKQTFaN0dJclRIdl9CbmhvUUNw?oc=5",
+          "source_label": "누리일보",
+          "published": "2026-12-03"
+        },
+        {
+          "title": "경상남도, 지방세 세무조사에 인공지능 도입…조사 정확성·효율성 높인다",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10WEpFSWJGb2daemVXOTFLVmN4RWNuMDU2WGY0dFlYSGNQVDQ5dlFBNXpMMTJkSE9RU3pwRUE3ME9KOEwzMGd2R2lBbmVTTXdKeXltT09VWWpJZkFqYktVc21Fazdnb3g1d2dJT1IzVGhjMk0?oc=5",
+          "source_label": "코리아이글뉴스",
+          "published": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "source": "gnews_세무",
+      "source_label": "일요신문",
+      "title": "[단독] DL 이해욱, 실적 악화 속 거액 성과급 수령하다 법인세 토해냈다",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uSC1JTmpLVDdOcmN3R2cxMVN1VEhEeVFKSE5BYVlYN3VIYmNGOEtRdUFwZ1BRY1VBYWtnNDMxeUNpbE9ORTRRRHd0Q3BGMXA1YVVHTUtTVDkydUNXdk1zbEpBbTQtUQ?oc=5",
+      "published": "2026-12-03",
+      "published_at": "2026-12-03T08:04:17",
+      "summary": "",
+      "category": "세무"
+    },
+    {
+      "source": "gnews_감사_2",
+      "source_label": "뉴스필드",
+      "title": "고려아연 출자 펀드 250억 투자 앞서 최윤범 회장·현직 증선위원 개인투자 의혹",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNTkdmZ0x1dE50TndQX1NWWHlCT1Y4aHdMRWVUNnFMVU9NTjdRcHZmcXd3ZHNCWkp3aDJudmpkeF9PMlFuWmYwYVlxSVFhRXk1RldmVWxUNGlWU2taempOQ2hNZFlPcUsybWk3TE5KMlZQMnBhVjhqODVaX2ZKdWRBT3NzNVBXVkJudkRRXzBIemFRZngxRzNXYUhRVk9uVTNhSXdERnVfZmc0UWRFZFZwSnNZNEpBRWJ4TmIxa0llb0hxdkppTGVoZlo2bDVZYlFkU3U4ZDB3THB5eHNhenloNzhfb1Z4RlhvWmJJUDJHNy1tTUtud1I1QUw1c2VYSVBKN3E3UnFTeWd6UllDY2pCNGVRdml3NlFzcGVVRmRodzlDTVk4aGx4TkFUZWNUZ1NxMnl4VTFMZDgzVlRWRmQteg?oc=5",
+      "published": "2026-12-03",
+      "published_at": "2026-12-03T07:58:12",
+      "summary": "",
+      "category": "감사"
+    },
+    {
+      "source": "gnews_세무",
+      "source_label": "파이낸셜뉴스",
+      "title": "지방교부세 보강 이어 법인세 지방이양까지..재정분권 논의 본격화",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sRl9idU82TXhBRG9qcXdNdDduQ1A0QjFoTUpOV0I4a2lVZ3NXZTF2TWN3RDlMZzNIa01oekVXQXV2bHF6M1hxaGc4UXY1M0tyTlFvVlAtSjBRUQ?oc=5",
+      "published": "2026-12-03",
+      "published_at": "2026-12-03T07:52:02",
+      "summary": "",
+      "category": "세무"
+    },
+    {
+      "source": "gnews_세무",
       "source_label": "한국세정신문",
       "title": "부동산·법·회계·세무 전문가 4인 '지역주택조합 세무실무' 펴내",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSUWdwcEZQNEdsYm94VXhXWHFVZVptaWUwVGZpM09ZdFJpQXpTTFBpZ1Eta1VwZ2trRjJnN1ZHdVFHMnFhbkV2ZVZUWnB2dFQ5SjlubEdvRVQzMndyRWhv?oc=5",
@@ -528,7 +520,7 @@
     {
       "source": "gnews_세무",
       "source_label": "서울경제",
-      "title": "환율·세법 바뀌자 세수도 조정…내년 2200억 줄어",
+      "title": "환율 하락·세법 개정에...내년 국세수입 2200억↓",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8ya19fOTNSLUYxN0JkcnF0TkJFTjUtU2VpS3pmREMzYlotOEFFQTY5NS1lY1VTanlCVng1MkpyT2xVa1dqNVVWZ2hNQ0xDY2d2UGfSAVNBVV95cUxORUlvRU1CQm5VWjJOU3h0UW9PTGZYOE9EWHRGSVprZGdhOU5qTDMxNkhfWFFWczlfcmhYYlpRY194LW43WGdDTnB4bTlvY1ByMjhLNA?oc=5",
       "published": "2026-12-03",
       "published_at": "2026-12-03T06:17:10",
@@ -902,6 +894,16 @@
       ]
     },
     {
+      "source": "gnews_감사",
+      "source_label": "아시아투데이",
+      "title": "밀양시, 내년 예산 ‘일반회계’ 기준 1조원 시대 개막",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02S0pLVk1XNmQxZkt1M2lsRngtMWZFaFJxQmEtdmdPUWFWOEt0c01jdDVzZGdWNDQ0dlphdDlxOHlMa3MtOEIwcFlsa0c5c1d5eWxEeU9sVDBuaDBMcTZMQVpONlk4ZlF4NVd1RWVB?oc=5",
+      "published": "2026-12-01",
+      "published_at": "2026-12-01T01:46:36",
+      "summary": "",
+      "category": "감사"
+    },
+    {
       "source": "gnews_세무",
       "source_label": "세정일보",
       "title": "[부가가치세법] 정부안 대비 주요 수정내용 상세본",
@@ -932,24 +934,6 @@
       "category": "세무"
     },
     {
-      "source": "gnews_감사_2",
-      "source_label": "서울경제",
-      "title": "감사보수 50% 늘었지만 투자자 보호 개선은 불투명",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40X0VwNllIXzB0aHBRNUtyNEhOc244SjJrMnBYVnpoSGp2ODJNSWxpdXQ3aUc0b195Z0xORDZKeHdWcHdTaDRxN3VSZ1BfbTdvYVHSAVNBVV95cUxOS3EtdmZTY1Q0RjY1ZWg1OWJBVGdNaG5UVHo3dFkxVS1QV256R1EyNk1zZm5NWC16V2pVaVlUeWtMdHIzRGx4LW1EZ0xxXzZ5OFJYbw?oc=5",
-      "published": "2026-11-30",
-      "published_at": "2026-11-30T09:16:05",
-      "summary": "",
-      "category": "감사",
-      "dupes": [
-        {
-          "title": "\"주기적 감사인 지정제, 투자자 보호 효과 확인 안돼…개선 필요\"",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Qb0dud1VSVjk2Qmo5bHFGQkZ2cEtiYjVuWHRtMmQ0dnJVWV9ZM2lRRDJ0UjBjX2hEazRUbWpwR3VobTd0OUtjcHFuNlpFbDRpUzFWNkdCaGtsTEHSAWBBVV95cUxPenQ4cUI4aXdpYzBkdEZWT1Bra3pua3pHaDJfdTQ4Y0dYQU5BNDhlRFZXSnB5emU1UlVRbmdzOF82SlFlTkRRanVWMTJNbjFNeWtucS1xeXJqZ2EzZGNqMFU?oc=5",
-          "source_label": "연합뉴스",
-          "published": "2026-11-30"
-        }
-      ]
-    },
-    {
       "source": "gnews_세무",
       "source_label": "세정일보",
       "title": "“고정사업장 없는 빅테크 과세권 확보가 관건”…국제조세 공정성 해법은?",
@@ -970,16 +954,6 @@
       "category": "세무"
     },
     {
-      "source": "gnews_감사_2",
-      "source_label": "서울경제",
-      "title": "LG화학, 새 감사인에 한영회계법인 낙점 [시그널]",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MdFcyd2ZnTGRxWkhheW02OVR3YTBrbmRPWXM0cDVfWW5adnB1WHMzekI0NUdWVVdtSGlSdFU0cU5iZk9fRm8xa2pXaTI4SC1FdkRUMHFuMA?oc=5",
-      "published": "2026-11-30",
-      "published_at": "2026-11-30T05:37:26",
-      "summary": "",
-      "category": "감사"
-    },
-    {
       "source": "gnews_세무",
       "source_label": "대한경제",
       "title": "“파느니 물려준다”…10월 상속증여세 54% 폭증",
@@ -988,6 +962,16 @@
       "published_at": "2026-11-30T04:59:41",
       "summary": "",
       "category": "세무"
+    },
+    {
+      "source": "gnews_감사_2",
+      "source_label": "연합뉴스",
+      "title": "\"주기적 감사인 지정제, 투자자 보호 효과 확인 안돼…개선 필요\"",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96dDhxQjhpd2ljMGR0RlZPUGtrem5rekdoMl91NDhjR1hBTkE0OGVEVldKcHl6ZTVSVVFuZ3M4XzZKUWVORFFqdVYxMk1uMU15a25xLXF5cmpnYTNkY2owVdIBYEFVX3lxTE96dDhxQjhpd2ljMGR0RlZPUGtrem5rekdoMl91NDhjR1hBTkE0OGVEVldKcHl6ZTVSVVFuZ3M4XzZKUWVORFFqdVYxMk1uMU15a25xLXF5cmpnYTNkY2owVQ?oc=5",
+      "published": "2026-11-30",
+      "published_at": "2026-11-30T02:53:05",
+      "summary": "",
+      "category": "감사"
     },
     {
       "source": "gnews_세무",
@@ -1001,41 +985,11 @@
     },
     {
       "source": "gnews_감사_2",
-      "source_label": "마켓인",
+      "source_label": "이데일리",
       "title": "주기적 지정감사제 원점 재검토 앞두고…금융위, 저가 수임 감리 착수",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XczBPVmRMWjU2cXVLVnRXMEFiUVNTTzltbnQ1Y3FrU1VwcjBtRnZ4VXBYYnlHRnFFU1pkMWhoNWgyenBpYmJDdHBBSFlTdmJrUTk3bk13QWtHM203cV93TC1qbXJqS2o1QV92Xzk2TGg2V1k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNmx3OWxDUzIyRjlxbUo4SE12UHFhb2htWjJaQkw3SHJoS3EyZXFIU3BQRXZGTlB1a1RMcndRRWpDRENRUGJnYkxtcDdGZTMwWGxGV2ZfN3NRYmd1LUFBQllhdXdtUFoxaFlZYTVvb2pRMVRPemlLcV9PU2luSEl6aA?oc=5",
       "published": "2026-11-29",
       "published_at": "2026-11-29T21:00:02",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "디지털투데이",
-      "title": "휴림로봇, 회계처리기준 위반 항소심 무죄 판결에 검찰 상고장 제출",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUQnU5NXltRk1KMEFvVGxsdVd0blR3ZWRuRnlKZTB1STVoeFJ3aGhUSGhnMTI5R2JYZjVWVC1oUkxnZF9XdDEwTVE3Q0c0Y0lYNVR6R0ZaTkF4anc2OWFRWER0WG5lTUNocFZrYVRSdVZWb0F0ckhyRnk0dw?oc=5",
-      "published": "2026-11-27",
-      "published_at": "2026-11-27T13:14:04",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "CPA뉴스",
-      "title": "[재무제표 수다떨기] 중소기업 결산 부담 덜어주는 '회계처리 특례' 핵심 정리",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKelZUejQ5TnZobWNMcmZGbWZ3YU1Yd2toSHI1VDUtanM1aW9pWjY5YU1QZFo3amNMZzk3Sk1PTlNDYWx4MWo5cWJwbFgzYjFmS05mNGZtM2pJVTJzdXVNRThfbzR0c1Jh?oc=5",
-      "published": "2026-11-27",
-      "published_at": "2026-11-27T00:00:00",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "딜사이트",
-      "title": "금감원은 놓치고 증선위는 깎아주고…한투증권 제재 잣대 도마",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9scm9jdnM5OXlWUFkxQV9DMGVIem1xSWZmaFM1c0pDaUJPTUM0ZXBwU2FwdWx4NFRhNjNLUmlfb244dTVvY3VURDJYTEZ5SXc?oc=5",
-      "published": "2026-11-26",
-      "published_at": "2026-11-26T23:27:09",
       "summary": "",
       "category": "감사"
     },
@@ -1060,118 +1014,18 @@
       "category": "감사",
       "dupes": [
         {
-          "title": "증선위 '시장 교란' 전 한경 기자들 중수청 고발·과징금 50억",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBld1hqWkhZdlU2eDN6WHBySVRpVGtMSXMwRWNKSWpEWEowSmtvZk9zLXI5aFZhSHk3UDVPNXJCU0M3ZWZGdWVKdXZveDFmSWNmMmJaZmFLMjZhV091eVV5VUN3?oc=5",
-          "source_label": "한국기자협회",
-          "published": "2026-11-26"
+          "title": "증선위, '선행 매매' 언론사 기자 중수청 고발…50억 과징금 부과",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mSjFKQmhuRnRWVTF3czVOWm5NeDBJd3JoY2hmSnBYbWhoMUJSVVlydWVPcTJLZkJqWVJzWi1OWTB6Y3ZJSkxfSi1EM2ZGVHk1XzNFUmpRRmtibzZRT1NF?oc=5",
+          "source_label": "MTN 머니투데이방송",
+          "published": "2026-11-25"
         },
         {
           "title": "주식 미리 사놓고 호재성 기사 보도…증선위, 언론사 기자 고발",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zVDNYM0pqeDlMazdpNWU4dzZoZFJacFZlcWZEQ1FPTUh6QTZTdUcwSXhNYkxRTUdBVzl5ZFpKVWNwc2o4aThWcjVTTFZsbXhpd0Y1bmdPeGVFZjRTNW9zWGlsSVJuMUF5ckZVbHV2RC0?oc=5",
           "source_label": "연합인포맥스",
           "published": "2026-11-25"
-        },
-        {
-          "title": "주식 미리 사고 호재성 기사 보도…증선위, 언론사 기자 고발·과징금 50억원",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ud1pXZ1dxVmJGTGpGdWlSU2VBa2RvR2dqNEhNcnZZbTNBSGJ3YnI5bEtuWXpEZEtzY09lMks3U1I0R18zN0ctS3Y0bmtFZm5jN0RTMWljcHBkcEFaVHE1OdIBeEFVX3lxTE9MQWVxQklqVXpfc0c0bHYxdnY1RE1tdjJtRnF0YzVyWFhLSTZHYk4yUERMb0xfWEJwbTJ5Ry1vRHJzZHZhNXM2dzZ0M1VTM3hlY1prNUZPVE5hRVRFOXU2TDBnYUlBQVhHZy02dWg5VTAyR2tpS2RqSw?oc=5",
-          "source_label": "뉴시스",
-          "published": "2026-11-25"
-        },
-        {
-          "title": "주식 미리 사고 호재성 기사 출고…증선위, 언론사 기자 고발",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CRmtrMWdJc0habWFmelVXaDNZT1NWN3lsU3JxdHVuQVRiUXdUdnQ5cC0zajV4Y0thQ1RNVnhVUDAwYk9iaFFFUVJDMERGRmtxRHQ4eEhQSUdCUDc2Tzg4Tg?oc=5",
-          "source_label": "뉴스토마토",
-          "published": "2026-11-25"
         }
       ]
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "Chosunbiz",
-      "title": "증선위, ‘감사정보 유출’ 삼일·안진·한영 회계사 3명 제재",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlQ0QzNzaEZaM2NmZ3RkUmtUdGVYakNJX1V6SzF4MS03SXUxdEJCalIxVjc4c0Q0SEVRNThUNWNGcktqUW8xdlRFN09nRzhYXzNRbUlzRHZqTnRSSUQ4RnBVUDJNdURoV0VNR3pXSzJmUXZoVnY3LVhHYVNaSkRMLWU3bjFEN0I00gGcAUFVX3lxTFBFNUpfM2VDTXVyMVl4ck10RnBsOXI3U2gxUlpkSnhaYi1NcmxXQkE2cXhBaFZvcXVhUDRFTjRhMHlNaS1fcjRHdGwwUWdBbno1eWlHNmR3ekx5NFlnQUZGd0o5amNoVTk3RWVHQWVwc25mNm1WdWh3U2phOEM1TG9OYTlVQUdIVEVzc3MwdnNFdDFEMS1SUlBzTWdTbw?oc=5",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T12:26:00",
-      "summary": "",
-      "category": "감사",
-      "dupes": [
-        {
-          "title": "증선위, 감사정보 유출한 삼일·안진·한영 회계사들 제재",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CRFlhUlk1MG1ZN3ZLQXRQV3VXRjJ1RHZrQ0pKMVp3NWZrMldEYnRTTHhpblQ1dWdONnJ4LVJGS3pfSlY5TkxyVmV1M1pCLUVMN3pKa29LX0d2VFBZYWZNS9IBeEFVX3lxTE1CRXpxYmZ4YTluRlhZbl9XQ3ZBWnZneEZxQ25rUV9zcjNSYlE4b2o3YXpPbW4yb0pzV1dpcGk5bVM2MkpWU25vMFBHTVhPcUJ1V3VJdzdsM1pJR0JEdjlqT2VPUnR0Mmc0TkxOcnFUcUR2TEtERllnSg?oc=5",
-          "source_label": "뉴시스",
-          "published": "2026-11-25"
-        }
-      ]
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "PwC",
-      "title": "‘외부감사인 선임 가이드라인’ 주요 내용",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFNRYzU1RkdDVlFtM2k2dDM5LXNWUEhlQlBlSElfQnpCVHltZEpZTU9DdjVOQ0pENU9NNkRjXzF0ZzhHU2ZPTkZsd1dtNnZ1WlBzTVA5eVRNN0xBV2RWamgxc2o2RmlUUDVyVEZoTmhlbk83dFQ5TEIxX3VTX2RRTkc3a25oV0UtUmZwZ0NHV3ZmVmM1dnpsMmdoNlFqSk94M1A1XzVFcjBDTnRaVnlmeDcxdTVmZ1JtczZyYw?oc=5",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T07:38:47",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "오피니언뉴스",
-      "title": "美 증권위, 엔비디아 회계 처리 방식 조사",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WeVlZRG8wdjhmVjFaMHYwQjNRcS1HbGhGc0RfQWF3eWJhb2FreXd2WjBtNDF6Q3pBZHdsT2Rlb1VQVWdkczF2ZDJXMkQyMzJSR0FtR1lXTkI4cmtlM090V2RMQWVBcndYX0YwcHhBb1hzQQ?oc=5",
-      "published": "2026-11-21",
-      "published_at": "2026-11-21T08:00:00",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "CPA뉴스",
-      "title": "신설 감사인 대상 감사인 감리 설명회 개최…설립 초기 품질관리체계 구축 당부",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VdXZweThfR1FVUkJ5VVBPLW1xcnhJamptRllNU05lSUpEYTNMTUZGbXE2UEFfTG4yN0RHdGNMZnJqRWJMM3R5Q1lPTjRpajBuYVVQUm1ZOGFZZWoxd2RxVGM3MzlkRlVG?oc=5",
-      "published": "2026-11-19",
-      "published_at": "2026-11-19T08:00:00",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "뉴스1",
-      "title": "최운열 한공회장, 세계에 신외감법 성과 알려…\"韓 회계투명성 껑충\"",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ITUEzOUMwcWJBVFF4cWRyT2NmZ2xKeHh1V2o0RVhVVmF6T3RkYUxzMGlCRFVtZ0pqNkdMV1hpUTdRaWpCOXVIc0lQY0Q2NUZCcHRoR3pCdnZNTkVyZFpR?oc=5",
-      "published": "2026-11-19",
-      "published_at": "2026-11-19T08:00:00",
-      "summary": "",
-      "category": "채용·시험"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "서울경제",
-      "title": "최운열 한공회장 “지정감사 끝나자 가격경쟁 재점화…품질로 경쟁해야” [시그널]",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SRmZtMXVuS3lXSUtUWFkweGlWUHRkTmw0aHRoNzd6UVJYMXlVdld5RGNjWTM1czVrc1hqMFJYQ3ZNb2NwSjJOZnkteFF5SDlFVUHSAVNBVV95cUxOd19KUFhuZ0s1SDNGYmR1QzlPdElOYU1sMHVTaTd0ZS05ZHNzRFdmdklBbWtqQ1E4ZkozQ0dYSjJSekJXZ1M4Z3ZrYXVVQ1QyNm96OA?oc=5",
-      "published": "2026-11-19",
-      "published_at": "2026-11-19T08:00:00",
-      "summary": "",
-      "category": "채용·시험"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "아시아경제",
-      "title": "한국만의 독특한 감사인 지정제…감사품질 높였나",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kY2FDa1hGYkJlQjJOX0RzUmRVbTlXQnhtWXlicndWOHlXODU5aWM3bDE3aEtaNlk3cVo2UWFRM093NVBzNVllYkh0M0JJdWJwQnpOMHNlZzhabHhNVDNQRWdn?oc=5",
-      "published": "2026-11-19",
-      "published_at": "2026-11-19T06:55:00",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "딜사이트",
-      "title": "해태제과, ESG 2년째 C등급...증선위 제재에 지배구조 발목",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55dVFkZkVqNVpSSVNZWG10Y3VTZFljQnJGTnhvQkx5aVV5dmpQanQ5bVdPWnZuUEhtLXFxVkJVS3hyR0E1REppSEY1UFJzVUE?oc=5",
-      "published": "2026-11-18",
-      "published_at": "2026-11-18T22:00:00",
-      "summary": "",
-      "category": "감사"
     },
     {
       "source": "gnews_채용·시험",
@@ -1210,16 +1064,6 @@
       ]
     },
     {
-      "source": "gnews_감사_2",
-      "source_label": "TradingView",
-      "title": "한화오션, 분식회계로 더 낸 세금 일괄 환급 못 받는다",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYNmRNZzNOejAtNmRmVk9EUHhYT0JaaEFtMnUwMkUzRkhUVTBLT3Y5aTNBMWo1T2lfbm10LTA1SjRtQzR0WDNnN1R3NElFcmxpZlh5MDROZmpHX2NyVXk1V25Bd0FFb2Ny?oc=5",
-      "published": "2026-11-15",
-      "published_at": "2026-11-15T08:00:00",
-      "summary": "",
-      "category": "감사"
-    },
-    {
       "source": "gnews_채용·시험",
       "source_label": "CPA뉴스",
       "title": "오늘의 미지정 합격자는 내일의 공인회계사",
@@ -1228,26 +1072,6 @@
       "published_at": "2026-11-13T08:00:00",
       "summary": "",
       "category": "채용·시험"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "데일리메디",
-      "title": "셀바스헬스케어, 회계기준 위반…외부감사인 2년",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xaVlFekdIcGhMSndrR09HejgtSUlJY2ZodnRYRFpUTjhZRi11Q0JSbVBnUTA4RHhFNF9BQThOQVh4b0R4VE5qUVliV3hFVmItRUJadHZnLXZfX1N1b01Xd0hfdjF3QWpI?oc=5",
-      "published": "2026-11-13",
-      "published_at": "2026-11-13T08:00:00",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "CPA뉴스",
-      "title": "'회계처리 위반' 셀바스헬스케어·대우산업개발에 감사인지정",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIQTJ0X1JOSU9ma2J1MTBkVG5aVVo5bmtPUF9PVy0tT3R4NFN1NE5CcndSOE9EQjgtVUNydXJXak9UcFpTZTFydUxzdnhnY1pqdy10U21mdVVSbVNNT0I2NEVocnhURmw4?oc=5",
-      "published": "2026-11-12",
-      "published_at": "2026-11-12T08:00:00",
-      "summary": "",
-      "category": "감사"
     },
     {
       "source": "gnews_채용·시험",

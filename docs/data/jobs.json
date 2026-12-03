@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-03T17:01:39",
+  "generated_at": "2026-12-03T17:31:31",
   "soon_days": 7,
   "counts": {
-    "total": 89,
-    "open": 60,
+    "total": 90,
+    "open": 61,
     "closed": 29,
-    "new": 8,
-    "soon": 22,
+    "new": 7,
+    "soon": 23,
     "by_firm": {
       "삼일": 3,
       "삼정": 8,
       "안진": 15,
       "한영": 21,
-      "로컬": 39,
+      "로컬": 40,
       "기타": 3
     },
     "by_qualification": {
       "수습CPA": 45,
-      "자격무관": 44
+      "자격무관": 45
     },
     "by_emp_kind": {
       "인턴": 26,
-      "정규직": 38,
+      "정규직": 39,
       "계약직": 7,
       "파트타임": 18
     }
@@ -73,7 +73,7 @@
       "qualification": "자격무관",
       "emp_kind": "정규직",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "EY-Parthenon Strategy팀 신입/경력직 채용",
       "company": "EY한영",
       "deadline": "2026-12-03",
@@ -149,7 +149,7 @@
       "qualification": "수습CPA",
       "emp_kind": "파트타임",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "[동성회계법인] 신입(수습)회계사 채용 공고",
       "company": "동성회계법인",
       "deadline": "2026-12-04",
@@ -406,6 +406,25 @@
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/130610",
       "dday": 5,
       "first_seen": "2026-12-01T17:31:31"
+    },
+    {
+      "source": "kicpa_cpa",
+      "source_label": "구인(CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": true,
+      "title": "기장 여직원을 구합니다",
+      "company": "효림회계법인",
+      "deadline": "2026-12-08",
+      "posted_date": "2026-12-03",
+      "location": "서울 전체",
+      "emp_type": "정규직",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796286415977",
+      "dday": 5,
+      "first_seen": "2026-12-03T17:31:31"
     },
     {
       "source": "hanyoung",
@@ -674,6 +693,25 @@
       "first_seen": "2026-11-24T18:01:49"
     },
     {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": false,
+      "title": "회계감사부문 AIS(계리 전문 조직) 신입 채용",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-18",
+      "posted_date": "2026-10-30",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5237",
+      "dday": 15,
+      "first_seen": "2026-10-30T11:01:40"
+    },
+    {
       "source": "kicpa_susup",
       "source_label": "구인(수습CPA)",
       "firm": "로컬",
@@ -900,25 +938,6 @@
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5214",
       "dday": 28,
       "first_seen": "2026-10-14T17:31:38"
-    },
-    {
-      "source": "anjin",
-      "source_label": "딜로이트안진",
-      "firm": "안진",
-      "field": "감사",
-      "qualification": "자격무관",
-      "emp_kind": "정규직",
-      "status": "open",
-      "is_new": false,
-      "title": "회계감사부문 AIS(계리 전문 조직) 신입 채용",
-      "company": "딜로이트 안진",
-      "deadline": "2026-12-31",
-      "posted_date": "2026-10-30",
-      "location": "",
-      "emp_type": "",
-      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5237",
-      "dday": 28,
-      "first_seen": "2026-10-30T11:01:40"
     },
     {
       "source": "anjin",

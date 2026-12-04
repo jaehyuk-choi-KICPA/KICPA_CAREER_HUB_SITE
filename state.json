@@ -1718,7 +1718,8 @@
     "uid": "kicpa_susup:1796366870785",
     "first_seen": "2026-12-04T16:01:41",
     "last_seen": "2026-12-04",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-04"
   },
   "kicpa_susup:1796366414195": {
     "source": "kicpa_susup",
@@ -1736,7 +1737,8 @@
     "uid": "kicpa_susup:1796366414195",
     "first_seen": "2026-12-04T16:01:41",
     "last_seen": "2026-12-04",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-04"
   },
   "hanyoung:136666": {
     "source": "hanyoung",
@@ -1754,6 +1756,7 @@
     "uid": "hanyoung:136666",
     "first_seen": "2026-12-04T16:01:41",
     "last_seen": "2026-12-04",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-04"
   }
 }

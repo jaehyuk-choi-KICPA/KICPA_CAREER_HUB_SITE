@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-04T14:01:41",
+  "generated_at": "2026-12-04T14:31:41",
   "soon_days": 7,
   "counts": {
-    "total": 87,
-    "open": 61,
+    "total": 88,
+    "open": 62,
     "closed": 26,
-    "new": 9,
+    "new": 10,
     "soon": 27,
     "by_firm": {
       "삼일": 3,
       "삼정": 9,
       "안진": 14,
       "한영": 20,
-      "로컬": 38,
+      "로컬": 39,
       "기타": 3
     },
     "by_qualification": {
-      "수습CPA": 44,
+      "수습CPA": 45,
       "자격무관": 43
     },
     "by_emp_kind": {
       "인턴": 27,
       "정규직": 36,
       "계약직": 6,
-      "파트타임": 18
+      "파트타임": 19
     }
   },
   "postings": [
@@ -1166,6 +1166,25 @@
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5267",
       "dday": 28,
       "first_seen": "2026-12-04T13:36:21"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[회계법인 베율] 5본부 수습회계사(파트타임) 채용",
+      "company": "회계법인 베율",
+      "deadline": "2027-03-31",
+      "posted_date": "2026-12-04",
+      "location": "서울 강남구",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796361487567",
+      "dday": 117,
+      "first_seen": "2026-12-04T14:31:41"
     },
     {
       "source": "hanyoung",

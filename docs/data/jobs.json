@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-04T13:01:49",
+  "generated_at": "2026-12-04T13:36:21",
   "soon_days": 7,
   "counts": {
-    "total": 85,
-    "open": 59,
+    "total": 87,
+    "open": 61,
     "closed": 26,
-    "new": 8,
+    "new": 10,
     "soon": 27,
     "by_firm": {
       "삼일": 3,
       "삼정": 9,
-      "안진": 12,
+      "안진": 14,
       "한영": 20,
       "로컬": 38,
       "기타": 3
     },
     "by_qualification": {
       "수습CPA": 44,
-      "자격무관": 41
+      "자격무관": 43
     },
     "by_emp_kind": {
-      "인턴": 26,
+      "인턴": 27,
       "정규직": 36,
       "계약직": 6,
-      "파트타임": 17
+      "파트타임": 18
     }
   },
   "postings": [
@@ -696,6 +696,25 @@
       "source": "anjin",
       "source_label": "딜로이트안진",
       "firm": "안진",
+      "field": "택스",
+      "qualification": "자격무관",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "세무자문본부 서류 검토 아르바이트",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-17",
+      "posted_date": "2026-12-04",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5265",
+      "dday": 13,
+      "first_seen": "2026-12-04T13:36:21"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
       "field": "감사",
       "qualification": "자격무관",
       "emp_kind": "정규직",
@@ -1128,6 +1147,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1795746369173",
       "dday": 27,
       "first_seen": "2026-11-27T11:31:36"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": true,
+      "title": "회계감사부문 국제통상그룹 인턴",
+      "company": "딜로이트 안진",
+      "deadline": "2027-01-01",
+      "posted_date": "2026-12-04",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5267",
+      "dday": 28,
+      "first_seen": "2026-12-04T13:36:21"
     },
     {
       "source": "hanyoung",

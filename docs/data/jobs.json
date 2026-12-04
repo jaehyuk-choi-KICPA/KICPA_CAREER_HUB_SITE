@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T18:01:47",
+  "generated_at": "2026-12-04T18:31:34",
   "soon_days": 7,
   "counts": {
-    "total": 93,
-    "open": 67,
+    "total": 94,
+    "open": 68,
     "closed": 26,
-    "new": 14,
+    "new": 15,
     "soon": 32,
     "by_firm": {
       "삼일": 3,
       "삼정": 9,
-      "안진": 14,
+      "안진": 15,
       "한영": 22,
       "로컬": 42,
       "기타": 3
     },
     "by_qualification": {
       "수습CPA": 48,
-      "자격무관": 45
+      "자격무관": 46
     },
     "by_emp_kind": {
       "인턴": 29,
-      "정규직": 38,
+      "정규직": 39,
       "계약직": 6,
       "파트타임": 20
     }
@@ -881,6 +881,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796273178561",
       "dday": 14,
       "first_seen": "2026-12-03T14:01:32"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "택스",
+      "qualification": "자격무관",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": true,
+      "title": "[딜로이트관세법인] 관세사 신입/경력",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-18",
+      "posted_date": "2026-12-04",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5268",
+      "dday": 14,
+      "first_seen": "2026-12-04T18:31:34"
     },
     {
       "source": "anjin",

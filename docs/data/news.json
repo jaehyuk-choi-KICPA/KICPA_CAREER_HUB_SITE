@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:01:41",
+  "generated_at": "2026-12-05T19:32:10",
   "items": [
     {
       "source": "gnews_감사_2",
@@ -94,12 +94,6 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92c25Oc1hYZUx0a09SY25ISWt3U1VlSDBxQ0hwbWEwSjJTb0U4T1Bkc0d6UG5FeTNrbXdYTGlmd0pSdktaZHRCb2tUOXV1V0lxMVZzc3p2Ql9rZXJJVmFwY2RVVmFCVVVjREE?oc=5",
           "source_label": "Daily NTN",
           "published": "2026-12-03"
-        },
-        {
-          "title": "실거주 1주택 종부세 공제 14억…세법개정안 재경위 통과",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nXzY4YTc2NDNWWDd1N21wbXF3eHpVbEt3TzUwaXdlNUJNUHB2Z1Nac0tjTTQ3WHUtazJRTUs5NUpkWjBmc0dTbkQ1akhWZlF2NVA5dA?oc=5",
-          "source_label": "뉴스1",
-          "published": "2026-11-30"
         },
         {
           "title": "상속증여세 낮추려고 주가 인위적으로 낮게 유지했다간...",
@@ -586,6 +580,12 @@
           "published": "2026-12-02"
         },
         {
+          "title": "금감원, 증권사 PRS 회계기준 확정...\"위험·보상 기업에 있다면 채권\"",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5bFR0ZV9raEVpelBkMlBiT1lfbXp6eG9UY1BQMW00ZnVzYTRnYVpySzkwbkg4NWhrbmFDNGtzVkpwVVZPNkVFekNkRGptQ3JUWFlaZGQtYzR0dw?oc=5",
+          "source_label": "파이낸셜뉴스",
+          "published": "2026-12-02"
+        },
+        {
           "title": "금감원 \"PRS 위험·보상 양도자에 남으면 대출채권 인식\"",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8takxSSTJQWG9ZQkhZWFAyakpmT0g0OXdpOGtqbTZDWENEV1V6R2ttVy1XQ2lfdk1aLVdNNTlrQUQxNDROR1pqMVZHOFZraURUa0JxX2RNZVh3YnBtTmZWRNIBYEFVX3lxTE8takxSSTJQWG9ZQkhZWFAyakpmT0g0OXdpOGtqbTZDWENEV1V6R2ttVy1XQ2lfdk1aLVdNNTlrQUQxNDROR1pqMVZHOFZraURUa0JxX2RNZVh3YnBtTmZWRA?oc=5",
           "source_label": "연합뉴스",
@@ -1025,7 +1025,15 @@
       "published": "2026-11-26",
       "published_at": "2026-11-26T01:17:00",
       "summary": "",
-      "category": "감사"
+      "category": "감사",
+      "dupes": [
+        {
+          "title": "증선위, '선행 매매' 언론사 기자 중수청 고발…50억 과징금 부과",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mSjFKQmhuRnRWVTF3czVOWm5NeDBJd3JoY2hmSnBYbWhoMUJSVVlydWVPcTJLZkJqWVJzWi1OWTB6Y3ZJSkxfSi1EM2ZGVHk1XzNFUmpRRmtibzZRT1NF?oc=5",
+          "source_label": "MTN 머니투데이방송",
+          "published": "2026-11-25"
+        }
+      ]
     },
     {
       "source": "gnews_감사",
@@ -1124,16 +1132,6 @@
       "category": "감사"
     },
     {
-      "source": "gnews_감사",
-      "source_label": "Chosunbiz",
-      "title": "금감원, 자본시장·회계부문 임원 임기 줄줄이 만료… 연초 인사 ‘촉각’",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRnhpRGh3bFZQSzlsUVZ6d2tsR1dIbnlBS1RoTlExY0FCQkE2eGliRXB0cXgtMUZzS3RSZXA5UWJLdG11endPWW43VTk5dloxdllHYWN2MUdGazBPUURhYXhWM3FyNFRsVGE2LWlGWTBtT29ZZ3hiNTl5dmVGd0FleFd5NExfUjlu0gGcAUFVX3lxTE9yWDgzSUxPUFlfN0lpbUdQajh0UF8waUZOOEkxLXhNOEY3TGdsNVcyQWgza1g3MktXOE5YLUhhSmR1Z0FOZE1Gd2ZhMXBKLTdFZGU2RE81T2VyZmZTeGZNTlhNM1czYzhEUEpBNWlFbVY0MUJtWkZMOVN5X285UTNQS1haOUhuTFBfWVFMQ0hqZWtuNFAtQ3I5NGtaNA?oc=5",
-      "published": "2026-11-19",
-      "published_at": "2026-11-19T08:00:00",
-      "summary": "",
-      "category": "감사"
-    },
-    {
       "source": "gnews_감사_2",
       "source_label": "CPA뉴스",
       "title": "신설 감사인 대상 감사인 감리 설명회 개최…설립 초기 품질관리체계 구축 당부",
@@ -1170,6 +1168,16 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kY2FDa1hGYkJlQjJOX0RzUmRVbTlXQnhtWXlicndWOHlXODU5aWM3bDE3aEtaNlk3cVo2UWFRM093NVBzNVllYkh0M0JJdWJwQnpOMHNlZzhabHhNVDNQRWdn?oc=5",
       "published": "2026-11-19",
       "published_at": "2026-11-19T06:55:00",
+      "summary": "",
+      "category": "감사"
+    },
+    {
+      "source": "gnews_감사_2",
+      "source_label": "딜사이트",
+      "title": "해태제과, ESG 2년째 C등급...증선위 제재에 지배구조 발목",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55dVFkZkVqNVpSSVNZWG10Y3VTZFljQnJGTnhvQkx5aVV5dmpQanQ5bVdPWnZuUEhtLXFxVkJVS3hyR0E1REppSEY1UFJzVUE?oc=5",
+      "published": "2026-11-18",
+      "published_at": "2026-11-18T22:00:00",
       "summary": "",
       "category": "감사"
     },

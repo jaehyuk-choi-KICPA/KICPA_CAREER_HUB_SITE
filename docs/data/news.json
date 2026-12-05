@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:01:31",
+  "generated_at": "2026-12-05T17:31:40",
   "items": [
     {
       "source": "gnews_세무",
@@ -914,6 +914,16 @@
       "category": "감사"
     },
     {
+      "source": "gnews_감사_2",
+      "source_label": "딜사이트",
+      "title": "금감원은 놓치고 증선위는 깎아주고…한투증권 제재 잣대 도마",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9scm9jdnM5OXlWUFkxQV9DMGVIem1xSWZmaFM1c0pDaUJPTUM0ZXBwU2FwdWx4NFRhNjNLUmlfb244dTVvY3VURDJYTEZ5SXc?oc=5",
+      "published": "2026-11-26",
+      "published_at": "2026-11-26T23:27:09",
+      "summary": "",
+      "category": "감사"
+    },
+    {
       "source": "gnews_채용·시험",
       "source_label": "뉴스1",
       "title": "\"회계사 합격했는데 백수입니다\"…AI가 신입 대체 '빅4 취업난'",
@@ -1011,7 +1021,15 @@
       "published": "2026-11-26",
       "published_at": "2026-11-26T01:17:00",
       "summary": "",
-      "category": "감사"
+      "category": "감사",
+      "dupes": [
+        {
+          "title": "증선위, '선행 매매' 언론사 기자 중수청 고발…50억 과징금 부과",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mSjFKQmhuRnRWVTF3czVOWm5NeDBJd3JoY2hmSnBYbWhoMUJSVVlydWVPcTJLZkJqWVJzWi1OWTB6Y3ZJSkxfSi1EM2ZGVHk1XzNFUmpRRmtibzZRT1NF?oc=5",
+          "source_label": "MTN 머니투데이방송",
+          "published": "2026-11-25"
+        }
+      ]
     },
     {
       "source": "gnews_감사",

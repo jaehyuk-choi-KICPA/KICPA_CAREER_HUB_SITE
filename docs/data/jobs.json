@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-06T21:31:21",
+  "generated_at": "2026-12-06T22:02:17",
   "soon_days": 7,
   "counts": {
-    "total": 88,
-    "open": 63,
+    "total": 89,
+    "open": 64,
     "closed": 25,
-    "new": 1,
+    "new": 2,
     "soon": 30,
     "by_firm": {
       "삼일": 3,
       "삼정": 9,
       "안진": 13,
       "한영": 22,
-      "로컬": 38,
+      "로컬": 39,
       "기타": 3
     },
     "by_qualification": {
-      "수습CPA": 43,
+      "수습CPA": 44,
       "자격무관": 45
     },
     "by_emp_kind": {
       "인턴": 28,
       "정규직": 36,
       "계약직": 6,
-      "파트타임": 18
+      "파트타임": 19
     }
   },
   "postings": [
@@ -634,6 +634,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1793864828909",
       "dday": 8,
       "first_seen": "2026-12-02T11:31:33"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "수습회계사 모집",
+      "company": "안세회계법인",
+      "deadline": "2026-12-14",
+      "posted_date": "2026-12-06",
+      "location": "지역무관 지역무관",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796561861742",
+      "dday": 8,
+      "first_seen": "2026-12-06T22:02:17"
     },
     {
       "source": "kicpa_susup",

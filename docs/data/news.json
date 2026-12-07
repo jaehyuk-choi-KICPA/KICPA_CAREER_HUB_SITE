@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:31:35",
+  "generated_at": "2026-12-07T12:02:55",
   "items": [
     {
       "source": "gnews_감사",
@@ -84,7 +84,7 @@
     {
       "source": "gnews_채용·시험",
       "source_label": "서울경제",
-      "title": "[단독] 회계사 수습처 배정제 대상 100명인데…신청은 2명뿐 [시그널]",
+      "title": "[단독] 미지정 회계사 수습처 배정, 100명 중 2명 신청했다 [시그널]",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UemZpUTJIWXcwT0ZSdHNkX1EwWnBvMTAyVDNXbWxjUHhzaE92UFVndmY0b0hJT2xiNjBlMzRYNXQxeHdLNWNNSHVUV29pZEJlOGfSAVNBVV95cUxPSlZQUUp2NWVtTE9fckp0eFZCdENKaXlmX0hUM1IzLTh6ZHY4RkhlaWdoTEM3OU01bElzdV9sSW9NNUlEUDc3M0xBVEtWQkxTQkNDYw?oc=5",
       "published": "2026-12-06",
       "published_at": "2026-12-06T00:45:49",
@@ -112,6 +112,12 @@
       "category": "세무",
       "dupes": [
         {
+          "title": "상속·증여세 줄이려는 ‘주가 누르기’ 제동… 관건은 ‘예외’ 요건",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oMVdsWk9mQkROTFZXbG5ZclNHMDNLa2o1dlVaejJmSmgyZ0hCM0UzaEZjS0VWNnRpNXBNZnFQRm5IS0RGVTBfX1VVbm5nQlJvSHVucldhSjNJbjlyYjJINW95U0pLTFRnWlo40gFvQVVfeXFMTXpnQzJ4RHNvbWt4bTNDQjZyMERqdjBUdF9XMXFycjI1LTI5VnpaMTFpaFIxS29ENVMtbVlZbktLOFdSUDNZN2VycGczNzRWVjNuZzE1SnR6VGFIS0ROcnVvVEN1RnB2Ujd4QkJMZ0NJ?oc=5",
+          "source_label": "시사위크",
+          "published": "2026-12-03"
+        },
+        {
           "title": "임이자 대표발의 세법 개정안 5건 국회 통과…서민 세부담 줄이고 지방 생산기업 우대",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DRmROOVBnVHg4UXlweExZUWt1VXZDVWRERk9CQ2pKN1pLUjVEV29xRlE1ZXRFZmJGY1I4NTVvQ1VRRXFzUmpyZk1WQzV6LVoyUDFNZHdOODNIU3FGa2dwMkM1OTUySGM?oc=5",
           "source_label": "씨원뉴스",
@@ -128,6 +134,18 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92TmlmTnQ2dElyWXJQVjRPUUtzQmQybmpxX3lrSWJVYWdySl9mcXdoMXRnLUxLdGZrN1lzQWwtOEI3WXVpeEY5TmNmMDBwQTBxZW9WTHYxdjF5THM4dXI5WGNqcWJ1ZEJYU1BPQUlrRURTYU5tRWfSAWZBVV95cUxNUzNwbGk3cXI5YTdOTmFzRm95OVNyZUQ0QWprXzY4czdXcGl1M04wVXFiTUVBZ0xUWHVwakpTN0RUYktVa25QU2t1bzVsWnllWU9xMFFndVBFMTJGSFA4aDZ6UmVySFE?oc=5",
           "source_label": "동아일보",
           "published": "2026-11-30"
+        },
+        {
+          "title": "상속증여세 낮추려고 주가 인위적으로 낮게 유지했다간...",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvZHM3MG1ZaXhlT3BBdUJjX1VfX0cyWDFaaDhVVnlsTGx3MzFVZG95cWJ2RGxiYUhuRm9NZjMzWmJaZG45S3BaSm4xV19yTDAwUWZ0V2h3?oc=5",
+          "source_label": "매일경제",
+          "published": "2026-12-03"
+        },
+        {
+          "title": "[2027 세제｜기업] ‘주가 누르기 방지법’ 통과…저평가 주식 상속·증여세 더 물린다",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55ajg1aGR6cVRJY3ItMzl3Z282bEtCdzkwdDN3QVowR2NSZzloS2F5bi1OcVRlMlBMajZwdHZRZ01VanBFVDJ3RnFhbnktamlnTklkYnphV0V6ZTlmS2EzY1ppV241VW5tUnZmaWVRcw?oc=5",
+          "source_label": "리더스팩트",
+          "published": "2026-12-03"
         },
         {
           "title": "용인 JTX, 부가세 영세율 적용 길 열려…세법개정안 국회 상임위 통과",
@@ -202,15 +220,27 @@
           "published": "2026-12-01"
         },
         {
-          "title": "재경위, 종부세 실거주 차등·전기차 세액공제 등 세법 개정안 의결",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uWlVad2JuWDhIS21LSmtTMGxoaVpVRVpIemtjRjFDSFlURVl2dllFX3NPMHhWSGIyVVA0ZWcwWTFiTkpZRHY4bFVxNnJQdnR1UjJ0QjRWNjRTdlRKNlY3VXZnYVI?oc=5",
-          "source_label": "서울경제TV",
+          "title": "'주가 누르기' 통한 상속·증여세 절세 막는다",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBheVpzWGdxeDlxNmkyR3c4dl9acnVWVkx3Y3lrN1hzVFVCdWY4WkJnbG1NM1VsRW9zTUNoV1ppaXVSZGRiMzY4YUJNc0dtWTNoMUdjdEpaM3pIMjFuc0w4M25vMlJrYkZIRW9Jb2o2b9IBc0FVX3lxTE81T1gwTXNmWlNGcUQ0X2JvU29fUDdlX09ZTUhxZnhBalZwMkN6ak54NUo4bWxkdEJPdjJnS0FlbVRJSXpsOEFib1ZLV2xIQTFXZElRQTlobVBpQ2hoemZYalRjZUJBb21NZC1ETkZlUWx2WUE?oc=5",
+          "source_label": "세이프타임즈",
+          "published": "2026-12-01"
+        },
+        {
+          "title": "'주가 누르기' 과세 2028년으로...상속·증여 주식 평가 바꾼다",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2TEdOamFaaTlSNGJBU1pWcWNmdnJBdlliMjVkREFSYWdaMFIyLWpHaWFYTkkyUzBmNWpYQTh3aWdUOW9JTW80TWMydTk2UTJCZmhvZVlrQXZ2ak5N?oc=5",
+          "source_label": "뉴스핌",
           "published": "2026-11-30"
         },
         {
           "title": "비거주 '예외 사유'·전기차 세액공제…세법개정안, 재경위 의결",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ISEQ4VHRCNFhEdmEtb2Jram9Ua2llS3ppRTg0bngwNjNGUDc4SkJyMm42X3llV1BocE9pN0FueVJTN1dabEVMTDh1dUtscmRiSTMydk5iTTVHZy1VbzItNGdXcFJTRHJNcGJj0gFwQVVfeXFMTW9rNFNta0oxcllnVGFrX1JrczBuT1Rmd0YxNHR0UmdKVU91Mk1oWUNvMy1kcjc3VVdCRWYyZFlwdy1hNFlzb1JyUFRURDBweXAxZk92ckJyZ0ZOdnBKcVo3ZE9kdDU0d25Ka1ZyZm1PUQ?oc=5",
           "source_label": "머니투데이",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "'주가 누르기' 과세 2028년으로…재경위, 세법개정안 의결",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QUXRhWEFacmcxeG9aa1hhRHhqeVpSeDJMUE90SjVqQ3VrTURoanppbDBGdkZrNFhpdG9NMWs1R1c5aWpSQnEycC1vc3ltTTJEdTlxOEFsLWpXUHpLWUpr?oc=5",
+          "source_label": "조세일보",
           "published": "2026-11-30"
         }
       ]
@@ -272,16 +302,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XRjFtazF5VzRtTmU5Qks2ZFp1X3lUQzRGZXBlOEtEenB6UmJtQk5PeUFIYWd6aDQxc0xzcEc4SFRGSXU3S1pqUFdWd0lSWVNCbndrZ2YxSHNlSmpoUkg2ek5VUDA?oc=5",
       "published": "2026-12-03",
       "published_at": "2026-12-03T22:00:01",
-      "summary": "",
-      "category": "세무"
-    },
-    {
-      "source": "gnews_세무",
-      "source_label": "잡포스트",
-      "title": "신세계 G마켓, 서울국세청 조사1국 세무조사 착수…성수동 승부수 파장 촉각",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HbWRRQWctX3Nza2xxUTBPX2N1ZUVVQXNsLU9ueVc3UjBPbFNrWEptc3NyMW9WVk1wTGwxQzR3V0QwVC1wVHM2WXRQeE42MXgtSVM0cUJTbHp1RmhMUC1rOHVZaUlKV3RibHppNWJn0gFyQVVfeXFMTnhxMGNDbXdkQWY3dUV5TEY4T3UxX24zenJBLURaRXpHZno5d2xkckFUVzNXdl92X1oxcnBPNzdtQXVOOWEtblV3SU9fbEh0c2VpN05xRzQ1UGJySi1kemVrc2U3RHJSbWRYSXcxNUYxaHhB?oc=5",
-      "published": "2026-12-03",
-      "published_at": "2026-12-03T12:21:38",
       "summary": "",
       "category": "세무"
     },
@@ -569,42 +589,6 @@
     },
     {
       "source": "gnews_세무",
-      "source_label": "시사위크",
-      "title": "상속·증여세 줄이려는 ‘주가 누르기’ 제동… 관건은 ‘예외’ 요건",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oMVdsWk9mQkROTFZXbG5ZclNHMDNLa2o1dlVaejJmSmgyZ0hCM0UzaEZjS0VWNnRpNXBNZnFQRm5IS0RGVTBfX1VVbm5nQlJvSHVucldhSjNJbjlyYjJINW95U0pLTFRnWlo40gFvQVVfeXFMTXpnQzJ4RHNvbWt4bTNDQjZyMERqdjBUdF9XMXFycjI1LTI5VnpaMTFpaFIxS29ENVMtbVlZbktLOFdSUDNZN2VycGczNzRWVjNuZzE1SnR6VGFIS0ROcnVvVEN1RnB2Ujd4QkJMZ0NJ?oc=5",
-      "published": "2026-12-03",
-      "published_at": "2026-12-03T08:21:47",
-      "summary": "",
-      "category": "세무",
-      "dupes": [
-        {
-          "title": "상속증여세 낮추려고 주가 인위적으로 낮게 유지했다간...",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvZHM3MG1ZaXhlT3BBdUJjX1VfX0cyWDFaaDhVVnlsTGx3MzFVZG95cWJ2RGxiYUhuRm9NZjMzWmJaZG45S3BaSm4xV19yTDAwUWZ0V2h3?oc=5",
-          "source_label": "매일경제",
-          "published": "2026-12-03"
-        },
-        {
-          "title": "[2027 세제｜기업] ‘주가 누르기 방지법’ 통과…저평가 주식 상속·증여세 더 물린다",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55ajg1aGR6cVRJY3ItMzl3Z282bEtCdzkwdDN3QVowR2NSZzloS2F5bi1OcVRlMlBMajZwdHZRZ01VanBFVDJ3RnFhbnktamlnTklkYnphV0V6ZTlmS2EzY1ppV241VW5tUnZmaWVRcw?oc=5",
-          "source_label": "리더스팩트",
-          "published": "2026-12-03"
-        },
-        {
-          "title": "'주가 누르기' 통한 상속·증여세 절세 막는다",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBheVpzWGdxeDlxNmkyR3c4dl9acnVWVkx3Y3lrN1hzVFVCdWY4WkJnbG1NM1VsRW9zTUNoV1ppaXVSZGRiMzY4YUJNc0dtWTNoMUdjdEpaM3pIMjFuc0w4M25vMlJrYkZIRW9Jb2o2b9IBc0FVX3lxTE81T1gwTXNmWlNGcUQ0X2JvU29fUDdlX09ZTUhxZnhBalZwMkN6ak54NUo4bWxkdEJPdjJnS0FlbVRJSXpsOEFib1ZLV2xIQTFXZElRQTlobVBpQ2hoemZYalRjZUJBb21NZC1ETkZlUWx2WUE?oc=5",
-          "source_label": "세이프타임즈",
-          "published": "2026-12-01"
-        },
-        {
-          "title": "'주가 누르기' 과세 2028년으로...상속·증여 주식 평가 바꾼다",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2TEdOamFaaTlSNGJBU1pWcWNmdnJBdlliMjVkREFSYWdaMFIyLWpHaWFYTkkyUzBmNWpYQTh3aWdUOW9JTW80TWMydTk2UTJCZmhvZVlrQXZ2ak5N?oc=5",
-          "source_label": "뉴스핌",
-          "published": "2026-11-30"
-        }
-      ]
-    },
-    {
-      "source": "gnews_세무",
       "source_label": "일요신문",
       "title": "[단독] DL 이해욱, 실적 악화 속 거액 성과급 수령하다 법인세 토해냈다",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uSC1JTmpLVDdOcmN3R2cxMVN1VEhEeVFKSE5BYVlYN3VIYmNGOEtRdUFwZ1BRY1VBYWtnNDMxeUNpbE9ORTRRRHd0Q3BGMXA1YVVHTUtTVDkydUNXdk1zbEpBbTQtUQ?oc=5",
@@ -660,6 +644,16 @@
           "published": "2026-12-01"
         }
       ]
+    },
+    {
+      "source": "gnews_세무",
+      "source_label": "딜사이트",
+      "title": "[무신사 IPO] 길어지는 세무조사…10조 상장 향방은 어디로",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMYzZ0ZERXQVRWSEN4clZLa3hQdno4Mzc5YmlUenFUakJJbjVfM216SUVKd0dvZ2ZCd0dDYnY2U0M5RTFFRE1Da0RfRDBUUWc?oc=5",
+      "published": "2026-12-02",
+      "published_at": "2026-12-02T23:17:24",
+      "summary": "",
+      "category": "세무"
     },
     {
       "source": "gnews_감사",
@@ -969,14 +963,20 @@
     },
     {
       "source": "gnews_감사_2",
-      "source_label": "뉴스토마토",
-      "title": "주식 미리 사고 호재성 기사 출고…증선위, 언론사 기자 고발",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CRmtrMWdJc0habWFmelVXaDNZT1NWN3lsU3JxdHVuQVRiUXdUdnQ5cC0zajV4Y0thQ1RNVnhVUDAwYk9iaFFFUVJDMERGRmtxRHQ4eEhQSUdCUDc2Tzg4Tg?oc=5",
+      "source_label": "뉴스핌",
+      "title": "증선위, 주식 선매수 후 호재성 기사 보도한 기자 고발…과징금 50억원 부과",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZ2ZYaTYwTnA4OTJrZi0zN3YtQ1BFWEw0Z2ZMYzZSN2R5VzdfTlg4QldqQTNwLUVZRFFPU2tKN1lSQndjMVRUSXdQRkFtM1U0NFVQTVFETl90MnBq?oc=5",
       "published": "2026-11-25",
-      "published_at": "2026-11-25T09:04:36",
+      "published_at": "2026-11-25T10:47:00",
       "summary": "",
       "category": "감사",
       "dupes": [
+        {
+          "title": "주식 미리 사고 호재성 기사 출고…증선위, 언론사 기자 고발",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CRmtrMWdJc0habWFmelVXaDNZT1NWN3lsU3JxdHVuQVRiUXdUdnQ5cC0zajV4Y0thQ1RNVnhVUDAwYk9iaFFFUVJDMERGRmtxRHQ4eEhQSUdCUDc2Tzg4Tg?oc=5",
+          "source_label": "뉴스토마토",
+          "published": "2026-11-25"
+        },
         {
           "title": "주식 미리 사놓고 호재성 기사 보도…증선위, 언론사 기자 고발",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zVDNYM0pqeDlMazdpNWU4dzZoZFJacFZlcWZEQ1FPTUh6QTZTdUcwSXhNYkxRTUdBVzl5ZFpKVWNwc2o4aThWcjVTTFZsbXhpd0Y1bmdPeGVFZjRTNW9zWGlsSVJuMUF5ckZVbHV2RC0?oc=5",
@@ -1032,6 +1032,16 @@
           "published": "2026-11-24"
         }
       ]
+    },
+    {
+      "source": "gnews_세무",
+      "source_label": "세정일보",
+      "title": "‘조사4국 세무조사’ 후폭풍…농협중앙회 수천억대 세금 추징 위기",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aZkZ3dFBfMnBtUklyRXY1cUVKY2FzUUsxQVhpTEVMbFFnc1p3VmpfZGpadXNKczBMeG9ZZk9wRkN5ZUQ1eVk3QmdXNm1iQlZ4ZlZSSy0wZ1o2ZmcyMlRwMUFZdkRKMXJzcVVvcQ?oc=5",
+      "published": "2026-11-25",
+      "published_at": "2026-11-25T08:00:00",
+      "summary": "",
+      "category": "세무"
     },
     {
       "source": "gnews_감사_2",

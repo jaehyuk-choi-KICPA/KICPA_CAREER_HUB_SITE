@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T18:31:45",
+  "generated_at": "2026-12-08T19:01:34",
   "soon_days": 7,
   "counts": {
-    "total": 94,
-    "open": 65,
+    "total": 95,
+    "open": 66,
     "closed": 29,
-    "new": 9,
-    "soon": 24,
+    "new": 10,
+    "soon": 25,
     "by_firm": {
       "삼일": 3,
-      "삼정": 6,
+      "삼정": 7,
       "안진": 12,
       "한영": 22,
       "로컬": 47,
@@ -17,10 +17,10 @@
     },
     "by_qualification": {
       "수습CPA": 51,
-      "자격무관": 43
+      "자격무관": 44
     },
     "by_emp_kind": {
-      "인턴": 27,
+      "인턴": 28,
       "정규직": 36,
       "계약직": 4,
       "파트타임": 27
@@ -83,6 +83,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796286415977",
       "dday": 0,
       "first_seen": "2026-12-06T00:03:01"
+    },
+    {
+      "source": "samjong",
+      "source_label": "삼정KPMG",
+      "firm": "삼정",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": false,
+      "title": "[인턴] SA본부 연결결산 컨설팅 인턴 채용",
+      "company": "삼정KPMG",
+      "deadline": "2026-12-09",
+      "posted_date": "2026-11-16",
+      "location": "",
+      "emp_type": "신입",
+      "url": "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/DetailInit.hr?jobopen_id=KPMG00000000000000000000001017&receive_div_cd=N",
+      "dday": 1,
+      "first_seen": "2026-12-08T19:01:34"
     },
     {
       "source": "hanyoung",
@@ -1040,25 +1059,6 @@
       "firm": "로컬",
       "field": "감사",
       "qualification": "수습CPA",
-      "emp_kind": "정규직",
-      "status": "open",
-      "is_new": false,
-      "title": "[리드넘버 회계법인] 수습 회계사 채용 (5,400)",
-      "company": "리드넘버 회계법인",
-      "deadline": "2026-12-31",
-      "posted_date": "2026-12-04",
-      "location": "서울 구로구",
-      "emp_type": "Full Time",
-      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1792479235002",
-      "dday": 23,
-      "first_seen": "2026-12-04T15:01:37"
-    },
-    {
-      "source": "kicpa_susup",
-      "source_label": "구인(수습CPA)",
-      "firm": "로컬",
-      "field": "감사",
-      "qualification": "수습CPA",
       "emp_kind": "파트타임",
       "status": "open",
       "is_new": false,
@@ -1109,6 +1109,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796634661107",
       "dday": 23,
       "first_seen": "2026-12-07T18:31:31"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": true,
+      "title": "[리드넘버 회계법인] 수습 회계사 채용 (5,400)",
+      "company": "리드넘버 회계법인",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-08",
+      "location": "서울 구로구",
+      "emp_type": "Full Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1792479235002",
+      "dday": 23,
+      "first_seen": "2026-12-08T19:01:34"
     },
     {
       "source": "kicpa_susup",

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T20:31:23",
+  "generated_at": "2026-12-08T21:01:44",
   "soon_days": 7,
   "counts": {
-    "total": 95,
-    "open": 66,
+    "total": 96,
+    "open": 67,
     "closed": 29,
-    "new": 11,
-    "soon": 25,
+    "new": 12,
+    "soon": 26,
     "by_firm": {
       "삼일": 3,
-      "삼정": 7,
+      "삼정": 8,
       "안진": 12,
       "한영": 22,
       "로컬": 47,
@@ -17,12 +17,12 @@
     },
     "by_qualification": {
       "수습CPA": 51,
-      "자격무관": 44
+      "자격무관": 45
     },
     "by_emp_kind": {
       "인턴": 28,
       "정규직": 36,
-      "계약직": 4,
+      "계약직": 5,
       "파트타임": 27
     }
   },
@@ -463,6 +463,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1793864828909",
       "dday": 6,
       "first_seen": "2026-12-08T19:31:35"
+    },
+    {
+      "source": "samjong",
+      "source_label": "삼정KPMG",
+      "firm": "삼정",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "계약직",
+      "status": "open",
+      "is_new": true,
+      "title": "[BD＆Markets] 계약직 채용",
+      "company": "삼정KPMG",
+      "deadline": "2026-12-14",
+      "posted_date": "2026-12-08",
+      "location": "",
+      "emp_type": "신입",
+      "url": "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/DetailInit.hr?jobopen_id=KPMG00000000000000000000001041&receive_div_cd=N",
+      "dday": 6,
+      "first_seen": "2026-12-08T21:01:44"
     },
     {
       "source": "kicpa_susup",

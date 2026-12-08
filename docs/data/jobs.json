@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-08T13:01:43",
+  "generated_at": "2026-12-08T13:31:18",
   "soon_days": 7,
   "counts": {
-    "total": 88,
-    "open": 59,
+    "total": 89,
+    "open": 60,
     "closed": 29,
-    "new": 7,
+    "new": 8,
     "soon": 24,
     "by_firm": {
       "삼일": 3,
       "삼정": 6,
       "안진": 12,
       "한영": 22,
-      "로컬": 41,
+      "로컬": 42,
       "기타": 4
     },
     "by_qualification": {
-      "수습CPA": 45,
+      "수습CPA": 46,
       "자격무관": 43
     },
     "by_emp_kind": {
       "인턴": 27,
       "정규직": 36,
       "계약직": 4,
-      "파트타임": 21
+      "파트타임": 22
     }
   },
   "postings": [
@@ -1073,6 +1073,25 @@
       "first_seen": "2026-12-07T18:31:31"
     },
     {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[삼덕회계법인 수습회계사(파트타임) 채용]",
+      "company": "삼덕회계법인",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-08",
+      "location": "서울 전체",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796703833176",
+      "dday": 23,
+      "first_seen": "2026-12-08T13:31:18"
+    },
+    {
       "source": "kicpa_cpa",
       "source_label": "구인(CPA)",
       "firm": "로컬",
@@ -1627,25 +1646,6 @@
       "source": "hanyoung",
       "source_label": "EY한영",
       "firm": "한영",
-      "field": "딜",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "closed",
-      "is_new": false,
-      "title": "전략·재무자문부문 Deal1팀 단기 인턴",
-      "company": "EY한영",
-      "deadline": "2026-12-06",
-      "posted_date": "2026-12-01",
-      "location": "",
-      "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136227",
-      "dday": -2,
-      "first_seen": ""
-    },
-    {
-      "source": "hanyoung",
-      "source_label": "EY한영",
-      "firm": "한영",
       "field": "감사",
       "qualification": "자격무관",
       "emp_kind": "계약직",
@@ -1658,6 +1658,25 @@
       "location": "",
       "emp_type": "신입/경력",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169",
+      "dday": -2,
+      "first_seen": ""
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "딜",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "closed",
+      "is_new": false,
+      "title": "전략·재무자문부문 Deal1팀 단기 인턴",
+      "company": "EY한영",
+      "deadline": "2026-12-06",
+      "posted_date": "2026-12-01",
+      "location": "",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136227",
       "dday": -2,
       "first_seen": ""
     },

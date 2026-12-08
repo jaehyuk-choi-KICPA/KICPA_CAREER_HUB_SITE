@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-08T16:31:31",
+  "generated_at": "2026-12-08T17:01:35",
   "soon_days": 7,
   "counts": {
-    "total": 91,
-    "open": 62,
+    "total": 92,
+    "open": 63,
     "closed": 29,
-    "new": 8,
+    "new": 9,
     "soon": 24,
     "by_firm": {
       "삼일": 3,
       "삼정": 6,
       "안진": 12,
       "한영": 22,
-      "로컬": 44,
+      "로컬": 45,
       "기타": 4
     },
     "by_qualification": {
-      "수습CPA": 48,
+      "수습CPA": 49,
       "자격무관": 43
     },
     "by_emp_kind": {
       "인턴": 27,
       "정규직": 36,
       "계약직": 4,
-      "파트타임": 24
+      "파트타임": 25
     }
   },
   "postings": [
@@ -843,6 +843,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796711885926",
       "dday": 17,
       "first_seen": "2026-12-08T16:02:06"
+    },
+    {
+      "source": "kicpa_cpa",
+      "source_label": "구인(CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[아르바이트 모집] 채권,채무 조회서 아르바이트 모집합니다.",
+      "company": "동성회계법인",
+      "deadline": "2026-12-28",
+      "posted_date": "2026-12-08",
+      "location": "지역무관 지역무관",
+      "emp_type": "정규직",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796716066525",
+      "dday": 20,
+      "first_seen": "2026-12-08T17:01:35"
     },
     {
       "source": "anjin",

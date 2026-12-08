@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T17:31:26",
+  "generated_at": "2026-12-08T18:02:36",
   "soon_days": 7,
   "counts": {
-    "total": 93,
-    "open": 64,
+    "total": 94,
+    "open": 65,
     "closed": 29,
     "new": 10,
     "soon": 24,
@@ -12,18 +12,18 @@
       "삼정": 6,
       "안진": 12,
       "한영": 22,
-      "로컬": 46,
+      "로컬": 47,
       "기타": 4
     },
     "by_qualification": {
-      "수습CPA": 50,
+      "수습CPA": 51,
       "자격무관": 43
     },
     "by_emp_kind": {
       "인턴": 27,
       "정규직": 36,
       "계약직": 4,
-      "파트타임": 26
+      "파트타임": 27
     }
   },
   "postings": [
@@ -795,7 +795,7 @@
       "qualification": "수습CPA",
       "emp_kind": "파트타임",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "[BDO성현회계법인] Digital Audit팀 파트타임 채용",
       "company": "BDO 성현회계법인",
       "deadline": "2026-12-24",
@@ -1109,6 +1109,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796634661107",
       "dday": 23,
       "first_seen": "2026-12-07T18:31:31"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[동성회계법인] 파트 수습 및 경력 회계사 채용 모집",
+      "company": "동성회계법인",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-08",
+      "location": "서울 전체",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796718854994",
+      "dday": 23,
+      "first_seen": "2026-12-08T18:02:36"
     },
     {
       "source": "kicpa_susup",

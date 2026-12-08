@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-08T17:01:35",
+  "generated_at": "2026-12-08T17:31:26",
   "soon_days": 7,
   "counts": {
-    "total": 92,
-    "open": 63,
+    "total": 93,
+    "open": 64,
     "closed": 29,
-    "new": 9,
+    "new": 10,
     "soon": 24,
     "by_firm": {
       "삼일": 3,
       "삼정": 6,
       "안진": 12,
       "한영": 22,
-      "로컬": 45,
+      "로컬": 46,
       "기타": 4
     },
     "by_qualification": {
-      "수습CPA": 49,
+      "수습CPA": 50,
       "자격무관": 43
     },
     "by_emp_kind": {
       "인턴": 27,
       "정규직": 36,
       "계약직": 4,
-      "파트타임": 25
+      "파트타임": 26
     }
   },
   "postings": [
@@ -1109,6 +1109,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796634661107",
       "dday": 23,
       "first_seen": "2026-12-07T18:31:31"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[삼덕회계법인][송파지점] Part Time 수습회계사 채용 공고",
+      "company": "삼덕회계법인",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-08",
+      "location": "서울 송파구",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796718210273",
+      "dday": 23,
+      "first_seen": "2026-12-08T17:31:26"
     },
     {
       "source": "kicpa_susup",

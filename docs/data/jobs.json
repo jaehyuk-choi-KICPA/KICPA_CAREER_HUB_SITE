@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-09T18:01:44",
+  "generated_at": "2026-12-09T18:31:37",
   "soon_days": 7,
   "counts": {
-    "total": 99,
-    "open": 68,
+    "total": 100,
+    "open": 69,
     "closed": 31,
     "new": 12,
     "soon": 23,
     "by_firm": {
       "삼일": 3,
       "삼정": 8,
-      "안진": 13,
+      "안진": 14,
       "한영": 21,
       "로컬": 50,
       "기타": 4
     },
     "by_qualification": {
       "수습CPA": 53,
-      "자격무관": 46
+      "자격무관": 47
     },
     "by_emp_kind": {
-      "인턴": 28,
+      "인턴": 29,
       "정규직": 37,
       "계약직": 5,
       "파트타임": 29
@@ -1042,7 +1042,7 @@
       "qualification": "수습CPA",
       "emp_kind": "파트타임",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "[동성회계법인] 파트 수습 및 경력 회계사 채용 모집",
       "company": "동성회계법인",
       "deadline": "2026-12-31",
@@ -1242,6 +1242,25 @@
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5267",
       "dday": 23,
       "first_seen": "2026-12-04T13:36:21"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": true,
+      "title": "경영자문부문 통합 인턴십",
+      "company": "딜로이트 안진",
+      "deadline": "2027-01-07",
+      "posted_date": "2026-12-09",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5270",
+      "dday": 29,
+      "first_seen": "2026-12-09T18:31:37"
     },
     {
       "source": "kicpa_susup",

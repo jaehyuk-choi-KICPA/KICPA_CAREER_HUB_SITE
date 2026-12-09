@@ -997,7 +997,8 @@
     "uid": "kicpa_susup:1795134779617",
     "first_seen": "2026-12-09T16:01:40",
     "last_seen": "2026-12-09",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-09"
   },
   "anjin:5259": {
     "source": "anjin",
@@ -1091,7 +1092,8 @@
     "uid": "kicpa_susup:1796262939953",
     "first_seen": "2026-12-09T16:01:40",
     "last_seen": "2026-12-09",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-09"
   },
   "hanyoung:136460": {
     "source": "hanyoung",
@@ -1185,7 +1187,8 @@
     "uid": "kicpa_susup:1796343182034",
     "first_seen": "2026-12-09T16:01:40",
     "last_seen": "2026-12-09",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-09"
   },
   "kicpa_susup:1796346732111": {
     "source": "kicpa_susup",
@@ -1829,6 +1832,7 @@
     "uid": "anjin:5269",
     "first_seen": "2026-12-09T16:01:40",
     "last_seen": "2026-12-09",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-09"
   }
 }

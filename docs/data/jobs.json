@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-09T13:32:45",
+  "generated_at": "2026-12-09T14:01:44",
   "soon_days": 7,
   "counts": {
-    "total": 96,
-    "open": 65,
+    "total": 97,
+    "open": 66,
     "closed": 31,
-    "new": 10,
+    "new": 11,
     "soon": 23,
     "by_firm": {
       "삼일": 3,
       "삼정": 8,
       "안진": 12,
       "한영": 21,
-      "로컬": 48,
+      "로컬": 49,
       "기타": 4
     },
     "by_qualification": {
-      "수습CPA": 51,
+      "수습CPA": 52,
       "자격무관": 45
     },
     "by_emp_kind": {
       "인턴": 27,
       "정규직": 37,
       "계약직": 5,
-      "파트타임": 27
+      "파트타임": 28
     }
   },
   "postings": [
@@ -1166,6 +1166,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796703833176",
       "dday": 22,
       "first_seen": "2026-12-08T13:31:18"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[우덕회계법인] 파트타임 신입수습회계사 모집공고",
+      "company": "우덕회계법인",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-09",
+      "location": "서울 송파구",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796790715261",
+      "dday": 22,
+      "first_seen": "2026-12-09T14:01:44"
     },
     {
       "source": "kicpa_cpa",

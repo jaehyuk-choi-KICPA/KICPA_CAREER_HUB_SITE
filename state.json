@@ -1206,7 +1206,8 @@
     "uid": "kicpa_cpa:1796345652921",
     "first_seen": "2026-12-10T10:31:33",
     "last_seen": "2026-12-10",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-10"
   },
   "anjin:5267": {
     "source": "anjin",

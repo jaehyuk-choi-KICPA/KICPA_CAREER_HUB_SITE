@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T17:01:41",
+  "generated_at": "2026-12-11T17:31:49",
   "soon_days": 7,
   "counts": {
     "total": 102,
     "open": 72,
     "closed": 30,
-    "new": 6,
+    "new": 7,
     "soon": 31,
     "by_firm": {
       "삼일": 3,
@@ -695,25 +695,6 @@
     {
       "source": "kicpa_susup",
       "source_label": "구인(수습CPA)",
-      "firm": "기타",
-      "field": "기타",
-      "qualification": "수습CPA",
-      "emp_kind": "정규직",
-      "status": "open",
-      "is_new": false,
-      "title": "[한국신용평가] 정규직 연구원(Analyst) 채용(수습 미수료 회계사)",
-      "company": "한국신용평가(주)",
-      "deadline": "2026-12-21",
-      "posted_date": "2026-12-07",
-      "location": "서울 영등포구",
-      "emp_type": "Full Time",
-      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795572934794",
-      "dday": 10,
-      "first_seen": "2026-12-07T10:31:34"
-    },
-    {
-      "source": "kicpa_susup",
-      "source_label": "구인(수습CPA)",
       "firm": "로컬",
       "field": "감사",
       "qualification": "수습CPA",
@@ -729,6 +710,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796709985507",
       "dday": 10,
       "first_seen": "2026-12-08T15:31:33"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "기타",
+      "field": "기타",
+      "qualification": "수습CPA",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": true,
+      "title": "[한국신용평가] 정규직 연구원(Analyst) 채용(수습 미수료 회계사)",
+      "company": "한국신용평가(주)",
+      "deadline": "2026-12-21",
+      "posted_date": "2026-12-11",
+      "location": "서울 영등포구",
+      "emp_type": "Full Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795572934794",
+      "dday": 10,
+      "first_seen": "2026-12-11T17:31:49"
     },
     {
       "source": "anjin",

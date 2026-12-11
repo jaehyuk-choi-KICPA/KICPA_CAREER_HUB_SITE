@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-11T15:31:34",
+  "generated_at": "2026-12-11T16:01:38",
   "soon_days": 7,
   "counts": {
-    "total": 101,
-    "open": 71,
+    "total": 102,
+    "open": 72,
     "closed": 30,
-    "new": 6,
+    "new": 7,
     "soon": 31,
     "by_firm": {
       "삼일": 3,
       "삼정": 6,
       "안진": 14,
       "한영": 22,
-      "로컬": 52,
+      "로컬": 53,
       "기타": 4
     },
     "by_qualification": {
-      "수습CPA": 54,
+      "수습CPA": 55,
       "자격무관": 47
     },
     "by_emp_kind": {
       "인턴": 29,
       "정규직": 35,
       "계약직": 6,
-      "파트타임": 31
+      "파트타임": 32
     }
   },
   "postings": [
@@ -511,15 +511,15 @@
       "emp_kind": "인턴",
       "status": "open",
       "is_new": true,
-      "title": "컨설팅부문 AID팀 인턴",
+      "title": "마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴",
       "company": "EY한영",
       "deadline": "2026-12-17",
       "posted_date": "2026-12-11",
       "location": "",
-      "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137236",
+      "emp_type": "신입",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134111",
       "dday": 6,
-      "first_seen": "2026-12-11T13:31:33"
+      "first_seen": "2026-12-11T15:01:27"
     },
     {
       "source": "hanyoung",
@@ -530,15 +530,15 @@
       "emp_kind": "인턴",
       "status": "open",
       "is_new": true,
-      "title": "마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴",
+      "title": "컨설팅부문 AID팀 인턴",
       "company": "EY한영",
       "deadline": "2026-12-17",
       "posted_date": "2026-12-11",
       "location": "",
-      "emp_type": "신입",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134111",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137236",
       "dday": 6,
-      "first_seen": "2026-12-11T15:01:27"
+      "first_seen": "2026-12-11T13:31:33"
     },
     {
       "source": "anjin",
@@ -1244,6 +1244,25 @@
       "first_seen": "2026-12-10T14:01:34"
     },
     {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[하나회계법인] 2027년 1월 파트타임 수습공인회계사 채용 (1개월, 재택근무 가능)",
+      "company": "하나회계법인",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-11",
+      "location": "서울 강남구",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796970805568",
+      "dday": 20,
+      "first_seen": "2026-12-11T16:01:38"
+    },
+    {
       "source": "kicpa_cpa",
       "source_label": "구인(CPA)",
       "firm": "로컬",
@@ -1779,25 +1798,6 @@
       "source": "hanyoung",
       "source_label": "EY한영",
       "firm": "한영",
-      "field": "딜",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "closed",
-      "is_new": false,
-      "title": "전략·재무자문부문 Deal1팀 단기 인턴",
-      "company": "EY한영",
-      "deadline": "2026-12-06",
-      "posted_date": "2026-12-01",
-      "location": "",
-      "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136227",
-      "dday": -5,
-      "first_seen": ""
-    },
-    {
-      "source": "hanyoung",
-      "source_label": "EY한영",
-      "firm": "한영",
       "field": "감사",
       "qualification": "자격무관",
       "emp_kind": "계약직",
@@ -1810,6 +1810,25 @@
       "location": "",
       "emp_type": "신입/경력",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169",
+      "dday": -5,
+      "first_seen": ""
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "딜",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "closed",
+      "is_new": false,
+      "title": "전략·재무자문부문 Deal1팀 단기 인턴",
+      "company": "EY한영",
+      "deadline": "2026-12-06",
+      "posted_date": "2026-12-01",
+      "location": "",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136227",
       "dday": -5,
       "first_seen": ""
     },

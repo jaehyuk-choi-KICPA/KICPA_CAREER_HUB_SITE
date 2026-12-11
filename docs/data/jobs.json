@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-11T20:01:52",
+  "generated_at": "2026-12-11T20:31:45",
   "soon_days": 7,
   "counts": {
-    "total": 102,
-    "open": 72,
+    "total": 103,
+    "open": 73,
     "closed": 30,
-    "new": 7,
+    "new": 8,
     "soon": 32,
     "by_firm": {
       "삼일": 3,
       "삼정": 6,
       "안진": 14,
       "한영": 22,
-      "로컬": 53,
+      "로컬": 54,
       "기타": 4
     },
     "by_qualification": {
-      "수습CPA": 55,
+      "수습CPA": 56,
       "자격무관": 47
     },
     "by_emp_kind": {
       "인턴": 29,
-      "정규직": 35,
+      "정규직": 36,
       "계약직": 6,
       "파트타임": 32
     }
@@ -1242,6 +1242,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796878051885",
       "dday": 20,
       "first_seen": "2026-12-10T14:01:34"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": true,
+      "title": "장기해외출장 가능한 수습회계사님 채용원합니다.",
+      "company": "해든회계법인",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-11",
+      "location": "지역무관 지역무관",
+      "emp_type": "Full Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796987397232",
+      "dday": 20,
+      "first_seen": "2026-12-11T20:31:45"
     },
     {
       "source": "kicpa_susup",

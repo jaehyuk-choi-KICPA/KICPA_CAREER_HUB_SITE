@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T18:31:31",
+  "generated_at": "2026-12-11T19:01:41",
   "soon_days": 7,
   "counts": {
     "total": 102,
     "open": 72,
     "closed": 30,
     "new": 7,
-    "soon": 31,
+    "soon": 32,
     "by_firm": {
       "삼일": 3,
       "삼정": 6,
@@ -351,6 +351,25 @@
       "first_seen": "2026-12-10T16:31:41"
     },
     {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": false,
+      "title": "회계감사부문 행정지원인턴",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-15",
+      "posted_date": "2026-11-20",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5252",
+      "dday": 4,
+      "first_seen": "2026-11-20T16:31:23"
+    },
+    {
       "source": "kicpa_susup",
       "source_label": "구인(수습CPA)",
       "firm": "로컬",
@@ -634,25 +653,6 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796620007242",
       "dday": 9,
       "first_seen": "2026-12-07T14:31:43"
-    },
-    {
-      "source": "anjin",
-      "source_label": "딜로이트안진",
-      "firm": "안진",
-      "field": "감사",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "open",
-      "is_new": false,
-      "title": "회계감사부문 행정지원인턴",
-      "company": "딜로이트 안진",
-      "deadline": "2026-12-21",
-      "posted_date": "2026-11-20",
-      "location": "",
-      "emp_type": "",
-      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5252",
-      "dday": 10,
-      "first_seen": "2026-11-20T16:31:23"
     },
     {
       "source": "anjin",

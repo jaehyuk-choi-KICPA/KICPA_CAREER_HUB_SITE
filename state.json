@@ -1870,7 +1870,8 @@
     "uid": "hanyoung:137236",
     "first_seen": "2026-12-11T13:31:33",
     "last_seen": "2026-12-11",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-11"
   },
   "hanyoung:137237": {
     "source": "hanyoung",
@@ -1888,6 +1889,7 @@
     "uid": "hanyoung:137237",
     "first_seen": "2026-12-11T13:31:33",
     "last_seen": "2026-12-11",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-11"
   }
 }

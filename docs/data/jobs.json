@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-11T14:31:22",
+  "generated_at": "2026-12-11T15:01:27",
   "soon_days": 7,
   "counts": {
-    "total": 100,
-    "open": 70,
+    "total": 101,
+    "open": 71,
     "closed": 30,
-    "new": 5,
-    "soon": 30,
+    "new": 6,
+    "soon": 31,
     "by_firm": {
       "삼일": 3,
       "삼정": 6,
       "안진": 14,
-      "한영": 21,
+      "한영": 22,
       "로컬": 52,
       "기타": 4
     },
     "by_qualification": {
       "수습CPA": 54,
-      "자격무관": 46
+      "자격무관": 47
     },
     "by_emp_kind": {
-      "인턴": 28,
+      "인턴": 29,
       "정규직": 35,
       "계약직": 6,
       "파트타임": 31
@@ -501,6 +501,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796954833186",
       "dday": 6,
       "first_seen": "2026-12-11T11:32:34"
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": true,
+      "title": "마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴",
+      "company": "EY한영",
+      "deadline": "2026-12-17",
+      "posted_date": "2026-12-11",
+      "location": "",
+      "emp_type": "신입",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134111",
+      "dday": 6,
+      "first_seen": "2026-12-11T15:01:27"
     },
     {
       "source": "hanyoung",

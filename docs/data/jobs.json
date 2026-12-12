@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T14:01:30",
+  "generated_at": "2026-12-12T14:31:26",
   "soon_days": 7,
   "counts": {
     "total": 95,
     "open": 62,
     "closed": 33,
-    "new": 5,
+    "new": 4,
     "soon": 23,
     "by_firm": {
       "삼일": 3,
@@ -1080,7 +1080,7 @@
       "qualification": "자격무관",
       "emp_kind": "계약직",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "계약직 직원채용 (연말정산, 부가세, 법인세 기간동안의 신고업무)",
       "company": "동성회계법인",
       "deadline": "2026-12-31",

@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-14T14:31:33",
+  "generated_at": "2026-12-14T15:01:34",
   "soon_days": 7,
   "counts": {
-    "total": 91,
-    "open": 58,
+    "total": 92,
+    "open": 59,
     "closed": 33,
-    "new": 5,
-    "soon": 27,
+    "new": 6,
+    "soon": 28,
     "by_firm": {
       "삼일": 3,
       "삼정": 2,
       "안진": 13,
       "한영": 23,
-      "로컬": 46,
+      "로컬": 47,
       "기타": 4
     },
     "by_qualification": {
-      "수습CPA": 46,
+      "수습CPA": 47,
       "자격무관": 45
     },
     "by_emp_kind": {
       "인턴": 27,
       "정규직": 37,
       "계약직": 4,
-      "파트타임": 23
+      "파트타임": 24
     }
   },
   "postings": [
@@ -140,6 +140,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796696150761",
       "dday": 1,
       "first_seen": "2026-12-08T11:31:29"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[회계법인 나루] 수습CPA 파트타임 공고 모집",
+      "company": "회계법인 나루",
+      "deadline": "2026-12-15",
+      "posted_date": "2026-12-14",
+      "location": "서울 강남구",
+      "emp_type": "Full Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797227905185",
+      "dday": 1,
+      "first_seen": "2026-12-14T15:01:34"
     },
     {
       "source": "hanyoung",

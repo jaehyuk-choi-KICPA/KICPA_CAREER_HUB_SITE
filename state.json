@@ -1738,7 +1738,8 @@
     "uid": "kicpa_susup:1797214952327",
     "first_seen": "2026-12-14T11:31:27",
     "last_seen": "2026-12-14",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-14"
   },
   "kicpa_susup:1797214294238": {
     "source": "kicpa_susup",
@@ -1756,7 +1757,8 @@
     "uid": "kicpa_susup:1797214294238",
     "first_seen": "2026-12-14T11:31:27",
     "last_seen": "2026-12-14",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-14"
   },
   "kicpa_susup:1797214206745": {
     "source": "kicpa_susup",
@@ -1774,6 +1776,7 @@
     "uid": "kicpa_susup:1797214206745",
     "first_seen": "2026-12-14T11:31:27",
     "last_seen": "2026-12-14",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-14"
   }
 }

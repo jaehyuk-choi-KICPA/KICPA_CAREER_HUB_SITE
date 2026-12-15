@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T14:31:34",
+  "generated_at": "2026-12-15T15:01:49",
   "soon_days": 7,
   "counts": {
     "total": 95,
     "open": 60,
     "closed": 35,
-    "new": 8,
+    "new": 7,
     "soon": 28,
     "by_firm": {
       "삼일": 3,
@@ -92,7 +92,7 @@
       "qualification": "수습CPA",
       "emp_kind": "파트타임",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "[회계법인 나루] 수습CPA 파트타임 공고 모집",
       "company": "회계법인 나루",
       "deadline": "2026-12-15",
@@ -959,25 +959,6 @@
       "first_seen": "2026-12-11T20:31:45"
     },
     {
-      "source": "kicpa_susup",
-      "source_label": "구인(수습CPA)",
-      "firm": "로컬",
-      "field": "감사",
-      "qualification": "수습CPA",
-      "emp_kind": "파트타임",
-      "status": "open",
-      "is_new": false,
-      "title": "[하나회계법인] 2027년 1월 파트타임 수습공인회계사 채용 (1개월, 재택근무 가능)",
-      "company": "하나회계법인",
-      "deadline": "2026-12-31",
-      "posted_date": "2026-12-11",
-      "location": "서울 강남구",
-      "emp_type": "Part Time",
-      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796970805568",
-      "dday": 16,
-      "first_seen": "2026-12-11T16:01:38"
-    },
-    {
       "source": "kicpa_cpa",
       "source_label": "구인(CPA)",
       "firm": "로컬",
@@ -995,6 +976,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796965966702",
       "dday": 16,
       "first_seen": "2026-12-11T14:31:22"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": false,
+      "title": "[하나회계법인] 2027년 1월 파트타임 수습공인회계사 채용 (1개월, 재택근무 가능)",
+      "company": "하나회계법인",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-11",
+      "location": "서울 강남구",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796970805568",
+      "dday": 16,
+      "first_seen": "2026-12-11T16:01:38"
     },
     {
       "source": "kicpa_susup",

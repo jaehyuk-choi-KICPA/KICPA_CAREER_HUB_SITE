@@ -1168,7 +1168,8 @@
     "uid": "kicpa_cpa:1796634661107",
     "first_seen": "2026-12-15T13:31:30",
     "last_seen": "2026-12-15",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-15"
   },
   "kicpa_susup:1796696150761": {
     "source": "kicpa_susup",
@@ -1851,6 +1852,7 @@
     "uid": "kicpa_susup:1797308934200",
     "first_seen": "2026-12-15T13:31:30",
     "last_seen": "2026-12-15",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-15"
   }
 }

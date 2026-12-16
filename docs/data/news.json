@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:02:01",
+  "generated_at": "2026-12-17T02:31:45",
   "items": [
     {
       "source": "gnews_세무",
@@ -75,12 +75,6 @@
           "title": "기업 법인세 71조원…SK하이닉스·삼성전자가 58% 차지",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2Nkw3REtDSDdRbVkzQkFNblF0dllPRzJJVzJzczY4aWFVM01xVU1CNUhXb0poNzRxZ3Y5bDNKcUplUDZ2UWZYOHhoLTRYdnM2TnBaSk52bkI1YlBnMnptTTE0NG9oRFVXS25vSnFB?oc=5",
           "source_label": "비즈니스플러스",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "500대 기업 3분기까지 법인세 71조원…삼전닉스가 58% 차지",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hTG1RU0dMVXd4THpZRzFKLS0wcWkwSXc0VDhxWUNoeHVSaWhPZjA0MkZPbm1zRU1BMWN2QWF5c21XTktYN1Q0X1liMFNtSFVHaE9BbTJUVWNfb01uLUQ1dGQ3d1J3Vi1O?oc=5",
-          "source_label": "한국NGO신문",
           "published": "2026-12-15"
         },
         {
@@ -240,12 +234,6 @@
           "published": "2026-12-15"
         },
         {
-          "title": "SK하이닉스·삼성전자, 3분기까지 법인세 41조원 납부…전체의 58%",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zWnVLSC1ZeWJVMW1kUFJFQUZuZE8xRVNyaTNxU1FDc3NoMEdzdkxCX2JOc2QzRnJyaENpdGFjeUNBVUdzYy1WeDVHbGJNeGpqZzlLeXFlYw?oc=5",
-          "source_label": "세계비즈",
-          "published": "2026-12-15"
-        },
-        {
           "title": "500대 기업 법인세 58% '삼전닉스'가 냈다…3분기 누적 41조원 육박",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xLTFBN0Q0OUFJX3Z6TlNFeUhMckpHNTZFdE96a3ByNm1EN01ocjJudmtXamxxcGFfWnBkUlJQbnZReFM4N1dsM2FOSzdJUU1CSV8wQzlaUWs5dzcxcnkyeA?oc=5",
           "source_label": "아시아경제",
@@ -329,15 +317,7 @@
       "published": "2026-12-16",
       "published_at": "2026-12-16T08:31:17",
       "summary": "",
-      "category": "세무",
-      "dupes": [
-        {
-          "title": "보험사 배당 빗장 풀리나…법인세 4조원·판매 경쟁은 부담",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52dDJiMktXNkJXaHdUejBiaWNFT0pSelRHSUVtU1FzZnlHZmg3SmV4UHBsd3pTWTlYMFVyZUE5SVNaX1dyc0Rlci1TYUszVURtYW05NTJ5dXR5ZGZ0WTI5VXdWQ2hLUlEzNFZjUw?oc=5",
-          "source_label": "메디컬투데이",
-          "published": "2026-12-15"
-        }
-      ]
+      "category": "세무"
     },
     {
       "source": "gnews_감사_2",
@@ -634,16 +614,6 @@
       "category": "세무"
     },
     {
-      "source": "gnews_감사",
-      "source_label": "Chosunbiz",
-      "title": "[인사] 금융감독원",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRlNpWW5LckloYi0xWjVJYXhBQmNZV2xmNDIxWkNDZVUyNHMtNVBma05ZT0JBZUVqcUM1dXBNdmttV0dlVFNibDdmcFNkTlpSTnA0NjNjSjFFeXVEb0lydWJFS2h6ZHg1Y1VYWElpemdQWWVPZFd3TnBZeEZyVlRiWGw2TTlUdUXSAZsBQVVfeXFMTUJyaTlaNlIxbGh0M2ZqWGxFWFpYTC1BT1EzUmFaOE5mN1FfbnNvS2dhMmlTUU1EMzc0a3lEbmU3WFo5NURYYXJDVHkxeFB3LWRPUm41czdWUll0dF9iNkNaNHY3UGMtbHpEM2gzenN4bTFMejJuclN0QVFtMzNLZjdWaTdkYnE4TmZBdjJCeWtObGstbVN5bTNwZWM?oc=5",
-      "published": "2026-12-16",
-      "published_at": "2026-12-16T05:51:00",
-      "summary": "",
-      "category": "감사"
-    },
-    {
       "source": "gnews_세무",
       "source_label": "복지투데이",
       "title": "상속·증여세부터 종합소득세까지 일대일 해결… 인천 남동구, 마을세무사 무료상담 성료",
@@ -681,7 +651,15 @@
       "published": "2026-12-16",
       "published_at": "2026-12-16T00:19:31",
       "summary": "",
-      "category": "세무"
+      "category": "세무",
+      "dupes": [
+        {
+          "title": "'법인세법 등 세법개정안' 국무회의 통과 내년 1월 1일 시행",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11dDJZdHllYnl3SWpvRnpGYWNhS2lyMnRLOXM5NmpZTVJERHVidWVQLWxpUVRqMFdUaHpGOFhGSV9rejlyM3ZTLUJvdzdRWXBtSm4tbzdqcU1rVENGbUtJ?oc=5",
+          "source_label": "조세일보",
+          "published": "2026-12-15"
+        }
+      ]
     },
     {
       "source": "gnews_세무",
@@ -824,6 +802,12 @@
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sT3VlUDlidkxPMC04dU1UVGVsSTJOYUNTWEdRaWloQlFCZi1hOUtmaDYxYmowS0RVZy1ubEZGWERUbjdqR2NuLUZWdG9TbGkwTFFWclM1TDBzeWZZNG0ydzVR?oc=5",
           "source_label": "경기신문",
           "published": "2026-12-13"
+        },
+        {
+          "title": "인천공항공사, 감사인대회 2관왕… 청렴 최우수·감사원장 표창",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KbmQ4WWxmMmZqaDc3Y2llR2FqQ3U0cTNSV3JjS3IyZDRJVTdWeVo5U1ZCTlNQaVFrc1gzTVFqdmFBZEI3a2d1SF9jcERKbzl1RzIxQlVlektmcmREWlZEMw?oc=5",
+          "source_label": "아시아경제",
+          "published": "2026-12-13"
         }
       ]
     },
@@ -857,12 +841,6 @@
       "summary": "",
       "category": "세무",
       "dupes": [
-        {
-          "title": "韓 재산세수 비중 3년 연속 1위…거래세·상속증여세 집중",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50RGJpeGdsbGhrWTZ5Z2l1bEtzeW9GamFWc2pveGJ2ZFQ1MFJVOTB4NkVPRGFzZk54dVhiSlMtY2w3ZG1RU3J3UDBQbzNfTHVrNU9EUzlEWU4wUTROQkVwUk5KUXVIUjFPSlVMSDdpY9IBc0FVX3lxTE4yZ0wwbndlNkdYNkhmRGtfcnVWM2c5bjdrUmU5Ym16OG1JNDhrR3hKMmhsSTIxay1SWG05cl9CM3BDeFI0MUo3ZzcwYUZsemxuQ3BoZTdROGJ5dEd0UGlPTTBfZXRmeE11MV9Fc0haejhDQWM?oc=5",
-          "source_label": "뉴스웍스",
-          "published": "2026-12-13"
-        },
         {
           "title": "재산 관련 세수 비중 OECD 3년 연속 1위…거래세·상속증여세도 최고",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50WElwZHpjS0I0RURVd2RVbGNaaUZMaDB4SzVndDdHanV0NTVYVkhmQTBHS05CanJFR1E2NVB1T0RXNGF4WXMwMHhYVUtaVGdIcUU5ZUNpR2pXMm1JUUh6U2FCLW5LQm9vbXc?oc=5",
@@ -1132,6 +1110,16 @@
       "published_at": "2026-12-02T07:39:00",
       "summary": "",
       "category": "감사"
+    },
+    {
+      "source": "gnews_세무",
+      "source_label": "한국세정신문",
+      "title": "국세청 조사분석과, 세무조사 법률지원 총괄…국제조세 소송 변호사 2명 증원",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLTXhLaXljajZtVE5jakl3R1RhdF9KNHQzd3ZnUWFMbXFGNlU5NFZFVXd0eVdNM3JrVnJtTUI3TGhtdFNRZ3lOR2dRX3pHU3pIVVUwWVllOTlOQ0FzU0twb2Nyek0?oc=5",
+      "published": "2026-11-30",
+      "published_at": "2026-11-30T08:00:00",
+      "summary": "",
+      "category": "세무"
     },
     {
       "source": "gnews_감사_2",

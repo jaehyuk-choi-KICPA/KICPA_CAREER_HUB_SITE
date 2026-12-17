@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:03:03",
+  "generated_at": "2026-12-18T05:02:07",
   "categories": [
     "반도체·전자",
     "자동차·모빌리티",
@@ -255,6 +255,54 @@
   "dart_url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm={q}",
   "items": [
     {
+      "source": "gnews_ind_금융·보험",
+      "source_label": "머니투데이",
+      "title": "'배당 잔치' 연 GA… 보험사엔 그림의 떡",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MODF0a0R4MWdjXzZ6VkxUU2piX2ZwWHp3TF9TX3hkdHB5ZEpKRjE0TURoYUI5OEZnd2hhdHd5QWhvYzdPSDZKNk9TZGN4ZFQ5Y3FSY1FFb1A2TTNGWkZKN0llRXhfWk1Od0hZ0gFwQVVfeXFMTXNCWkxqZE54aDZsQjB1QVBRdXM0by0wVkZGNEpodWZOdnBxSFVTeVY5eGJwa0J5eHRuWUJUaFA4QVAzZ1R2TGQxUVI4Q3IzZzkwUVZyaURQVWVPYTVUdUJSYUVNNzlQYmx2ZjNxNU9DMg?oc=5",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T19:01:00",
+      "category": "금융·보험",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_자동차·모빌리티",
+      "source_label": "머니투데이",
+      "title": "LG엔솔, 배터리 수주 분석 '14일 → 1시간'",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yX1N0WVEzczhTc1RVdW1pa1ZuZkM3d0pnUnlUV3ZLV0hBSUJRdHAwS2dNcUtHRmg3VV9zSWg0ODQ3Ql9IdGUyMHhSZWI3TnVTcUpJRFRBOU1wSnNyVlBSdFBZRm85TGp6YTZIN9IBckFVX3lxTE8tVjR6LWV2ZGJGdC1GbUdvSWhnLS1GazMyRE0zT2dKMzZqOUJ1OXpyZE43MzJReDFfOHBIeUFtbm5OeHlaclFyWjd0SlBlN052eWo0UjN4MmhxWV91NVc0OUVVc1A0OW0yTkctR2Y2OV9FQQ?oc=5",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T18:56:00",
+      "category": "자동차·모빌리티",
+      "companies": [
+        "LG에너지솔루션"
+      ],
+      "dupes": [
+        {
+          "title": "LG엔솔 46시리즈 배터리, 中 체리차용 팩 첫 출하…수주 1년 반 만",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxUnhqaDVBdkpQa1NGMlhBeHlSSThOV2lFNjFEMkdQdEgyN0JERWl0VktFSXdsSGhKZDRZZDZiT1hoOUQzaWNsWDhJSHBOMEx2MDYzeXFUV19NSUxwS09fclJmMFlLNHNiWVdjX2NYSDBkVGpN?oc=5",
+          "source_label": "파이낸셜포스트",
+          "published": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "source": "gnews_ind_통신·미디어·엔터",
+      "source_label": "한국기업평판연구소 브랜드평판지수",
+      "title": "2026년 12월 섬유의류 상장기업 브랜드평판 1위",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96TndFTW50ckF0clpBU0Q5UzJVdHlCeHdpcHRaNC1sbXRkNmtEbDhHY2NFcUFTa082VEZNd2pDZ0hydEU5QW9BQjgxNThiVkZfLWgxWUNPTjhaSXFsbFdHNGNINA?oc=5",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T18:43:45",
+      "category": "통신·미디어·엔터",
+      "companies": [],
+      "dupes": [
+        {
+          "title": "2026년 12월 건강관리기술 상장기업 브랜드평판 1위",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXOHYyTC1CS1I4YXZaLUt4aG05TUxjZTlzaW5XWEZoQnA1Z3ZxcF9VNkpmOUlHS05LRUw4bnFGTjBwYXdjbGdrUmttaWIycDdyaHExRG5DUG1wM0M3S1NnZ3hsNA?oc=5",
+          "source_label": "한국기업평판연구소 브랜드평판지수",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
       "source": "gnews_ind_에너지·화학",
       "source_label": "디일렉",
       "title": "SK이노베이션, SK인천석유화학 지분 50% 매각",
@@ -267,9 +315,9 @@
       ],
       "dupes": [
         {
-          "title": "추형욱의 SK이노베이션, SK인천석유화학 지분 50% 비톨에 매각...공동경영 나서",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZU211RjhuekhmaUhtaENINzdUSTBnajdjdnlxMTZFcUVSYVZBN2FEbE94ZmJtcWRiZkxSaFl4QmRqX2twX1dhdkpuS2lMdDFYQjA0UHFRbW9hZnk2MC0tNjRoS0pkU1E?oc=5",
-          "source_label": "팍스경제TV",
+          "title": "SK이노, 비톨과 SK인천석유화학 공동경영…각각 지분 50% 확보",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hRzBDNUhRYzZqSmFxTnU1d2h4VUV2YVJxNHFYb0NZMVFCU21BNXY2bzl0WWpJY3lUbUpxR1UyVXdVczg5SXlWU1VXSlF3Zw?oc=5",
+          "source_label": "전자신문",
           "published": "2026-12-17"
         },
         {
@@ -294,26 +342,32 @@
     },
     {
       "source": "gnews_ind_유통·소비재",
-      "source_label": "중앙일보",
-      "title": "신세계 강남점, 국내 첫 ‘4조 매출 백화점’ 됐다",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OcnJEZXlrbmIzQ2dqM3NxMnRCZG5fYm9ZamZvdVByV0xCem9TbjZxUkRnbUFjVlR0UlIwX0FFUy1teGRqam0ybU81YmR5cVJTRDhYbzB3?oc=5",
+      "source_label": "조선일보",
+      "title": "신세계 강남점, 연매출 4조 돌파… 영국 해러즈와 어깨 나란히",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdzNyUTFwUHhrMUJ5QkdxLV9sbnk4dV9JSUdzSktjVjFPNmlGTjFVQXlMYjB5SFQ0UmpJR1h0QjNRclppVUlvVHJwLU9UNkM3MnE4NTBoR0xtNlBkclJVVVFwbTVfY210ZlpQUTFjT2pFb1R0alJKNnlMV29OTWlMa3lJZi02QzJtSUE?oc=5",
       "published": "2026-12-17",
-      "published_at": "2026-12-17T15:02:00",
+      "published_at": "2026-12-17T15:32:00",
       "category": "유통·소비재",
       "companies": [
         "신세계"
       ],
       "dupes": [
         {
-          "title": "신세계 강남점, 국내 백화점 첫 단일 점포 연매출 4조 원",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uQ01pcnlDQXg0NVRtSFBRWFNMZmZtbERnNVpKd3A1bnphOUtBalowUXFNemRjaU1qdjhYYnNUWGIwTFNfTTJlckl4VkpVNTkyc3JOam9Ha3R0N29HYTJEUXExOEhhOGtjazltMXFrdmxhZDJ1?oc=5",
-          "source_label": "부산일보",
+          "title": "신세계 강남점, 국내 첫 연매출 4조 돌파…글로벌 백화점과 어깨 나란히",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiSktXUS1WZmx3dzNXRm1IeUpBYnBVVE43dnF2WnpjLWFGQjZGVFVYZllMcmxRLWI2UGR6UDg0MG5HN1Z5SzJPUjFmWXA2TUVlV0pVd0tJaGdid3RlN20zY3hoenAxaURacE4yZ3RDNNIBc0FVX3lxTE5RY2xBbUZmVVEtdHd1cW85UzI4WEFxbXFmdUVCQlZldmtEZ25EREdNRFVwTWNNSG1HYTNLLWlYNUFXTmJvaVNORVpTODFuVEd1cjc1aEt3ZldBMUFwMnlXZkpROFRrRXZTdkI1LUVrX1RVeGc?oc=5",
+          "source_label": "뉴스웍스",
           "published": "2026-12-17"
         },
         {
           "title": "신세계 강남점, 국내 백화점 최초 연매출 4조 돌파…해외 명품 백화점과 어깨 나란히",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84b2N4WXl6cUtwZUNieVRqd1gwWjR0LXRJMUpBLS1RR2E5ZkJuNnQ3UlI1bHR3cThDN0ppSkxuaXdEclQ5bXhpSEhEMEdVQVdTN1g1QUJTaUlwNmg5LVpKRk1JaXoxdm5HTEdzQXF6bw?oc=5",
           "source_label": "전남일보|진일보",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "신세계 강남점, 국내 첫 ‘4조 매출 백화점’ 됐다",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OcnJEZXlrbmIzQ2dqM3NxMnRCZG5fYm9ZamZvdVByV0xCem9TbjZxUkRnbUFjVlR0UlIwX0FFUy1teGRqam0ybU81YmR5cVJTRDhYbzB3?oc=5",
+          "source_label": "중앙일보",
           "published": "2026-12-17"
         },
         {
@@ -341,21 +395,15 @@
           "published": "2026-12-17"
         },
         {
-          "title": "신세계백화점 강남점, 국내 최초 연매출 4조원 돌파…이세탄 신주쿠와 나란히",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zUlhXdUVEajBwMTl6Y05DMXdYdmdHbURIdFppQ1ZGX1lYZU1uZ0pmbk5SZ3FHbU1HSFJnWmJqWm4wZFJSTG8xMlRyV3VXVS10OUhPWnF0UHZVVXBuWHZpSTkxMDEyZFB4bEtFcGY2SWo?oc=5",
-          "source_label": "비즈트리뷴",
+          "title": "신세계 강남점 연매출 4조 돌파…국내 백화점 역사 새로 썼다",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12OUM0Szg2bFNjX09lWHB1bVZZaE9OelRKYVBXd0c3VkJUbFhSX29qQldacEYyUFNsWVdtRldNM2ozZ1J3bmVJdDE2NEwtVEIxZnpqNVpYQ3FOajNvaTc1ONIBeEFVX3lxTE11N3VWN2lONzVVMGtWVlRHMWdFT0xMNG1mbEFGN2tkcEd2Z2JRV25BRXE4M3ZVeVZRWG9QM2p2NHZTRmFwME9uZloyakpSYnpnS0V2NWNzNWFyUTEzd3UzcElORHg1RkNBQjZ5TEs2NEZkYWUwdEpCXw?oc=5",
+          "source_label": "뉴시스",
           "published": "2026-12-17"
         },
         {
           "title": "박주형의 신세계백화점, 강남점 국내 최초 연매출 4조원 돌파",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55UmdlWUlDRXVFTmpfY1BWRmlvZnZlTVBvbWl5U0hhTkVjbkZ3aXd2V3ZxUF9QcEdxa0VycVM0TGpSRWNrMXROOUtPQnZ5SHhRZFBqSEZrZE9oT3JOemVzRHh0Vk4teVk?oc=5",
           "source_label": "팍스경제TV",
-          "published": "2026-12-17"
-        },
-        {
-          "title": "신세계백화점 강남점, 국내 최초 연매출 4조원 돌파",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qQ1gyWHJHWkhtS1FBRlBqUlFXSS14dGdnWlRNcmlCQTg3X3M1cDJjbHBnME1VVVVzUkJjS1M5VTRqOVdPQjdzbTBJcTBIN2ZfMEVHWFFmcHVzanhia0EzOS02dFZqSUtmaGFVd0JkT0tEbHUt?oc=5",
-          "source_label": "글로벌뉴스통신GNA",
           "published": "2026-12-17"
         },
         {
@@ -383,6 +431,16 @@
           "published": "2026-12-17"
         }
       ]
+    },
+    {
+      "source": "gnews_ind_IT·플랫폼·게임",
+      "source_label": "네이버 프리미엄콘텐츠",
+      "title": "[2027 해외 유망주] 앱러빈 ① 막대한 설비투자 없이 AI로 돈 버는 기업",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OcXlxX2VtU1Znak9hb29rVDltdTJEdDV6QzNWMWlTcmtQTHVOTTRsaEdyb3NSd2s5YThBTzIzcHVEZXpTSVdVcjdmeFNPTGNGUFNWcGJXUEpnbnpzTVFMcVA5a1dDZms2ZHNDaWI0QVVRU0FXZU5LcjFsVQ?oc=5",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T14:49:00",
+      "category": "IT·플랫폼·게임",
+      "companies": []
     },
     {
       "source": "gnews_ind_IT·플랫폼·게임",
@@ -429,16 +487,6 @@
       "published": "2026-12-17",
       "published_at": "2026-12-17T12:12:51",
       "category": "제약·바이오",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "이데일리",
-      "title": "[마켓톡스]내후년까지 반도체 장비주 실적 전망 하향…\"AI 인프라 지출 둔화 영향\"",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLTU2TWVNVXR4UHZtRXpwaDF3d1huTG5LUGg1T0J0V3Q3S21Bb1YwcHliNkR2TVY4blhQeXFiZFZhUFJNZ1BtSktrN0NwdEYzT1NLY1hhdjFjR2ZTU2tuRTc1bkVDWmpFZDQ3UFlIZk1rdG52UUpjTWxuOTEwZVVvaw?oc=5",
-      "published": "2026-12-17",
-      "published_at": "2026-12-17T11:30:11",
-      "category": "반도체·전자",
       "companies": []
     },
     {
@@ -501,7 +549,7 @@
         },
         {
           "title": "엔씨, '스크램블리' 인수…모바일 캐주얼 사업 기반 강화",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zM3ZaMVFkdFk0cVJXQ25uUjB5RmlwTUJnOUlNWEl2OHBYVWVkMlRydDFGcFgzSnlEdzVzRm9RVnJEX2ZGdnNEcmpXMHhYYThqaDZ6MTZtOS1PUk5FeDUzOGd2TlRnLTFR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vZlY2UERiQ3pmX2NySGlGNGk3ZHltaFo4VnVfZVk5QVhLZ3NRbWxWNmhkV3RxWE9JQW5XanZtY2FqdXJPRDk3MXRlbkc2WTdweGVyVmo2WjZKYjdJaE5rT2NtSEFEMm8zQ0E?oc=5",
           "source_label": "뉴스포스트",
           "published": "2026-12-17"
         },
@@ -618,12 +666,6 @@
           "published": "2026-12-17"
         },
         {
-          "title": "HD한국조선해양, 초대형 에탄운반선 3척 6천589억원에 수주",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wa2VvU2VWV3ZNS0dpRURZa1dVOHQzRjJJZmVCdzJibTU5S1R5d003c2ZMbElUUmtsTEN1Z0F3R1NxbWludGFydlkxZ1lmR2w2?oc=5",
-          "source_label": "매일경제 마켓",
-          "published": "2026-12-17"
-        },
-        {
           "title": "상선·가스운반선 수주 확대… HD한국조선해양 연간 목표 넘어섰다.",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrNzFwR3JIYmtVdUw3ejRmNWdpT3VEU1dSZWJmSFltTE5mZmRkNnJBZ0FoZzZSRGFET01jREd4NEZ2aDhGbXVXZjR4ajZ1bzl1a3B0UnpoVEc4UDFYRjM4SFpCUUFqLTAxOG5F?oc=5",
           "source_label": "충청시사신문",
@@ -654,76 +696,10 @@
           "published": "2026-12-16"
         },
         {
-          "title": "HD한국조선해양 11월 누적 수주 19억900만달러",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UbktKV3V3RU5QS2M1Si15WGJvY0VIajdILWYxRW9DQWdTZHlaZ2VfbkFaZl9WVmdlNVJzRUFJOFhYR2EzaWs0T19HUXZLdmJtQkVaUk94X0RjU3lhQW9UYW9OQkRsdw?oc=5",
-          "source_label": "비건뉴스",
-          "published": "2026-12-16"
-        },
-        {
-          "title": "슈퍼사이클에 긴장하는 K조선…내년 수주 17% 감소 전망",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzbFRMbEZycFVoVjJqUDFLMEpxYTdDenNFREFmS1pta1d5ckJWazRuRVZjTHF1eGhfbm1uZi1FclBqLWgxc182T21iSUJmRWQwWGVBNHFlRzMxUl91QmZtVQ?oc=5",
-          "source_label": "시사1",
-          "published": "2026-12-16"
-        },
-        {
-          "title": "11월 글로벌 조선 수주, 한국 점유율 14% 그쳐…중국 80% 돌파",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52MHg2Z1JLYmtkeHhfbDJJUmNkdnVaeXJWVFo4eVV6QklHT3lMQTNaQ25jV2ZNZGNXLVBRakhwU2xYcGRXczJYT2Z4UEhZTlZTRi12WWNvSjdZWnZUbVNfRTNnaVJOT2c4WFE?oc=5",
-          "source_label": "철강금속신문",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "내년 LNG선 수주 기대감 커진 K조선···선가 하락·공급과잉은 변수",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfTFJXNUctckJVeExIS1VxVUNvTUhmZTF0aHo0cjB4MVoxSTZtUWdYQ2NET3p4TGtOVU9pLWhmYTBqUXJsTVdDWWhJSVdBajhENUdHc1JNT0hvcVktSW9vXy14NVFYcGlKbE9JaTJRcURUYUZzNEHSAXZBVV95cUxQX0xSVzVHLXJCVXhMSEtVcVVDb01IZmUxdGh6NHIweDFaMUk2bVFnWENjRE96eExrTlVPaS1oZmEwalFybE1XQ1loSUlXQWo4RDVHR3NSTU9Ib3FZLUlvb18teDVRWHBpSmxPSWkyUXFEVGFGczRB?oc=5",
-          "source_label": "시사저널e",
-          "published": "2026-12-14"
-        },
-        {
-          "title": "LNG선 수주 ‘잭팟’…K조선 3사 올해 63조 일감 따냈다",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84WE94NUNpT2JQYW9WZDZDcHQ4MUpKM1p3ODRYN0plQTlPQWlQYUJMZTFDMWpmRmlDLVJoVmtHVmZDbXBteUhOSVZraXM3bnBOMmV4SXZR?oc=5",
-          "source_label": "매일경제",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "K-조선, 친환경·고부가 '쌍끌이' 수주…연간 500억달러 육박",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZM3N4VDFNVjF2bXVFeFVrOTd6dmpPMmdFQ2I0VTdBNmdmVDNIZFdLd01aVUpxRHFqTWdpU2hOYWptNzZVdWVhalU4bmZGM0dxMGgxZjhzMnViTUJEeEJtb24ydDE?oc=5",
-          "source_label": "매일일보",
-          "published": "2026-12-13"
-        },
-        {
-          "title": "연말 62.8조 쓸어 담은 K-조선…내년 수주 줄어도 웃는 이유는",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90MGlNU1ZFSWZUNXMyMEpoZkJHVjZiaUdkRE9JYlpYbFZRTG9yWGJTMjhNcVUwTFNoT1hsV3piWk1MUkptcDhjUG1uSTdZU0dBcENBa3ROT2t5TWUydXIzendiM2xMNGVCS2NvYQ?oc=5",
-          "source_label": "뉴시안",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "K조선 수주 호황 꺾이나…해양·방산이 돌파구",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFhKS1hiLW9oLXBXb19TaDhpWkFCR2FfZS1EYmNMMnB5STZBczZjYjZzRGpUTGZDTDdJZE1qT0wyT0JYaFpYNDNucW9sWk1mSGY1aGRFWHRkVmRsWmdwQS1jc1Z6UzlHM0HSAW5BVV95cUxNcTBzeWJ4WjYtR0cxaDQwOC0zZmR5Sjh0NjJBcl85bVZuU3VfWFBiS3pGVkNZWlFRcVNkTGpjSmc3dXJsUl90dTd1bW9HdUsydnNpdF8tdDI0RUZLWUExTTZuWkRudFBQdXV2QkU1UQ?oc=5",
-          "source_label": "뉴스버스",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "中증설에 긴장하는 조선업계..내년 국내 선박 수주 줄어든다",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ELWVRQVpDZHJ3R3Y3XzdlMkF1WjB6SHY3ZWl3R3ZDSTliYlEzdWllcGV3a3IyTkVFeFNDZDhNSFJsUmp3cTJic2FaaEVfQlJjZ3lyNWdwdklQZndGSnlUSUdiVnF4aDQydUZCY9IBckFVX3lxTE1qNjBBSHJrLTMzeEJjM0JyUWl5czNmdFd1bWo3VUZkdUZMYVVSYjc4TGZMRzFua0xlaEd2N3djU1kwQTVWaGJRajJLLVJGdnV1MmUtZkVPQWdtamgxNDJLbUhYN0s2WVY5WTk2VWZRSnpkQQ?oc=5",
-          "source_label": "머니투데이",
-          "published": "2026-12-08"
-        },
-        {
           "title": "HD한국조선해양 수주 목표 99.2% 돌파, 한·중·일 대형 가스선 수주전 새 국면",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYU1fQzlVdFlwa0NIVUVhaU11WDhiOHBNa01FT3B1eU1NRUhxcVExUzBncElreEtuOWkzS1dDNjIyNHlrQ1R0MWwwX2NKTWVncXdMMVZicm9zeGMzbnZVMndic1dPSTFnOG41WnZYYXdzQTFyeTBBa3l1aERvWWdWS3NB?oc=5",
           "source_label": "글로벌이코노믹",
           "published": "2026-12-07"
-        },
-        {
-          "title": "수주 감소 먹구름… 호황 끝에 선 K조선·방산",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDM2V0t6ZzlIak16REJ1em9rWWdMdzdEdUp2LVZHWGtXVFM1NVVQZ2ZGYmRKX3VoM012bkYza3hhYTJOTTZhLTJGZTIydzdQb1VETWlCeU4yLTB6RlVYNTUzaDZ5eC1MdXhOS01PS3h5cFo4SHRBNlVuek9IQ2g1ZHNqN0hxQjlKUzlOMk5CRQ?oc=5",
-          "source_label": "조선일보",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "\"내년 韓 조선 수주 17% 감소\"…발주량 줄고 中과 경쟁 격화",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uNW5ZSTlveWJYOVFHbUxCOEFpazBtdXNsWDN5RzFFNkZua28tdmh3ZTVDTFM2RHBVczYxcGp2V2VNR3h5MXpRc01kS3l3R2VZejh1eHNrM19KZw?oc=5",
-          "source_label": "한국경제",
-          "published": "2026-12-06"
         },
         {
           "title": "HD한국조선해양, 1조 규모 LNGC 3척 수주",
@@ -736,32 +712,6 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTDJ6SFVWMWJFZXEyR2U1RjVDVVNCNTdXR29RNDY4U3hVb1BuN0h6SzFqRGZLUHN5ZjZFRXpzZUdudmFrYkFEOTU2UFVCamdVcDlRd3JWaG9LWFFSNzQxQzBsbmROeEtXV0U2TjBpZ09YWHJtd0EzT29WbVRtY1hLbU44bE3SAZgBQVVfeXFMTml5Z2FMMkxVLWVsRHJOZHZMNzdYdTItVG5iODFCajlELTVUWVBDT0p6RVByWll5SUhmREtiVm90Rld6OXRhQ3d6b0J4eFlMOThCeHgwRFQ4dkhScmM2TDNxdUlCVDByY2dJejhnTVI1eDJoa1NFck1lbHlUNHN0U1MwSEwwMUQ4Y25Xd0pLcXFIVXhSbV9QbE8?oc=5",
           "source_label": "Chosunbiz",
           "published": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "source": "gnews_ind_제약·바이오",
-      "source_label": "파이낸셜뉴스",
-      "title": "불황에도 기존 고객 사수… 삼성바이오, 누적 223억달러 수주",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBdUdNMjhFNVFEeEpjWnBmcEZuMUl2REhGWThMOHFSTFM2SzdmOFZnU0ZQNFJPdmVzdTNadUJrZEY1Wkp6dG1mOHFfY1AtY3I1eHg4MDZwNGJZdw?oc=5",
-      "published": "2026-12-17",
-      "published_at": "2026-12-17T09:21:19",
-      "category": "제약·바이오",
-      "companies": [
-        "삼성바이오로직스"
-      ],
-      "dupes": [
-        {
-          "title": "삼성바이오로직스, 亞 제약사와 795억원 계약 증액…누적 수주 30조원",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aT0RmMjk2RFljMHF1YXo5ck8xMk5FdG0zYThYcmQ4Tmp1VVZwZUtGb1RKS244Rk12SFNjSG9aektvTkVVLUFMeEF1dlpCRUQyd2lOdmhfbXl0cXBzTnNNSjhtM3c?oc=5",
-          "source_label": "디지털데일리",
-          "published": "2026-12-17"
-        },
-        {
-          "title": "삼성바이오로직스, 아시아 제약사 CMO 계약 증액…누적 수주 30兆↑",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yWkZqYm1MX0pOZmZlZmZmVWc2WjNrSURKcXZPZ1AxWmhON1VzS3lFM2F6bzRjSW1hM3lKeWtFQ0s2OEUzSjRtR0pJOWZKV2huSEN5b1Mzb0txTTVtX1VVVFNwOUJjRVdjT3lkWnVR?oc=5",
-          "source_label": "팜이데일리",
-          "published": "2026-12-17"
         }
       ]
     },
@@ -790,106 +740,6 @@
       ]
     },
     {
-      "source": "gnews_ind_IT·플랫폼·게임",
-      "source_label": "인더스트리뉴스",
-      "title": "크라우드웍스, 산업부 ’AI 가전 데이터 구축 플랫폼’ 과제 수주",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14Qmtxd3U5dWxvSFhsdFdRY2hhSXVuaENwQnpuMU12Y1FaNUR6UW5PZ2x5MDloYTVheWlHZXBDSTdPNzJkMEl6b0hxVFNrZUZkazhpbnZ6bkRoU0ZtWUxnQnVudUs5c3ludWtTSWtKVi1PQQ?oc=5",
-      "published": "2026-12-17",
-      "published_at": "2026-12-17T08:33:37",
-      "category": "IT·플랫폼·게임",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "한국금융신문",
-      "title": "반도체 피크아웃 우려 나오는데…삼성전자 실적 괜찮을까",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90STdWWlkxYTVDRGgwRVE4cU5BaVFjRWI1dXI3YmFNaWpRV3RhNUFTcGxKei1yTDdxdm1rR0o4bjRsdGVkMDUzUmJpT2RTY2pFUm1XbmhCT0diSGpFc1pNSFBwdEFveHpPd1NFZjNlejBrRWRsSENsOGlJcw?oc=5",
-      "published": "2026-12-17",
-      "published_at": "2026-12-17T08:26:18",
-      "category": "반도체·전자",
-      "companies": [
-        "삼성전자"
-      ],
-      "dupes": [
-        {
-          "title": "반발 매수세 유입에 코스피 5170대로 美반도체 실적 대기…삼성전자 2%↑",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmdHEwTHVxVjFKWmx4dzlZa0NBZVJ0RFBiSXFVZTFSUkdhdWZEdFNiTmdQV1drTDBNb3NZRVEtNGJPbHE0dHMyZnB2aWtIdE51R0tWRnJBOEx6UllROEtEQ2l3aGY4X2JySEQ2Wkp3?oc=5",
-          "source_label": "중소기업신문",
-          "published": "2026-12-14"
-        },
-        {
-          "title": "삼성전자 인사, 반도체 실적 주역들 전면에…성과 확대 뒷받침",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LbTItMmVQUDNaTWkzbFZTZmZFaHZDalpwbnQ1TGdjUXZ2TlA1aE5MT3N3WVozTWZRbjJvRnc3d29vNlN5QU1uUWxEanZWZU5MU2g4ZGZFU053aXUwUnJ3M29CbzNORFBaZzNIM0Nn?oc=5",
-          "source_label": "폴리뉴스 Polinews",
-          "published": "2026-11-25"
-        },
-        {
-          "title": "삼성전자, 반도체 '실적 주역' 3인 사장 발탁…전영현·노태문 미래사업 전념",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zZ2ZRVVN1R2tKWDhyM2NUcXpTOURMd255enpldGtObVNoUDhESDRVejJzYlZwSXBLLWJkQUxYZERhM0VWOGRDM2F5TTNiUQ?oc=5",
-          "source_label": "전자신문",
-          "published": "2026-11-20"
-        }
-      ]
-    },
-    {
-      "source": "gnews_ind_금융·보험",
-      "source_label": "메디컬투데이",
-      "title": "카카오뱅크, 마스턴캐피탈 인수 확정…내년 캐피탈 자회사 출범",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yNEhvS2p2RmE1cE9neTgtaWhFVU9PS3lkUDU0cloza3o0Z3VITUFORjhKNTMyR3dHYVVXUkJJZlNrQ1ZPcVRIZEY3NnpaTm9hYzBSX3ZBVVlMSzRlSWhtd1lTdUxBcmhMQnl1YQ?oc=5",
-      "published": "2026-12-17",
-      "published_at": "2026-12-17T08:25:32",
-      "category": "금융·보험",
-      "companies": [
-        "카카오뱅크"
-      ],
-      "dupes": [
-        {
-          "title": "카카오뱅크, 마스턴캐피탈 인수… 내년 중 캐피탈 자회사 출범",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMlFKUW5lVUEtRmlnZ1N4LWNkNW16ZEZqM1RpLVdsTVpHRmZyVnJDVDF1MC13U3dlSFdnaGNDLWRrR3VBYTZFZGE4VTZUZFF0eThRVXNMME5BQlVvVVh4b0JVcVNsbXcwZnJDTUxONXlhNnZMS1B5cFgyZWNGaHNJZ9IBlAFBVV95cUxNdGJlZ2NSOExkcjNFbmFLVDJ2X21zNHBEOWttbm5vdHpSbVVvVmY0UUNpY3drWkd2VW1DX1l5cDN3b2RzSkRDakxVM2NPaFVNN2JnR3Fuc2JlMWYwcXVicUVpcWpqajZYcE16M1FCRmxCdnFyaG1aVzh2bjJtSGtuVXQyNjJBakJjTUNid2hNMjd1cTht?oc=5",
-          "source_label": "Chosunbiz",
-          "published": "2026-12-17"
-        },
-        {
-          "title": "카카오뱅크, 마스턴캐피탈 인수 확정…내년 자회사 출범",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UZm5Mek5yTFhCR2hDS1dGd3prMVhzSHZ2YkJBUGlzN1hQcUNZclMtY2JoSmMyaGktTjlNS1UzRHF2RVQxUndZWXFqOXB4Tk1Bcms3V0dpWkZpUExqd1FZNnBiejY?oc=5",
-          "source_label": "서울경제TV",
-          "published": "2026-12-17"
-        },
-        {
-          "title": "카카오뱅크, 마스턴캐피탈 인수…내년 캐피탈 자회사 출범",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DVjFfckxfeEE2dENkY0lfZXVYRjFBNGphbXp5b19IaklPREhNLVc2ZEtDOFRtaGtCTjZfaC1UN2FQMzBzTUlBdUlibjJMTUJvRjlwNWN3ZlBwV2fSAWBBVV95cUxQdXBGT3FzRllWQVVEWTJBa2c1YnhPMzBla0RCeXJ5RmtQRDliOE1KNlpiSFJwTVg0Tld2S3owa0lnQlZoNVNVX3U2RU9ILXdTN0I4WGJhR2JEMS0zZEJwaU0?oc=5",
-          "source_label": "연합뉴스",
-          "published": "2026-12-17"
-        },
-        {
-          "title": "카카오뱅크, 마스턴캐피탈 인수 당국 승인…전액 현금 취득",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UQlZFYzRMbXFfWUViNjJYdWxVcTdXQjJPZDUtRjFSU1d6QUgwYjlUVzlOSTBqQWhKNk5Hb25WLTBlZzdTYU9Fc2JBWjRCODhJbFdiY2RSVm1sVW80bjlLeU1FOEhPZEdISEhkMTZLTmg?oc=5",
-          "source_label": "연합인포맥스",
-          "published": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "source": "gnews_ind_자동차·모빌리티_3",
-      "source_label": "머니투데이",
-      "title": "LG엔솔, 배터리 수주 분석 2주→1시간…다음은 '실험실 자동화'",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qN25ZRjktTmctR1dLRTFETHFyMkdyOGhZMV9xT18weFBpZHZZS1JxYkNOekY4cnM2RU9hTlZHVHZiajJTZUZEeWFqcHFCdnNfenJteE55X01BZk1leC1ZYWVWTlNwMzV0NFNGS9IBckFVX3lxTFA0X1lLTGZGVUFQanZSWkZlb09VcHc2bGdkV1FmSlhqVjV1YkhZN2dydU9Fel85RE9SdWtLWjM2WUN1SFFKcmwzODlDdlFXMk56VkhlbzlpRWxxUEswaGZLWWpscGVUdmVCTnlaelZnUl9WQQ?oc=5",
-      "published": "2026-12-17",
-      "published_at": "2026-12-17T08:25:04",
-      "category": "자동차·모빌리티",
-      "companies": [
-        "LG에너지솔루션"
-      ],
-      "dupes": [
-        {
-          "title": "LG엔솔 46시리즈 배터리, 中 체리차용 팩 첫 출하…수주 1년 반 만",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxUnhqaDVBdkpQa1NGMlhBeHlSSThOV2lFNjFEMkdQdEgyN0JERWl0VktFSXdsSGhKZDRZZDZiT1hoOUQzaWNsWDhJSHBOMEx2MDYzeXFUV19NSUxwS09fclJmMFlLNHNiWVdjX2NYSDBkVGpN?oc=5",
-          "source_label": "파이낸셜포스트",
-          "published": "2026-12-14"
-        }
-      ]
-    },
-    {
       "source": "gnews_ind_반도체·전자",
       "source_label": "뉴스핌",
       "title": "LG디스플레이, OLED 모니터 시장 공략 확대…사업부 통합으로 수익성 강화",
@@ -912,6 +762,16 @@
       "companies": []
     },
     {
+      "source": "gnews_ind_금융·보험",
+      "source_label": "경인방송 뉴스",
+      "title": "JB우리캐피탈, 2200억 증자의 속내…정작 들어온 돈은 300억",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5manlQTUZoNEtFanVBaU03aXlSSUkwR29DOXU0TmtsVlhET2E3dlhWYVREbkRvUlB6TFZ4ZnN4QTF3UDZRRURCUzczdjVxTVIyMmpBSTduak5NNXpVNnh6OHdSajjSAWhBVV95cUxNajJTd1p3VXBxR1Z6Zzg5a1Q1aUdfOWVnQ2kwSmJKSXJaaGx0RnFUYzBpdjRUQ0Nzbk52YzdMMklCdFFVWVhzU2tZZzVSai14dTdCNlNyRGVaemNsbjQ2T2wwNlc2aXdNSQ?oc=5",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T07:42:01",
+      "category": "금융·보험",
+      "companies": []
+    },
+    {
       "source": "gnews_ind_제약·바이오",
       "source_label": "팜뉴스",
       "title": "프로티나, AI 신약개발 핵심 병목 해결… 매출 창출 기회 확보",
@@ -922,16 +782,14 @@
       "companies": []
     },
     {
-      "source": "gnews_ind_자동차·모빌리티",
-      "source_label": "조세일보",
-      "title": "LG엔솔, 1조 기대했던 日 배터리 계약…실제론 3806억 [공시pick]",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtT0FZR3IyRjBCMW9VdldwSjZ1aGRSY3g3WjFRLUlJVFRBMFFja0VuUTM0MFVUWnVuMnA4UU9odDZxQ1JmNTFmemZQOHlnV05jd0Nfd0RELUxpTmJDQkZv?oc=5",
+      "source": "gnews_ind_철강·소재",
+      "source_label": "이뉴스투데이",
+      "title": "[2027전망] 美서 돌파구 찾는 배터리·철강···정유·석화는 수익성 방어 ‘비상’",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14cm9ZeWpnenNGMlpibm5Yc3Y3TjJkakdXY3ViZ0FweC1WbEdpdGNhdXE4SDAxR3l0Wjk5OVctNjJCM29uTmYzNHZMQ3A5blpVdEVSSXBrSHBwaEJBUXE2cmNoa3h6UmJYNFlnX0ZKSi3SAXRBVV95cUxNYlMwNmUwUVVGWm5wSmFaeXV6NUhZNWNtbGVRcGRyVzlMUGg5UW1nZzZLcHBIQ05Sb1lYVEZqc3JWblJ1ZlhLSVBiNkVFa3RKUGFuclFadGNzd2s5eVZpdTlodXZxWWg5ckpuSWVFaXFMYjhjWg?oc=5",
       "published": "2026-12-17",
-      "published_at": "2026-12-17T07:12:08",
-      "category": "자동차·모빌리티",
-      "companies": [
-        "LG에너지솔루션"
-      ]
+      "published_at": "2026-12-17T07:20:07",
+      "category": "철강·소재",
+      "companies": []
     },
     {
       "source": "gnews_ind_조선·방산·기계",
@@ -946,6 +804,26 @@
       ]
     },
     {
+      "source": "gnews_ind_제약·바이오",
+      "source_label": "디지털데일리",
+      "title": "삼성바이오로직스, 亞 제약사와 795억원 계약 증액…누적 수주 30조원",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aT0RmMjk2RFljMHF1YXo5ck8xMk5FdG0zYThYcmQ4Tmp1VVZwZUtGb1RKS244Rk12SFNjSG9aektvTkVVLUFMeEF1dlpCRUQyd2lOdmhfbXl0cXBzTnNNSjhtM3c?oc=5",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T06:58:37",
+      "category": "제약·바이오",
+      "companies": [
+        "삼성바이오로직스"
+      ],
+      "dupes": [
+        {
+          "title": "삼성바이오로직스, 아시아 제약사 CMO 계약 증액…누적 수주 30兆↑",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yWkZqYm1MX0pOZmZlZmZmVWc2WjNrSURKcXZPZ1AxWmhON1VzS3lFM2F6bzRjSW1hM3lKeWtFQ0s2OEUzSjRtR0pJOWZKV2huSEN5b1Mzb0txTTVtX1VVVFNwOUJjRVdjT3lkWnVR?oc=5",
+          "source_label": "팜이데일리",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
       "source": "gnews_ind_조선·방산·기계",
       "source_label": "시사저널e",
       "title": "발전용 엔진 수주 잇따르는 HD건설기계···제품군 확대로 성장 가속할까",
@@ -954,24 +832,6 @@
       "published_at": "2026-12-17T06:57:54",
       "category": "조선·방산·기계",
       "companies": []
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "연합인포맥스",
-      "title": "[증시-마감] 코스피, 美 반도체 훈풍에 반등…마이크론 실적 주목",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6OWFyaFdmZFJJNHNzMnhFTGQzOFlnYlNOQl84cS1SVDlBZkJoZXVQNS1hLU1zZVBKcVA0YWVEMXpJY2FOYndlckJGWHJaMkNTeDhBbW5QaUxCekVadUU2eDVwMjlrekRFa2FUVGxZU2c?oc=5",
-      "published": "2026-12-17",
-      "published_at": "2026-12-17T06:54:36",
-      "category": "반도체·전자",
-      "companies": [],
-      "dupes": [
-        {
-          "title": "코스피, 美반도체 실적 기대감에 1.3% 반등…5130선 마감",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81akNwRVZpYmNvWTVDdnJQU3Izc1V3UE8yZUdlcnEyR0NUZ3JOZDdQam1iTWxRaG1GbUUtMEx5Y2JDT3paX1c4OFJJQmlDbWlrSG8zSVdJd3J1WnBVQ0ZqNFFGNXN1RjdjYk9rbXU5S2_SAXRBVV95cUxNZlNaTm41MzlueUFOWVR1cU4xNTQ1UWdqSDJoTkVwTkw5TFlCRlROWkFPLWtYdnBnNWotdzBUaEZ6VGJ4LXBLRV9vYjRoMS1zNktndS1reXBQYkhyR3V6WThYT3UxdXlNemNoTFFaRzZrLWdoTg?oc=5",
-          "source_label": "포인트데일리",
-          "published": "2026-12-14"
-        }
-      ]
     },
     {
       "source": "gnews_ind_금융·보험",
@@ -1032,16 +892,14 @@
       "companies": []
     },
     {
-      "source": "gnews_ind_금융·보험_3",
-      "source_label": "네이버 프리미엄콘텐츠",
-      "title": "메리츠금융지주 | 해외주식 거래 점유율 확대, 2027년 이익 회복과 주주환원 지속성이 관건",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTlTdGE2dEtLNjJOakF0blM1d0VwVjV4bVFiQ3E2U0NRLXhPa2VWRG9vVEhXb0ptTjY0RVMzQW9tOGVKcWpWNy1yZ0NNMGg1SWxCVW1QLXlCLWN5NHhsZU95aUxOek1wOXJhVXpVbnp1eVNxLWpBdDV6WG03UjV0SHdsWGJTbU15?oc=5",
+      "source": "gnews_ind_반도체·전자",
+      "source_label": "인베스트조선",
+      "title": "SK에코플랜트, SK TES 매각 시동…반도체 중심 재편 마지막 퍼즐",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWURtbVFQQVAyY3dpR1YtbS1UZFVXZlNWNWM4WF8yMkZxTUs0Q0VpZnpHazN4dS0yRnFEdElpYmhOTlo5RXAzQ0xzRDRhVTNCTWRjS25FOVRvRmc1NE9TVFVmZkZKNGFRTEdWVnZZRXFvci03blU5WDAzblU3SWJlcmhtMA?oc=5",
       "published": "2026-12-17",
-      "published_at": "2026-12-17T05:45:00",
-      "category": "금융·보험",
-      "companies": [
-        "메리츠금융지주"
-      ]
+      "published_at": "2026-12-17T05:40:00",
+      "category": "반도체·전자",
+      "companies": []
     },
     {
       "source": "gnews_ind_자동차·모빌리티_3",
@@ -1146,12 +1004,6 @@
           "published": "2026-11-27"
         },
         {
-          "title": "삼성SDI, '정부 ESS 3차전' 63% 수주…SK온 37% 확보",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LRUZhR3RNU0JHMFgzR05BeDdqUWpJdUctd2NRcHJkMnZvNXZKOG5jdlFVcFF5ejhiUXZBbUs1ek5SMFdtTm16TXhjUVhzbnEzOXhTWGJR?oc=5",
-          "source_label": "지디넷코리아",
-          "published": "2026-11-27"
-        },
-        {
           "title": "동화일렉트로라이트, 글로벌 배터리사 신규 수주…북미 전해액 공급 확대",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55aTJRVkVvMkpfTXNodXp2ZzZST0JLdVpudnJJMi1ucWRTUkt1SHlvM3VwN25qVFFhWExlUnlWN21Zb2pBMzcxMTBoam9lRGk1bVo1T3JB?oc=5",
           "source_label": "지디넷코리아",
@@ -1185,18 +1037,6 @@
       "category": "IT·플랫폼·게임",
       "companies": [
         "컴투스"
-      ]
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "한국경제",
-      "title": "\"삼성전자, 4분기 실적 기대 낮아졌지만…주주환원 주목\"-하나",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZMllXMnJNamRnUU5kQ2JuNWFJd3Y2MURyLTVZV3hxbVkxRVVoOFRLYURXc2hlMGNQUTRMaVdYcHF4eVlWbGkzajlkMEFSc0VSZG5KRHNyd0RIUQ?oc=5",
-      "published": "2026-12-16",
-      "published_at": "2026-12-16T22:25:35",
-      "category": "반도체·전자",
-      "companies": [
-        "삼성전자"
       ]
     },
     {
@@ -1270,6 +1110,84 @@
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDeTJHV2FKdjZfa0xJaUxjQUlfcE04emwwYzBEcUNwd2tHT052cFdGekpHU2FpME1VVHRUYm4yVndaQlNmZldPZDEya3MtcUF5T2ZVd0JISdIBU0FVX3lxTE9FOGo5N3lDQWJlSkdmTndOTjNqRVplZG1Hem1nS1ZWTXU3SmNZclktYVRVUDlfWWFWRk5aTmN0N2Q4YUhjT2lPOGZCZUdLanExb193?oc=5",
           "source_label": "KPI뉴스",
           "published": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "source": "gnews_ind_조선·방산·기계_2",
+      "source_label": "시사1",
+      "title": "슈퍼사이클에 긴장하는 K조선…내년 수주 17% 감소 전망",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzbFRMbEZycFVoVjJqUDFLMEpxYTdDenNFREFmS1pta1d5ckJWazRuRVZjTHF1eGhfbm1uZi1FclBqLWgxc182T21iSUJmRWQwWGVBNHFlRzMxUl91QmZtVQ?oc=5",
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T04:54:51",
+      "category": "조선·방산·기계",
+      "companies": [],
+      "dupes": [
+        {
+          "title": "11월 글로벌 조선 수주, 한국 점유율 14% 그쳐…중국 80% 돌파",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52MHg2Z1JLYmtkeHhfbDJJUmNkdnVaeXJWVFo4eVV6QklHT3lMQTNaQ25jV2ZNZGNXLVBRakhwU2xYcGRXczJYT2Z4UEhZTlZTRi12WWNvSjdZWnZUbVNfRTNnaVJOT2c4WFE?oc=5",
+          "source_label": "철강금속신문",
+          "published": "2026-12-15"
+        },
+        {
+          "title": "내년 LNG선 수주 기대감 커진 K조선···선가 하락·공급과잉은 변수",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfTFJXNUctckJVeExIS1VxVUNvTUhmZTF0aHo0cjB4MVoxSTZtUWdYQ2NET3p4TGtOVU9pLWhmYTBqUXJsTVdDWWhJSVdBajhENUdHc1JNT0hvcVktSW9vXy14NVFYcGlKbE9JaTJRcURUYUZzNEHSAXZBVV95cUxQX0xSVzVHLXJCVXhMSEtVcVVDb01IZmUxdGh6NHIweDFaMUk2bVFnWENjRE96eExrTlVPaS1oZmEwalFybE1XQ1loSUlXQWo4RDVHR3NSTU9Ib3FZLUlvb18teDVRWHBpSmxPSWkyUXFEVGFGczRB?oc=5",
+          "source_label": "시사저널e",
+          "published": "2026-12-14"
+        },
+        {
+          "title": "LNG선 수주 ‘잭팟’…K조선 3사 올해 63조 일감 따냈다",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84WE94NUNpT2JQYW9WZDZDcHQ4MUpKM1p3ODRYN0plQTlPQWlQYUJMZTFDMWpmRmlDLVJoVmtHVmZDbXBteUhOSVZraXM3bnBOMmV4SXZR?oc=5",
+          "source_label": "매일경제",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "K-조선, 친환경·고부가 '쌍끌이' 수주…연간 500억달러 육박",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZM3N4VDFNVjF2bXVFeFVrOTd6dmpPMmdFQ2I0VTdBNmdmVDNIZFdLd01aVUpxRHFqTWdpU2hOYWptNzZVdWVhalU4bmZGM0dxMGgxZjhzMnViTUJEeEJtb24ydDE?oc=5",
+          "source_label": "매일일보",
+          "published": "2026-12-13"
+        },
+        {
+          "title": "연말 62.8조 쓸어 담은 K-조선…내년 수주 줄어도 웃는 이유는",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90MGlNU1ZFSWZUNXMyMEpoZkJHVjZiaUdkRE9JYlpYbFZRTG9yWGJTMjhNcVUwTFNoT1hsV3piWk1MUkptcDhjUG1uSTdZU0dBcENBa3ROT2t5TWUydXIzendiM2xMNGVCS2NvYQ?oc=5",
+          "source_label": "뉴시안",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "K조선 수주 호황 꺾이나…해양·방산이 돌파구",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFhKS1hiLW9oLXBXb19TaDhpWkFCR2FfZS1EYmNMMnB5STZBczZjYjZzRGpUTGZDTDdJZE1qT0wyT0JYaFpYNDNucW9sWk1mSGY1aGRFWHRkVmRsWmdwQS1jc1Z6UzlHM0HSAW5BVV95cUxNcTBzeWJ4WjYtR0cxaDQwOC0zZmR5Sjh0NjJBcl85bVZuU3VfWFBiS3pGVkNZWlFRcVNkTGpjSmc3dXJsUl90dTd1bW9HdUsydnNpdF8tdDI0RUZLWUExTTZuWkRudFBQdXV2QkU1UQ?oc=5",
+          "source_label": "뉴스버스",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "美 군함 해외 건조 '금지 장벽' 낮아졌다…한국 조선업계 수주 기회 열리나",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DV3IzNS13dDIxaHZUZWp4OU9YWk4tdjZnQkQ3dzgwRTBvS211aHFvbllObmxYSU5nYkhhSFl2MTZabmNib204UEJFYlJNdjNHWWFTYWZKSnpkOTRFUGNucmg5blg0V2I2SzFZ?oc=5",
+          "source_label": "해사신문",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "中증설에 긴장하는 조선업계..내년 국내 선박 수주 줄어든다",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ELWVRQVpDZHJ3R3Y3XzdlMkF1WjB6SHY3ZWl3R3ZDSTliYlEzdWllcGV3a3IyTkVFeFNDZDhNSFJsUmp3cTJic2FaaEVfQlJjZ3lyNWdwdklQZndGSnlUSUdiVnF4aDQydUZCY9IBckFVX3lxTE1qNjBBSHJrLTMzeEJjM0JyUWl5czNmdFd1bWo3VUZkdUZMYVVSYjc4TGZMRzFua0xlaEd2N3djU1kwQTVWaGJRajJLLVJGdnV1MmUtZkVPQWdtamgxNDJLbUhYN0s2WVY5WTk2VWZRSnpkQQ?oc=5",
+          "source_label": "머니투데이",
+          "published": "2026-12-08"
+        },
+        {
+          "title": "수주 감소 먹구름… 호황 끝에 선 K조선·방산",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDM2V0t6ZzlIak16REJ1em9rWWdMdzdEdUp2LVZHWGtXVFM1NVVQZ2ZGYmRKX3VoM012bkYza3hhYTJOTTZhLTJGZTIydzdQb1VETWlCeU4yLTB6RlVYNTUzaDZ5eC1MdXhOS01PS3h5cFo4SHRBNlVuek9IQ2g1ZHNqN0hxQjlKUzlOMk5CRQ?oc=5",
+          "source_label": "조선일보",
+          "published": "2026-12-07"
+        },
+        {
+          "title": "\"내년 韓 조선 수주 17% 감소\"…발주량 줄고 中과 경쟁 격화",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uNW5ZSTlveWJYOVFHbUxCOEFpazBtdXNsWDN5RzFFNkZua28tdmh3ZTVDTFM2RHBVczYxcGp2V2VNR3h5MXpRc01kS3l3R2VZejh1eHNrM19KZw?oc=5",
+          "source_label": "한국경제",
+          "published": "2026-12-06"
+        },
+        {
+          "title": "수주 20% 늘린 K조선 3사···내년엔 고선가 선박으로 실적 키운다",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ob1ZadTFnaExPZ3JJemlZS1hmUERTak9HS3k4ZWtZYV9oSGl5MlAzRHRiYkcxU01SZ2t4MnNzdDhOSFByeUoyRjNUdzBTVkY2RU1TclBqTl9fc2xBZmZMNlJUWTFNaEo1U1E?oc=5",
+          "source_label": "뉴스웨이",
+          "published": "2026-11-26"
         }
       ]
     },
@@ -1368,6 +1286,16 @@
       ]
     },
     {
+      "source": "gnews_ind_조선·방산·기계_2",
+      "source_label": "Chosunbiz",
+      "title": "IPARK현산, 양천구 신월7동 1구역 재개발 사업 수주",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWEprMHJ6RVc0ZUlhSjdzX0RxcmFsYXVXWDB1T3VteFZ4cnM1RnBjeXBXNmYxRlIzdjRINVB0RkFmWFdfbms1cnA0TE5jUEtCWHdHMEpJZ05hZzROVm8xalhTMExHdlNKcDhHUVZmcWE4NFk1NnhIQnRXNXlSNnhrdzE0cEE3TEVWd2pSLXdkREpacS1pMnBlVdIBrAFBVV95cUxOSVBqUzR0eHRKUVFuenVQVS1pbXVhSHI3TV90eC1lZnhJQlhZU1lPb2czLUhIdlluM3VxaVNGT0ZOSGFUZkYwV3lEQ1dsUENGOVZLcTBrUnBTYmt5WXJZeUE5VHRQRVJWQlBXYnpEcDZpTE96MkdYZEt0RlNqZ2pEOWRMS3A4NmFkNkx4RlpXeG5XNkh3Mm1UOGtTcHk1VTBTQUVUQl9kVU0xSGFf?oc=5",
+      "published": "2026-12-15",
+      "published_at": "2026-12-15T05:58:00",
+      "category": "조선·방산·기계",
+      "companies": []
+    },
+    {
       "source": "gnews_ind_자동차·모빌리티_3",
       "source_label": "Traders Union",
       "title": "한국앤컴퍼니, 슬레이트 오토 첫 양산차용 배터리 수주",
@@ -1375,6 +1303,16 @@
       "published": "2026-12-15",
       "published_at": "2026-12-15T05:15:31",
       "category": "자동차·모빌리티",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_반도체·전자",
+      "source_label": "머니투데이",
+      "title": "695조 '반도체' 매출 절반 휩쓴 '메모리'..삼전닉스 존재감 더 커졌다",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YMzBlak5JYzl5MTRFbnFVaktSYVdNcEZoMlZkMVFsdDJkdVRkckU1Z2pvdmpBaDkxZ1FpX1hTSHUzME45bTlQak1oeDVZMTg3MVh4VllKVTU0M0xiby0tWm82bHV5NWVFa2tpVtIBckFVX3lxTE1mRUhyY09VTnFqZU1neFhkQ0JQd2RHUlN3U3FKMExHUzh2UG1oNmYyQnFZX3pDZGtFYkEyQzlvLWFUYTJJYmNVdjk5YUtXM0xqTy1CaXZaLWNnVVlPRnRiYnlTdmxTWk9GUlZzZlJRR0x3UQ?oc=5",
+      "published": "2026-12-15",
+      "published_at": "2026-12-15T02:40:00",
+      "category": "반도체·전자",
       "companies": []
     },
     {
@@ -1390,16 +1328,6 @@
       ]
     },
     {
-      "source": "gnews_ind_조선·방산·기계",
-      "source_label": "KBS 뉴스",
-      "title": "중형 조선사 매각 ‘장기화’…불확실성 커지나",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1raU5LdzllaURzR0RDVnRKUnc4Wlp6bWtiNVdZU0gyLXNTRExxM2JmQ3BOMXdIVjA4QWFLNl9SMWR1REpiN2dUTXFCTmdYWk5qYWdRVGN2bGdkaEVtNWZPUnFDMmIwdw?oc=5",
-      "published": "2026-12-15",
-      "published_at": "2026-12-15T00:11:00",
-      "category": "조선·방산·기계",
-      "companies": []
-    },
-    {
       "source": "gnews_ind_유통·소비재_3",
       "source_label": "팝콘뉴스",
       "title": "[유통업계 결산②] K-푸드 세계화 속도 낸 식품업계...외형 성장 넘어 수익성 시험대",
@@ -1411,9 +1339,15 @@
       "dupes": [
         {
           "title": "식품업계 판 뒤집은 해외 실적… 동원F＆B 연 매출 5조 ‘노크’",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95Q01YcjBIZlBvWjNqU2tabnYxSnNPZ2VhTnlkcjdudHhMSFpGME1XY3BPOXVvYWkzQWFOTTRzODBGQTZiOE8tM0ZXT0laS0JRRVVDRzNmTEgwZnpIOWtsMGJKdVFfTXpsNmJidEdqOUlkSVIwX19N?oc=5",
-          "source_label": "서울신문",
-          "published": "2026-12-08"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrU3Ffd0UxcXMzYkdmaTh6dnBrNW15VjlSYndhNzRqYVhFVUxWVm44WVREbC1HUGstYWpXUGNlSUVIUlpOazBWa3VPZEZyVWV1S2ZsZTNSeUs5azZyS01qTUFJVQ?oc=5",
+          "source_label": "www.twig24.com",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "'한류' 올라탄 식품업계, 실적 신기록 행진…롯데칠성 '4조 클럽' 복귀·동원F&B 첫 5조 눈앞",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51eDhSbXZHbDQ5WWN6M0dIUVY3a1ljSXN1Zjl1YVlXQmFSb0hHQms3LW93ZTE0SFlWVTFWNXRNSWduQmlMNEwwMFlPUmRBMEFNNmRrTzdUcndEREktRDlSNVAtbEk2VmJo?oc=5",
+          "source_label": "Queen 이코노미퀸",
+          "published": "2026-12-07"
         },
         {
           "title": "이번에도 해외가 '효자'…식품업계 3분기 실적 견인한 K-푸드",
@@ -1421,28 +1355,6 @@
           "source_label": "뉴스웍스",
           "published": "2026-11-29"
         }
-      ]
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "글로벌이코노믹",
-      "title": "[김대호 진단] AI 반도체 살아있네? 오라클 실적발표와 컨콜 심층분석",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcUFPeHBXN3lPMUxxWnFFcGd2VUJiay1NaDdxazJNRE5FazJpaU9ORWh5MjZOdlh2TXc1NkR1alpQOHlSQWMyVWRTQ21DTWxDdGNBa19vZUxvbG0wbS02RWVSb1QzSWJaZjZTaEJQM0dta3BKSUFRRXQtZU5qeDBYYmpXRFI?oc=5",
-      "published": "2026-12-14",
-      "published_at": "2026-12-14T23:20:18",
-      "category": "반도체·전자",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "파이낸셜뉴스",
-      "title": "PC·폰 재고에 범용 메모리 '경고등'..삼성전자, HBM4가 실적 떠받친다",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rQldkZmhzX1hwc3BOZlBsaktEVU9ja3VqLWhHYWdYWGRGaURJNG12LVFoSHJmRzl3ZWdGaHQtcTJEaUNDREQwbkZySU9GYXZPd2xILUJhZDNtQQ?oc=5",
-      "published": "2026-12-14",
-      "published_at": "2026-12-14T20:30:00",
-      "category": "반도체·전자",
-      "companies": [
-        "삼성전자"
       ]
     },
     {
@@ -1505,16 +1417,6 @@
       ]
     },
     {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "매일경제 마켓",
-      "title": "“반도체 아니에요”…요즘 월가가 찜한 ‘개밥’, 실적발표 후 28% 폭등 [매일뉴욕]",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01a3h2UTkxY0VRT0hSZWRUMS14UkZlS1o0UWhISFFZQmR3V1dNR0taUEQ2ZzNVMzduSnBaUl90bGg4d0V3XzhEcThmR2VkSXpEblE?oc=5",
-      "published": "2026-12-13",
-      "published_at": "2026-12-13T08:27:56",
-      "category": "반도체·전자",
-      "companies": []
-    },
-    {
       "source": "gnews_ind_건설·부동산_2",
       "source_label": "뉴스핌",
       "title": "10대 건설사 주춤한 사이…해외건설 수주 판 바꾼 중견사",
@@ -1561,26 +1463,6 @@
       ]
     },
     {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "뉴데일리 경제",
-      "title": "\"코스피 1만 갈 확률 20%\" … 노무라, 美 긴축·반도체 실적 하향 전망",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pa3FvYkxIQUdUUjZWREROaEMxYXY1Qm1RaDY1VlF5bHhwYTAtMVduckVqUVVLZUdiMllmM0NQX3dfWWQ3bm92eXg1bWpUVWxlTU5qMlA3dkFwZUo1a1RPSmtpM09HOUpkYUJlZVVHUWhMVHg1M2wyQURlNNIBgAFBVV95cUxPOVNYOG8wNXNtX1kwQ3ZJWUZ4MVZqUXN0anNEWEVDUjJWYUxGa1NhRU0tQmVzX3pTbFR5OWtUT2pic0FIUnZJTTNrSW9TUkNvMU5weG5wbVp2ZjdjeTc1NUZZcE1oN2I0eE5Idnd4SWZMMVFsZVFUdFl6ZnMxZEVwNw?oc=5",
-      "published": "2026-12-10",
-      "published_at": "2026-12-10T06:40:27",
-      "category": "반도체·전자",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "한국경제",
-      "title": "'반도체 고점론' 반영하는 증권가...삼전닉스 내후년 실적 전망치 낮췄다",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11MnU3N3V5RHZhOWVZVzl6a2lKWFVncndRaDJyNEJaLUFZSmtxeVZjWHMtMWxtMHdaaloyMDlhbFBxdjMwbmgxR2NVYnFja21QcFVHUjBHSG9fdw?oc=5",
-      "published": "2026-12-10",
-      "published_at": "2026-12-10T06:24:57",
-      "category": "반도체·전자",
-      "companies": []
-    },
-    {
       "source": "gnews_ind_자동차·모빌리티_3",
       "source_label": "머니투데이",
       "title": "STX엔진, 군용 배터리 첫 수주…'천무' 타고 노르웨이로",
@@ -1616,46 +1498,6 @@
       "companies": []
     },
     {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "대한경제",
-      "title": "브로드컴, AI 반도체 매출 245% 급증…역대 최대 실적",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10Q08tcG5lNEhCck9oYUduak9BWDdEVHNDVm9jQkVYbU9Wa0k5OXlUR1VIbUNMdGlhaEdMNmhXSHVnQ1lZWTRnaFEwMmRrV2d4Yk9XUjU5VldFc1FUZWlnaXQ5S201aVZxaTVXVk5MMGJPeHM?oc=5",
-      "published": "2026-12-10",
-      "published_at": "2026-12-10T00:56:09",
-      "category": "반도체·전자",
-      "companies": [],
-      "dupes": [
-        {
-          "title": "브로드컴 4분기 실적, 월가 예상 웃돌아… AI 반도체 매출 245% 급증",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS0k5VEE0ZTN2WldaT2piMTVQWXJvUWtQNk9PeUJWRFZSb1NILWp1cmNUMG41amVhTmJIczlmWUM4dzMyQ3FBQWFnLU92V2xLVDVXNFZDLXNnWU5mZm9QLW1CYjRiUDR1R0kwMF9NRUtjaDRwbV9Ib2VrelJLZ2JrR2hHSTNIbWdr?oc=5",
-          "source_label": "조선일보",
-          "published": "2026-12-09"
-        },
-        {
-          "title": "FOMC·브로드컴 실적, 반도체 주가 가른다",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95U2xEYThscEhJRkt0WmltX0RPUFlMMWtwSnN0Tzl1Ym5teDNqRWt2eFZyXzBmVkhwNzNIR3JLV2ttZVhXOVRMMGM0cHA4WDlZS1E?oc=5",
-          "source_label": "매일경제",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "[속보] 반도체 11월 수출 630억달러…역대 최대 실적",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fMnVDTzRPUVZFWm54ZzFNek1QWlY3N3c4aExTOER5R1lkQ1JtMXlLR0IxYTNJbDd0bnlrWUhVZ1pkem1WUHpocnlUdUdaN2tEQS0xVDlKdTE2RlnSAWBBVV95cUxNc3R1dzF4Y251bTFxbXRhdDAzNHZ6d2ZPRlFHUkpuVzNNQ2tkRHJjUE9mMG1RSWxUZk5MQVo1Q3FsZXNjaUZaUXJ3S2ZHclRNMmhLVU1QNnpzU1hmMHhvbXY?oc=5",
-          "source_label": "연합뉴스",
-          "published": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "연합뉴스",
-      "title": "다올증권 \"반도체 기판 업종, 판가 인상으로 실적 성장 기대\"",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54N013MzBVR1Uxb1R1YWZWVGFFTHN0cnhXb1RQVGV5dkdmMDNVVTA4bm5hVmxuUUl1NFRtNnM1b2dlalc1ektNMUhhekpMUkdPM1d1TjdmOHpqRzDSAWBBVV95cUxQek0yclJtLUNUSWx6dC0tT25uZ3h1Z2xIOUlKYTYwMEJCa1V4b2phRk9lOTA4aVROQUMycVlUN3FZUXBiSnpiV3kyZmoyTFZadWxUWFNZd29ESDhrcnIwS00?oc=5",
-      "published": "2026-12-09",
-      "published_at": "2026-12-09T23:38:40",
-      "category": "반도체·전자",
-      "companies": []
-    },
-    {
       "source": "gnews_ind_철강·소재_2",
       "source_label": "핀포인트뉴스",
       "title": "POSCO홀딩스·현대제철 뜨거워지네…철강업종 실적 회복 신호 켜지나",
@@ -1665,20 +1507,6 @@
       "category": "철강·소재",
       "companies": [
         "현대제철"
-      ]
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "한국경제",
-      "title": "녹십자·신세계·에쓰오일…반도체 흔들릴 때 '실적 반등주' 주목",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FclRPazZlYjJBdHRES0hvOHdLY3lYX0dXeGRROVpWRFRiWWd6UVAya2p5UGljMmdKSl92Qnh3N3JxM1FDT3NJWjFUbW1KSFBYQU1oTV9Hdmhidw?oc=5",
-      "published": "2026-12-08",
-      "published_at": "2026-12-08T06:57:58",
-      "category": "반도체·전자",
-      "companies": [
-        "GC녹십자",
-        "신세계",
-        "에쓰오일"
       ]
     },
     {
@@ -1709,7 +1537,7 @@
       "title": "신속한 공급 위해 모듈러 주택 키운다지만…10대 건설사 중 준공 실적 보유 ‘3곳뿐’",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiYk00WU5JcktsRWpHVjFnQTNfQ1UzeXJFZjRaWHRqZVZSeUppTXkyWkJJT0E5WFV2VGYySEpEdWdISU9xN2FrVXRNQllDX3h4blhiMm1hOXp4WTN5M3N6Y1JnUW02bDBHUTZn0gFvQVVfeXFMTS10alpYenVNVU5zSnpUZFIzVFYwNERKUXFfZkJ6SHZwUGlMUVZUeHNoSDNaM0RRWHh5S2Q1UGdzcmNsRW9GNHBDQ3FyYjdtM2dpWXQtS09PMi15MHMxY0ZOTGZSbW54b0kwZWN4SGc4?oc=5",
       "published": "2026-12-07",
-      "published_at": "2026-12-07T06:43:46",
+      "published_at": "2026-12-07T08:00:00",
       "category": "건설·부동산",
       "companies": []
     },
@@ -1731,16 +1559,6 @@
       "published": "2026-12-06",
       "published_at": "2026-12-06T08:00:00",
       "category": "제약·바이오",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "동아일보",
-      "title": "내년 평택·용인 아파트 입주 물량 증가… 반도체 실적이 부동산 최대 변수",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vdHRmU0lfbzZYcGhOX3NGdU5PbHhDdkV2dFNqUGpQMG53cVZoRGtUZFJGdFVVbXlTVjdRbmpmSEF1YTBDTXRVbHRUOFlHM09udzY3MktuejZLRzlvSjNwaHlCS2lCNXlfR3JGVzdmMDgwVUVtc1HSAWZBVV95cUxOdmVOQmNTTHJnQVVDa29nV0NFaWRMZVRYTGY3Y2RKdFc2eXJvMTZLZHkyXzVlVW1tVERaWmp3YnhQWlZNNUlXdDkxc2pBZE42OU40Z1ZWYXNRNHkxcExEcXFockYteUE?oc=5",
-      "published": "2026-12-05",
-      "published_at": "2026-12-05T08:00:00",
-      "category": "반도체·전자",
       "companies": []
     },
     {
@@ -1804,16 +1622,6 @@
       ]
     },
     {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "서울경제",
-      "title": "AI 거품론에도 기준금리 인상...반도체 실적 성장에 주목할 때",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzVkJ5UEFKTzI5RFVuVGdUYnBoUzBTWGpoQk1jMWRuNTV6eHJpZm9semYyLWdCMkM0a2lUa2lTSHVhUkduLWRLbElwY19tbV90Q0HSAVNBVV95cUxPbVc3ZU9QNTlJcTZKa2FrSW5YYXF4YUpQVENGVmkxSkNEaU9oX1RHaHltT0pNenI0MFd6RHplSFIwSVBYR3JxeGJvZTFsS004OTRZZw?oc=5",
-      "published": "2026-12-02",
-      "published_at": "2026-12-02T08:00:00",
-      "category": "반도체·전자",
-      "companies": []
-    },
-    {
       "source": "gnews_ind_자동차·모빌리티_3",
       "source_label": "동아일보",
       "title": "자비스, 원통형 배터리 X-ray 검사장비 수주…파우치·각형·원통형 세 형태 모두 수주 실적",
@@ -1834,6 +1642,14 @@
       "companies": [
         "현대차",
         "기아"
+      ],
+      "dupes": [
+        {
+          "title": "완성차 5사, '내수 부진' 11월 실적 희비…기아, 나홀로 성장",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QdHBNT2V0bHNaeGdjSnFDYnJQSmcyOTdZc3lleGJScXprNzlocEVCWjlMWlpwcmI0MFg5VDUtdjRVZ29HWktib294MXFkVER5Qkg4UdIBWEFVX3lxTE5ja05hTDJRNFdYVFB5YmkxWTlLZlRNVnNIc0NfYjZvT2dzQ1hKRnZpTzBKUlBCRnpwb0RuU3RXNmJETDh4TkJXYWpkWFJkWWg2bkRPSmNNR1M?oc=5",
+          "source_label": "미디어펜",
+          "published": "2026-12-01"
+        }
       ]
     },
     {
@@ -1856,16 +1672,6 @@
       "published": "2026-12-01",
       "published_at": "2026-12-01T08:00:00",
       "category": "금융·보험",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "반론보도닷컴",
-      "title": "기다렸던 12월 '산타 랠리' 오나...'금리·젠슨 황·반도체 실적' 변수",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wdHFvdzdWOGs5dEhGbm5YeFhIQVY2ZzFNbzBla3hQbW5vbXVSWEV0dWhiWWtWT3lVM1Y3V09uM1lnNUZpLU9BUXlYM3pwWXdCaFdQR01pWUZvdzJGRTZLR1l6TmRDYW5JbG0wetIBcEFVX3lxTFBGd3dzazUwVW1RV0xFa2ZlRjBVak16TkN1MDU4dEZuOHNlcGQzNjFjOG1WblFWblNJZnNXR280VGhwdmNyMjlBUmQ4amNfc3NrYWlfUFd1VWRnSGU4aUE3N1BXYjhsTEtuU3Y2Rkl2cnE?oc=5",
-      "published": "2026-12-01",
-      "published_at": "2026-12-01T07:52:05",
-      "category": "반도체·전자",
       "companies": []
     },
     {
@@ -1963,26 +1769,6 @@
       "companies": []
     },
     {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "한국금융신문",
-      "title": "신현송 \"반도체 주가보다 가격 봐야\"…실적과 증시 괴리 주목",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oUW5fbkRobzZwdHUyR1R3SWw5bXN3TEU3b190bHdmNVBWSEJuUWNFMTRVWENvUXpNTTA1XzdnT2EteFRyQVF4eGczbzFjVzdwVTZvSllpblo1ekRPYzhDd0FLZWphM2tnZl93SzZKd1o3MkFtYXdiT2h3Nk0?oc=5",
-      "published": "2026-11-26",
-      "published_at": "2026-11-26T08:00:00",
-      "category": "반도체·전자",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "머니투데이",
-      "title": "[속보]신현송 \"반도체 실적 대비 韓주가 낮은 편…시총 금년 수익 3배\"",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zV2x5U0RtU05MaTJkb2tLc044RmJJajF4d0tHeGVLUk85dS04WExsOU8waDZ3QmJkUmZNcGprLXVnXzVtN3FMeDlPN1JIMHBPZjZHcnRnWWF2eHZCT3E4ZllERnVrOE9UNDdV0gFwQVVfeXFMTVZYUEVRUGRHRks5NHhOcTJZZkEydW1zblRKd2lfQ2x4SFRvZDc1d3FnYmNNbDRGeFBXSkxxcjQwb1hudVRFNzIzYkwtLUp1aElJaXdXejNMMF96OXU4NlFjRXQ4Z205NnhFQ2ctS0I5bw?oc=5",
-      "published": "2026-11-26",
-      "published_at": "2026-11-26T08:00:00",
-      "category": "반도체·전자",
-      "companies": []
-    },
-    {
       "source": "gnews_ind_철강·소재_2",
       "source_label": "철강금속신문",
       "title": "유진투자證 “내년 철강, 품목별 실적 차별화 전망”",
@@ -2014,16 +1800,6 @@
         "하이브",
         "JYP Ent."
       ]
-    },
-    {
-      "source": "gnews_ind_금융·보험_3",
-      "source_label": "한스경제",
-      "title": "올해 증시 덕 본 금융지주...내년엔 이자이익이 실적 견인",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WY1haLW14MjJkZWpGM2VoVGpKZ2tfRE1sRE40NTJVc0x3cVdDa2xCeldwZzdweTRzNVhDRjZzemdNTU0ycGVzQl9UQ1dlTjJ6Wm5EanpSd0J4b1NReTgyTm1fV1pwaGdOWGhr0gFvQVVfeXFMT0xRUVR6RFpNWUJENmxoVV9ZS280Y0MybXBSaVI4YVdMQzhEZmFibjVKTVpoZ2FrbGNZS2RxQkdsck04dWtiQkpLR1otcy1xY3RVS09ZN051WThpaDVhVUZtcVJyTGdtWVV0WDJqVElN?oc=5",
-      "published": "2026-11-26",
-      "published_at": "2026-11-26T01:38:35",
-      "category": "금융·보험",
-      "companies": []
     },
     {
       "source": "gnews_ind_자동차·모빌리티_2",
@@ -2269,16 +2045,6 @@
       "source_label": "녹색경제신문",
       "title": "공공주택 일감 쌓은 중견 건설사, 실적 개선…금호·동부·계룡 영업익 증가",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92cGRaUG45OTJtekhlakx0SWJibS04QkdhbEM0bmFnMWNkQUFQU0VKMkhQMEgzSzBPaUl6eV83RTZERTY3bHFRUlgwYTd0MmdFV2MyaWx3dU04NXBxUG5OWFRXd3U3dzdZ?oc=5",
-      "published": "2026-11-18",
-      "published_at": "2026-11-18T08:00:00",
-      "category": "건설·부동산",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_건설·부동산_2",
-      "source_label": "KPI뉴스",
-      "title": "비주택서 활로 찾는 중견 건설사…사업 다각화에 실적 희비",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JTHZxcGZNS28td2YwOUhIQ25sc3lCelRLQ253Zms5T0FjbzZaM05zNGFRSHREN3hBRG9zeGt1WEdreW9lVXltazE3TmdpWktWSHBhZEx6a9IBU0FVX3lxTE5QOHYzQ1ZqQ3c5R2VieXlJcUJ3T1otTHptdDBRMlpiRWpVWWVKQ1VVendhWWZIdVIxdmpCSlFVelVLT1dqbjJBZVFUTS1oT0w1aXVN?oc=5",
       "published": "2026-11-18",
       "published_at": "2026-11-18T08:00:00",
       "category": "건설·부동산",

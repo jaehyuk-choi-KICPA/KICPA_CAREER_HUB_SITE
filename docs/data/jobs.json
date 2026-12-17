@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:32:31",
+  "generated_at": "2026-12-18T07:01:43",
   "soon_days": 7,
   "counts": {
     "total": 88,
@@ -731,6 +731,25 @@
       "first_seen": "2026-12-08T15:01:37"
     },
     {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "딜",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": false,
+      "title": "경영자문부문 M&A2 단기 인턴",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-09",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5269",
+      "dday": 13,
+      "first_seen": "2026-12-09T16:01:40"
+    },
+    {
       "source": "kicpa_susup",
       "source_label": "구인(수습CPA)",
       "firm": "로컬",
@@ -767,25 +786,6 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796790715261",
       "dday": 13,
       "first_seen": "2026-12-09T14:01:44"
-    },
-    {
-      "source": "anjin",
-      "source_label": "딜로이트안진",
-      "firm": "안진",
-      "field": "딜",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "open",
-      "is_new": false,
-      "title": "경영자문부문 M&A2 단기 인턴",
-      "company": "딜로이트 안진",
-      "deadline": "2026-12-31",
-      "posted_date": "2026-12-09",
-      "location": "",
-      "emp_type": "",
-      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5269",
-      "dday": 13,
-      "first_seen": "2026-12-09T16:01:40"
     },
     {
       "source": "kicpa_susup",
@@ -1670,13 +1670,13 @@
       "emp_kind": "인턴",
       "status": "closed",
       "is_new": false,
-      "title": "컨설팅부문 AID팀 인턴",
+      "title": "마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴",
       "company": "EY한영",
       "deadline": "2026-12-17",
       "posted_date": "2026-12-11",
       "location": "",
-      "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137236",
+      "emp_type": "신입",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134111",
       "dday": -1,
       "first_seen": ""
     },
@@ -1689,13 +1689,13 @@
       "emp_kind": "인턴",
       "status": "closed",
       "is_new": false,
-      "title": "마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴",
+      "title": "컨설팅부문 AID팀 인턴",
       "company": "EY한영",
       "deadline": "2026-12-17",
       "posted_date": "2026-12-11",
       "location": "",
-      "emp_type": "신입",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134111",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137236",
       "dday": -1,
       "first_seen": ""
     }

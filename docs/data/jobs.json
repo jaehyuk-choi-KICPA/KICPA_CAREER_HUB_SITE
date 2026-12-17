@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T13:31:38",
+  "generated_at": "2026-12-17T14:02:43",
   "soon_days": 7,
   "counts": {
     "total": 90,
     "open": 62,
     "closed": 28,
-    "new": 8,
+    "new": 7,
     "soon": 29,
     "by_firm": {
       "삼일": 3,
@@ -826,25 +826,6 @@
       "first_seen": "2026-12-09T16:01:40"
     },
     {
-      "source": "anjin",
-      "source_label": "딜로이트안진",
-      "firm": "안진",
-      "field": "딜",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "open",
-      "is_new": false,
-      "title": "경영자문부문 M&A2 단기 인턴",
-      "company": "딜로이트 안진",
-      "deadline": "2026-12-31",
-      "posted_date": "2026-12-09",
-      "location": "",
-      "emp_type": "",
-      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5269",
-      "dday": 14,
-      "first_seen": "2026-12-09T16:01:40"
-    },
-    {
       "source": "kicpa_susup",
       "source_label": "구인(수습CPA)",
       "firm": "로컬",
@@ -862,6 +843,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796790715261",
       "dday": 14,
       "first_seen": "2026-12-09T14:01:44"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "딜",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": false,
+      "title": "경영자문부문 M&A2 단기 인턴",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-09",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5269",
+      "dday": 14,
+      "first_seen": "2026-12-09T16:01:40"
     },
     {
       "source": "kicpa_susup",
@@ -1175,7 +1175,7 @@
       "qualification": "수습CPA",
       "emp_kind": "파트타임",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "(성현회계법인 부산지사) 감사부 공인회계사 파트타임 채용 (경력 1~2년)",
       "company": "성현회계법인",
       "deadline": "2027-01-31",

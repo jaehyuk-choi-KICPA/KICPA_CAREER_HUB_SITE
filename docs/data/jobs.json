@@ -1,165 +1,32 @@
 {
-  "generated_at": "2026-12-17T23:31:46",
+  "generated_at": "2026-12-18T00:01:53",
   "soon_days": 7,
   "counts": {
-    "total": 91,
-    "open": 63,
-    "closed": 28,
+    "total": 88,
+    "open": 59,
+    "closed": 29,
     "new": 7,
-    "soon": 29,
+    "soon": 24,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
       "안진": 12,
       "한영": 19,
-      "로컬": 53,
-      "기타": 3
+      "로컬": 51,
+      "기타": 2
     },
     "by_qualification": {
-      "수습CPA": 52,
-      "자격무관": 39
+      "수습CPA": 50,
+      "자격무관": 38
     },
     "by_emp_kind": {
-      "인턴": 22,
-      "정규직": 33,
+      "인턴": 20,
+      "정규직": 34,
       "계약직": 4,
-      "파트타임": 32
+      "파트타임": 30
     }
   },
   "postings": [
-    {
-      "source": "anjin",
-      "source_label": "딜로이트안진",
-      "firm": "안진",
-      "field": "딜",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "open",
-      "is_new": false,
-      "title": "경영자문부문 Valuation 인턴",
-      "company": "딜로이트 안진",
-      "deadline": "2026-12-17",
-      "posted_date": "2026-11-19",
-      "location": "",
-      "emp_type": "",
-      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5250",
-      "dday": 0,
-      "first_seen": "2026-11-19T15:01:33"
-    },
-    {
-      "source": "anjin",
-      "source_label": "딜로이트안진",
-      "firm": "안진",
-      "field": "기타",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "open",
-      "is_new": false,
-      "title": "Deloitte Digital&Foundry 정규직 전환형 인턴십",
-      "company": "딜로이트 안진",
-      "deadline": "2026-12-17",
-      "posted_date": "2026-11-23",
-      "location": "",
-      "emp_type": "",
-      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5255",
-      "dday": 0,
-      "first_seen": "2026-11-23T10:31:29"
-    },
-    {
-      "source": "anjin",
-      "source_label": "딜로이트안진",
-      "firm": "안진",
-      "field": "기타",
-      "qualification": "자격무관",
-      "emp_kind": "정규직",
-      "status": "open",
-      "is_new": false,
-      "title": "경영자문부문 F&R 그룹 IP(지식재산)자문",
-      "company": "딜로이트 안진",
-      "deadline": "2026-12-17",
-      "posted_date": "2026-11-24",
-      "location": "",
-      "emp_type": "",
-      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5256",
-      "dday": 0,
-      "first_seen": "2026-11-24T18:01:49"
-    },
-    {
-      "source": "anjin",
-      "source_label": "딜로이트안진",
-      "firm": "안진",
-      "field": "택스",
-      "qualification": "자격무관",
-      "emp_kind": "파트타임",
-      "status": "open",
-      "is_new": false,
-      "title": "세무자문본부 서류 검토 아르바이트",
-      "company": "딜로이트 안진",
-      "deadline": "2026-12-17",
-      "posted_date": "2026-12-04",
-      "location": "",
-      "emp_type": "",
-      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5265",
-      "dday": 0,
-      "first_seen": "2026-12-04T13:36:21"
-    },
-    {
-      "source": "kicpa_susup",
-      "source_label": "구인(수습CPA)",
-      "firm": "로컬",
-      "field": "감사",
-      "qualification": "수습CPA",
-      "emp_kind": "파트타임",
-      "status": "open",
-      "is_new": false,
-      "title": "[태일회계법인] 수습회계사 Part Time 채용",
-      "company": "태일회계법인",
-      "deadline": "2026-12-17",
-      "posted_date": "2026-12-11",
-      "location": "서울 전체",
-      "emp_type": "Part Time",
-      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796954833186",
-      "dday": 0,
-      "first_seen": "2026-12-11T11:32:34"
-    },
-    {
-      "source": "hanyoung",
-      "source_label": "EY한영",
-      "firm": "한영",
-      "field": "기타",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "open",
-      "is_new": false,
-      "title": "마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴",
-      "company": "EY한영",
-      "deadline": "2026-12-17",
-      "posted_date": "2026-12-11",
-      "location": "",
-      "emp_type": "신입",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134111",
-      "dday": 0,
-      "first_seen": "2026-12-11T15:01:27"
-    },
-    {
-      "source": "hanyoung",
-      "source_label": "EY한영",
-      "firm": "한영",
-      "field": "기타",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "open",
-      "is_new": false,
-      "title": "컨설팅부문 AID팀 인턴",
-      "company": "EY한영",
-      "deadline": "2026-12-17",
-      "posted_date": "2026-12-11",
-      "location": "",
-      "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137236",
-      "dday": 0,
-      "first_seen": "2026-12-11T13:31:33"
-    },
     {
       "source": "anjin",
       "source_label": "딜로이트안진",
@@ -176,7 +43,7 @@
       "location": "",
       "emp_type": "",
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5237",
-      "dday": 1,
+      "dday": 0,
       "first_seen": "2026-10-30T11:01:40"
     },
     {
@@ -195,7 +62,7 @@
       "location": "서울 종로구",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795070193586",
-      "dday": 1,
+      "dday": 0,
       "first_seen": "2026-11-19T16:06:33"
     },
     {
@@ -214,7 +81,7 @@
       "location": "서울 강남구",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796014730197",
-      "dday": 1,
+      "dday": 0,
       "first_seen": "2026-11-30T14:01:43"
     },
     {
@@ -233,7 +100,7 @@
       "location": "서울 강남구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796273178561",
-      "dday": 1,
+      "dday": 0,
       "first_seen": "2026-12-03T14:01:32"
     },
     {
@@ -252,7 +119,7 @@
       "location": "지역무관 지역무관",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796605009790",
-      "dday": 1,
+      "dday": 0,
       "first_seen": "2026-12-07T10:01:22"
     },
     {
@@ -271,7 +138,7 @@
       "location": "서울 강남구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797214294238",
-      "dday": 1,
+      "dday": 0,
       "first_seen": "2026-12-14T11:31:27"
     },
     {
@@ -290,7 +157,7 @@
       "location": "지역무관 지역무관",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797214206745",
-      "dday": 1,
+      "dday": 0,
       "first_seen": "2026-12-14T11:31:27"
     },
     {
@@ -309,7 +176,7 @@
       "location": "경기 용인시 기흥구",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796620007242",
-      "dday": 3,
+      "dday": 2,
       "first_seen": "2026-12-07T14:31:43"
     },
     {
@@ -328,7 +195,7 @@
       "location": "",
       "emp_type": "신입/경력",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169",
-      "dday": 3,
+      "dday": 2,
       "first_seen": "2026-12-14T10:01:36"
     },
     {
@@ -347,7 +214,7 @@
       "location": "서울 전체",
       "emp_type": "정규직",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1797331266036",
-      "dday": 3,
+      "dday": 2,
       "first_seen": "2026-12-15T20:02:45"
     },
     {
@@ -366,8 +233,27 @@
       "location": "서울 전체",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797412265524",
-      "dday": 3,
+      "dday": 2,
       "first_seen": "2026-12-17T10:31:32"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": false,
+      "title": "회계감사부문 기업 전략기획 및 경영관리(성과관리, 원가/수익성분석(관리회계))신입 컨설턴트",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-21",
+      "posted_date": "2026-10-01",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5215",
+      "dday": 3,
+      "first_seen": "2026-10-01T17:31:31"
     },
     {
       "source": "anjin",
@@ -385,7 +271,7 @@
       "location": "",
       "emp_type": "",
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5268",
-      "dday": 4,
+      "dday": 3,
       "first_seen": "2026-12-04T18:31:34"
     },
     {
@@ -404,7 +290,7 @@
       "location": "서울 전체",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796617361727",
-      "dday": 4,
+      "dday": 3,
       "first_seen": "2026-12-07T13:32:25"
     },
     {
@@ -423,7 +309,7 @@
       "location": "서울 영등포구",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795572934794",
-      "dday": 4,
+      "dday": 3,
       "first_seen": "2026-12-11T17:31:49"
     },
     {
@@ -442,27 +328,8 @@
       "location": "서울 강남구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797229009659",
-      "dday": 4,
+      "dday": 3,
       "first_seen": "2026-12-14T15:31:19"
-    },
-    {
-      "source": "hanyoung",
-      "source_label": "EY한영",
-      "firm": "한영",
-      "field": "감사",
-      "qualification": "자격무관",
-      "emp_kind": "인턴",
-      "status": "open",
-      "is_new": false,
-      "title": "금융감사부문 보험계리직군 인턴",
-      "company": "EY한영",
-      "deadline": "2026-12-21",
-      "posted_date": "2026-12-14",
-      "location": "",
-      "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137360",
-      "dday": 4,
-      "first_seen": "2026-12-14T14:31:33"
     },
     {
       "source": "hanyoung",
@@ -480,8 +347,27 @@
       "location": "",
       "emp_type": "인턴",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137379",
-      "dday": 4,
+      "dday": 3,
       "first_seen": "2026-12-14T16:01:46"
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": false,
+      "title": "금융감사부문 보험계리직군 인턴",
+      "company": "EY한영",
+      "deadline": "2026-12-21",
+      "posted_date": "2026-12-14",
+      "location": "",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137360",
+      "dday": 3,
+      "first_seen": "2026-12-14T14:31:33"
     },
     {
       "source": "kicpa_cpa",
@@ -499,7 +385,7 @@
       "location": "서울 강남구",
       "emp_type": "시간제",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1797297559656",
-      "dday": 4,
+      "dday": 3,
       "first_seen": "2026-12-15T10:31:21"
     },
     {
@@ -518,7 +404,7 @@
       "location": "",
       "emp_type": "",
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5251",
-      "dday": 6,
+      "dday": 5,
       "first_seen": "2026-11-19T16:06:33"
     },
     {
@@ -537,7 +423,7 @@
       "location": "서울 전체",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797400885725",
-      "dday": 6,
+      "dday": 5,
       "first_seen": "2026-12-16T15:02:59"
     },
     {
@@ -556,7 +442,7 @@
       "location": "",
       "emp_type": "",
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5261",
-      "dday": 7,
+      "dday": 6,
       "first_seen": "2026-12-01T11:31:41"
     },
     {
@@ -575,7 +461,7 @@
       "location": "서울 강남구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796867239739",
-      "dday": 7,
+      "dday": 6,
       "first_seen": "2026-12-10T11:01:43"
     },
     {
@@ -594,7 +480,7 @@
       "location": "충남 천안시 동남구",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795593001795",
-      "dday": 8,
+      "dday": 7,
       "first_seen": "2026-12-09T16:31:38"
     },
     {
@@ -613,7 +499,7 @@
       "location": "서울 강남구",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797214952327",
-      "dday": 10,
+      "dday": 9,
       "first_seen": "2026-12-14T11:31:27"
     },
     {
@@ -632,7 +518,7 @@
       "location": "지역무관 지역무관",
       "emp_type": "정규직",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796716066525",
-      "dday": 11,
+      "dday": 10,
       "first_seen": "2026-12-08T17:01:35"
     },
     {
@@ -651,8 +537,65 @@
       "location": "지역무관 지역무관",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797473228342",
-      "dday": 11,
+      "dday": 10,
       "first_seen": "2026-12-17T11:31:33"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": false,
+      "title": "Digital Assurance SAP 컨설턴트 / 경영기획·관리회계 전문가 / 공인회계사",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-30",
+      "posted_date": "2026-10-09",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5224",
+      "dday": 12,
+      "first_seen": "2026-10-30T14:01:31"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "계약직",
+      "status": "open",
+      "is_new": false,
+      "title": "T&T부문 기업 Risk Management 및 IT/DX 분야 컨설팅 계약직(전환형)",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-09-30",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5213",
+      "dday": 13,
+      "first_seen": "2026-09-30T18:32:04"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": false,
+      "title": "딜로이트컨설팅 전략, Operation PI/ISP 전문가",
+      "company": "딜로이트 안진",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-10-01",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5214",
+      "dday": 13,
+      "first_seen": "2026-10-14T17:31:38"
     },
     {
       "source": "anjin",
@@ -670,7 +613,7 @@
       "location": "",
       "emp_type": "",
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5239",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-11-02T14:31:33"
     },
     {
@@ -689,7 +632,7 @@
       "location": "서울 전체",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795745470646",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-11-27T11:31:36"
     },
     {
@@ -708,7 +651,7 @@
       "location": "서울 전체",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796020080737",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-11-30T15:31:30"
     },
     {
@@ -727,7 +670,7 @@
       "location": "서울 강남구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796120457746",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-01T19:31:25"
     },
     {
@@ -746,7 +689,7 @@
       "location": "서울 전체",
       "emp_type": "정규직",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1794891710425",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-02T13:31:32"
     },
     {
@@ -765,7 +708,7 @@
       "location": "서울 전체",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796718854994",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-08T18:02:36"
     },
     {
@@ -784,7 +727,7 @@
       "location": "대전 유성구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796708066646",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-08T15:01:37"
     },
     {
@@ -803,7 +746,7 @@
       "location": "",
       "emp_type": "",
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5269",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-09T16:01:40"
     },
     {
@@ -822,7 +765,7 @@
       "location": "서울 강남구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795134779617",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-09T16:01:40"
     },
     {
@@ -841,7 +784,7 @@
       "location": "서울 송파구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796790715261",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-09T14:01:44"
     },
     {
@@ -860,7 +803,7 @@
       "location": "지역무관 지역무관",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796878051885",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-10T14:01:34"
     },
     {
@@ -879,7 +822,7 @@
       "location": "지역무관 지역무관",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796987397232",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-11T20:31:45"
     },
     {
@@ -898,27 +841,8 @@
       "location": "서울 서초구",
       "emp_type": "계약직",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796965966702",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-11T14:31:22"
-    },
-    {
-      "source": "kicpa_susup",
-      "source_label": "구인(수습CPA)",
-      "firm": "로컬",
-      "field": "감사",
-      "qualification": "수습CPA",
-      "emp_kind": "파트타임",
-      "status": "open",
-      "is_new": false,
-      "title": "[하나회계법인] 2027년 1월 파트타임 수습공인회계사 채용 (1개월, 재택근무 가능)",
-      "company": "하나회계법인",
-      "deadline": "2026-12-31",
-      "posted_date": "2026-12-11",
-      "location": "서울 강남구",
-      "emp_type": "Part Time",
-      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796970805568",
-      "dday": 14,
-      "first_seen": "2026-12-11T16:01:38"
     },
     {
       "source": "kicpa_susup",
@@ -936,7 +860,7 @@
       "location": "경기 용인시 기흥구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797250951689",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-14T21:31:46"
     },
     {
@@ -955,7 +879,7 @@
       "location": "서울 전체",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797308934200",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-15T13:31:30"
     },
     {
@@ -974,7 +898,7 @@
       "location": "대구 전체",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797306302697",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-15T13:01:35"
     },
     {
@@ -993,7 +917,7 @@
       "location": "서울 강남구",
       "emp_type": "정규직",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796634661107",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-15T13:31:30"
     },
     {
@@ -1012,7 +936,7 @@
       "location": "서울 강남구",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1793864828909",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-17T10:31:32"
     },
     {
@@ -1031,7 +955,7 @@
       "location": "서울 전체",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797398837325",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-16T14:31:27"
     },
     {
@@ -1050,7 +974,7 @@
       "location": "지역무관 지역무관",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797512774064",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-17T22:31:42"
     },
     {
@@ -1069,7 +993,7 @@
       "location": "대전 대덕구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796343182034",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-17T15:31:33"
     },
     {
@@ -1088,7 +1012,7 @@
       "location": "서울 강남구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797480385713",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-17T13:31:38"
     },
     {
@@ -1107,7 +1031,7 @@
       "location": "서울 구로구",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1792479235002",
-      "dday": 14,
+      "dday": 13,
       "first_seen": "2026-12-17T10:01:41"
     },
     {
@@ -1126,7 +1050,7 @@
       "location": "",
       "emp_type": "",
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5267",
-      "dday": 15,
+      "dday": 14,
       "first_seen": "2026-12-04T13:36:21"
     },
     {
@@ -1145,7 +1069,7 @@
       "location": "",
       "emp_type": "",
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5270",
-      "dday": 21,
+      "dday": 20,
       "first_seen": "2026-12-09T18:31:37"
     },
     {
@@ -1164,7 +1088,7 @@
       "location": "서울 강남구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796802962956",
-      "dday": 45,
+      "dday": 44,
       "first_seen": "2026-12-09T17:01:37"
     },
     {
@@ -1183,7 +1107,7 @@
       "location": "부산 전체",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796780839754",
-      "dday": 45,
+      "dday": 44,
       "first_seen": "2026-12-09T11:01:54"
     },
     {
@@ -1202,7 +1126,7 @@
       "location": "부산 전체",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797394987683",
-      "dday": 45,
+      "dday": 44,
       "first_seen": "2026-12-16T13:32:43"
     },
     {
@@ -1240,7 +1164,7 @@
       "location": "",
       "emp_type": "인턴",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/114543",
-      "dday": -197,
+      "dday": -198,
       "first_seen": ""
     },
     {
@@ -1259,7 +1183,7 @@
       "location": "",
       "emp_type": "정규직",
       "url": "https://www.pwc.com/kr/ko/career/2026-kicpa-full-time.html",
-      "dday": -147,
+      "dday": -148,
       "first_seen": ""
     },
     {
@@ -1278,7 +1202,7 @@
       "location": "",
       "emp_type": "정규직",
       "url": "https://www.pwc.com/kr/ko/career/2026-kicpa-full-time.html",
-      "dday": -126,
+      "dday": -127,
       "first_seen": ""
     },
     {
@@ -1297,7 +1221,7 @@
       "location": "",
       "emp_type": "파트타임",
       "url": "https://www.pwc.com/kr/ko/career/2026-kicpa-part-time.html",
-      "dday": -126,
+      "dday": -127,
       "first_seen": ""
     },
     {
@@ -1316,7 +1240,7 @@
       "location": "",
       "emp_type": "인턴",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/127425",
-      "dday": -98,
+      "dday": -99,
       "first_seen": ""
     },
     {
@@ -1335,7 +1259,7 @@
       "location": "지역무관 지역무관",
       "emp_type": "정규직",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1790831315950",
-      "dday": -77,
+      "dday": -78,
       "first_seen": ""
     },
     {
@@ -1354,26 +1278,7 @@
       "location": "",
       "emp_type": "신입",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/133980",
-      "dday": -32,
-      "first_seen": ""
-    },
-    {
-      "source": "kicpa_susup",
-      "source_label": "구인(수습CPA)",
-      "firm": "기타",
-      "field": "택스",
-      "qualification": "수습CPA",
-      "emp_kind": "계약직",
-      "status": "closed",
-      "is_new": false,
-      "title": "[카카오뱅크] 세무 업무 담당자(계약직) 채용",
-      "company": "카카오뱅크",
-      "deadline": "2026-11-26",
-      "posted_date": "2026-11-17",
-      "location": "지역무관 지역무관",
-      "emp_type": "Full Time",
-      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1794892548831",
-      "dday": -21,
+      "dday": -33,
       "first_seen": ""
     },
     {
@@ -1392,7 +1297,7 @@
       "location": "",
       "emp_type": "인턴",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134987",
-      "dday": -21,
+      "dday": -22,
       "first_seen": ""
     },
     {
@@ -1411,26 +1316,7 @@
       "location": "",
       "emp_type": "신입",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135187",
-      "dday": -21,
-      "first_seen": ""
-    },
-    {
-      "source": "kicpa_cpa",
-      "source_label": "구인(CPA)",
-      "firm": "로컬",
-      "field": "감사",
-      "qualification": "수습CPA",
-      "emp_kind": "정규직",
-      "status": "closed",
-      "is_new": false,
-      "title": "기장사업부 신입 또는 경력 초빙(1명)",
-      "company": "정진세림회계법인",
-      "deadline": "2026-11-27",
-      "posted_date": "2026-11-17",
-      "location": "서울 강남구",
-      "emp_type": "정규직",
-      "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1794906215477",
-      "dday": -20,
+      "dday": -22,
       "first_seen": ""
     },
     {
@@ -1449,7 +1335,7 @@
       "location": "",
       "emp_type": "신입/경력",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/121761",
-      "dday": -14,
+      "dday": -15,
       "first_seen": ""
     },
     {
@@ -1468,7 +1354,7 @@
       "location": "서울 서초구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796199524417",
-      "dday": -13,
+      "dday": -14,
       "first_seen": ""
     },
     {
@@ -1487,7 +1373,7 @@
       "location": "",
       "emp_type": "인턴",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135489",
-      "dday": -11,
+      "dday": -12,
       "first_seen": ""
     },
     {
@@ -1506,7 +1392,7 @@
       "location": "",
       "emp_type": "신입",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135779",
-      "dday": -11,
+      "dday": -12,
       "first_seen": ""
     },
     {
@@ -1525,7 +1411,7 @@
       "location": "",
       "emp_type": "인턴",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136227",
-      "dday": -11,
+      "dday": -12,
       "first_seen": ""
     },
     {
@@ -1544,7 +1430,7 @@
       "location": "서울 전체",
       "emp_type": "정규직",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1796286415977",
-      "dday": -9,
+      "dday": -10,
       "first_seen": ""
     },
     {
@@ -1563,7 +1449,7 @@
       "location": "서울 전체",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796348647707",
-      "dday": -8,
+      "dday": -9,
       "first_seen": ""
     },
     {
@@ -1582,7 +1468,7 @@
       "location": "",
       "emp_type": "인턴",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136460",
-      "dday": -7,
+      "dday": -8,
       "first_seen": ""
     },
     {
@@ -1601,7 +1487,7 @@
       "location": "",
       "emp_type": "인턴",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136659",
-      "dday": -7,
+      "dday": -8,
       "first_seen": ""
     },
     {
@@ -1620,7 +1506,7 @@
       "location": "서울 강남구",
       "emp_type": "정규직",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1795483680796",
-      "dday": -6,
+      "dday": -7,
       "first_seen": ""
     },
     {
@@ -1639,7 +1525,7 @@
       "location": "서울 강남구",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795769738174",
-      "dday": -6,
+      "dday": -7,
       "first_seen": ""
     },
     {
@@ -1658,7 +1544,7 @@
       "location": "서울 강남구",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796366870785",
-      "dday": -6,
+      "dday": -7,
       "first_seen": ""
     },
     {
@@ -1677,7 +1563,7 @@
       "location": "",
       "emp_type": "신입",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136784",
-      "dday": -6,
+      "dday": -7,
       "first_seen": ""
     },
     {
@@ -1696,7 +1582,7 @@
       "location": "서울 강남구",
       "emp_type": "정규직",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1795755390419",
-      "dday": -4,
+      "dday": -5,
       "first_seen": ""
     },
     {
@@ -1715,7 +1601,7 @@
       "location": "서울 성동구",
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795745262377",
-      "dday": -2,
+      "dday": -3,
       "first_seen": ""
     },
     {
@@ -1734,7 +1620,7 @@
       "location": "서울 전체",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796696150761",
-      "dday": -2,
+      "dday": -3,
       "first_seen": ""
     },
     {
@@ -1753,6 +1639,63 @@
       "location": "",
       "emp_type": "인턴",
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137237",
+      "dday": -2,
+      "first_seen": ""
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "closed",
+      "is_new": false,
+      "title": "[태일회계법인] 수습회계사 Part Time 채용",
+      "company": "태일회계법인",
+      "deadline": "2026-12-17",
+      "posted_date": "2026-12-11",
+      "location": "",
+      "emp_type": "",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1796954833186",
+      "dday": -1,
+      "first_seen": ""
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "closed",
+      "is_new": false,
+      "title": "컨설팅부문 AID팀 인턴",
+      "company": "EY한영",
+      "deadline": "2026-12-17",
+      "posted_date": "2026-12-11",
+      "location": "",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137236",
+      "dday": -1,
+      "first_seen": ""
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "closed",
+      "is_new": false,
+      "title": "마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴",
+      "company": "EY한영",
+      "deadline": "2026-12-17",
+      "posted_date": "2026-12-11",
+      "location": "",
+      "emp_type": "신입",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134111",
       "dday": -1,
       "first_seen": ""
     }

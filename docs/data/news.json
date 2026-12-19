@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-20T00:31:24",
+  "generated_at": "2026-12-20T01:01:36",
   "items": [
+    {
+      "source": "gnews_세무",
+      "source_label": "뉴스타운",
+      "title": "[김병철 시선·지방재정의 경고③] 경기도, 반도체 법인세는 어디로…4조 원 넘게 빗나간 세입 추계",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PYlY0VFBIc0hMRmEzVFVsaHNVdS1iOGlzOTJJRE9hZXV0eW1zZGI3dW13ak1aRHlkUmdnLTZfRkNzcGFkYy1hTHI1Wjd6b0FvUjJ4M1dtT1h2Q0dCUTJNYmN2NG1FOTg5VU1OYVJn?oc=5",
+      "published": "2026-12-19",
+      "published_at": "2026-12-19T15:37:42",
+      "summary": "",
+      "category": "세무"
+    },
     {
       "source": "gnews_세무",
       "source_label": "KBS 뉴스",
@@ -230,6 +240,12 @@
           "published": "2026-12-10"
         },
         {
+          "title": "감사인 선임 규정 위반 2년 새 3.4배…금감원 \"기한·절차 준수해야\"",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95U1Q5TzdOcWdmcGpPSTU1T2h6QWd6V1lCMUo0VlNjR0FRejZONGdXRWIwTTBLVkcxMGZDa2dJS0c1WnJvRnM2c1EzSTRYMkpBVjY0NWFjX3pXWjhXVFB0MWVKUjdDRDJnM0E?oc=5",
+          "source_label": "금융소비자뉴스",
+          "published": "2026-12-10"
+        },
+        {
           "title": "외부감사인 선임절차 위반에 감사인 지정 2년 새 3.4배…금감원, 주의 당부",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPejJSdHZHYW9oUDBNTUowRVo4MHJnZzhXbzZlWlI5NjR5ZFJrV0hncnJkX1FjaF9RMnEyUXZlMU9RTldnLWc1azFfN2lRZGQ0WFowa3VfOVZhZVFpX1pfVklPSWpaYVJBNWlvVE4waUVWLTZDUkVzLXhKVlpNVjNFag?oc=5",
           "source_label": "이데일리",
@@ -433,23 +449,21 @@
     },
     {
       "source": "gnews_세무",
-      "source_label": "파이낸셜뉴스",
-      "title": "넷플릭스 '762억 법인세 불복' 2심 첫 변론...'사용료냐 사업소득이냐' 재격돌",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xdWlxZ2t5ZWwwMkdteVkzU1JWUWFBQlFWTC1DczF2TzRmMG0xWXNoMFdTM2syX3BLbVpKNTJwQlJVTU4zaldJMzBFUFp6WXYyZFpvSVdMTWltUQ?oc=5",
-      "published": "2026-12-18",
-      "published_at": "2026-12-18T06:16:29",
-      "summary": "",
-      "category": "세무"
-    },
-    {
-      "source": "gnews_세무",
       "source_label": "뉴스1",
       "title": "\"日, 방위비 증액 재원으로 2031년까지 법인세 단계적 인상 추진\"",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Menh1ZmdQMHJoNmlLVUE0dEp1Z19BSlI2amJtQmhISWV4eTlZVTdzSXNZUU5ESm5uSGZhOEdfcTVNSXdfSFhMaGUwUm9oRVV6NzhiUUlIMFE0WXp2R3c?oc=5",
       "published": "2026-12-18",
       "published_at": "2026-12-18T04:58:49",
       "summary": "",
-      "category": "세무"
+      "category": "세무",
+      "dupes": [
+        {
+          "title": "日, 2027년부터 5년간 방위비 66.3조엔…법인세 증세 검토(종합)",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ec2VrRGJoRUxzcFVHdUl5QklDeGFxdkFSbm1XZHY2ZXg2RFU5YVNfWEJodDZPQ0I3MGx3M1EwV0VSOE9OLW1CUDF6a2g1dU9CZ1kyYWZQdV9oeWvSAWBBVV95cUxOLXkwS2pITndWTTE3NWlCc2k1RTA3YjlXSjhSZEtkbjBWMVZwSVlrYndkdjY0SGRWTWQ0bVVZMlc1aDNpYWI2WlhGYXJ5RkpEVDM3YXAxZE5tUFlYNVd0R3Q?oc=5",
+          "source_label": "연합뉴스",
+          "published": "2026-12-12"
+        }
+      ]
     },
     {
       "source": "gnews_감사",
@@ -946,8 +960,8 @@
       "source_label": "조세일보",
       "title": "외감대상 4만4626사…선임 실수 한 번에 감사인 ‘지정’",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wR1N4T3FvcmlUekZ6WC1YZEdUYVg5d09TeEd2U1hNbWJfOUk3cGpZRDlaYnlCNTlOSWxrLWc0NS1XUEUzVWZqTVAwbnRidVJQYTFmMThKZjFiS0lmOGpV?oc=5",
-      "published": "2026-12-09",
-      "published_at": "2026-12-09T21:20:00",
+      "published": "2026-12-10",
+      "published_at": "2026-12-10T08:00:00",
       "summary": "",
       "category": "감사"
     },
@@ -1120,16 +1134,6 @@
       "source_label": "더코리아",
       "title": "의왕시, 과거 5년간의 부가가치세 전수조사로 6억 7천만원 환급받아 > 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZZUhMOF9LcktUQTJSenlEeWstb04yR09NVVEzYU1fT0xONmUxVXFhNW9fbzRobGx1UVRtNXdRNU10d092QjZjMGItTQ?oc=5",
-      "published": "2026-11-30",
-      "published_at": "2026-11-30T08:00:00",
-      "summary": "",
-      "category": "세무"
-    },
-    {
-      "source": "gnews_세무",
-      "source_label": "한국세정신문",
-      "title": "계약서 넣으면 양도세 계산 한번에 'CTA 양도'…양도·상속·증여 세액비교까지",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96NER4alF0MG13YUZVdVNCZFBYV1lEN0hPaGl1MnVoTVNHbkFWbDJPcFAxX1pvY01JQjVQNDNEem1oWHE5djZlUTFuN2Y0UVF1YUJ4eENqdnI0dHNSMi04djlJWnM?oc=5",
       "published": "2026-11-30",
       "published_at": "2026-11-30T08:00:00",
       "summary": "",

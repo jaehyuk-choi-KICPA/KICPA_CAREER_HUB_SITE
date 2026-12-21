@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:03:07",
+  "generated_at": "2026-12-22T07:32:24",
   "items": [
     {
       "source": "gnews_감사_2",
@@ -224,6 +224,12 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQdExIM3RkdGs1YU1uWnlUOEdJUEhxRzBJdGpGakRXbTRFcVkzSjgtVzB4ZHJ3TDBCRkE0U1JwaDVNUFNPY3Rpb0JlUlMwN2xMUjBGRTNJdnU1OVowZkZsWjlBT1RNMk0?oc=5",
           "source_label": "연합뉴스TV",
           "published": "2026-12-09"
+        },
+        {
+          "title": "'알박기' 대가 100억 용역비 둔갑…'개발 탈세' 세무조사",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RN3ZPZHVwX0lscjRLaTZHZmNDY2VEY2VZTC14dzlUd2tuRjZWOFZpNE10TGNKTWJ2OFZnSmRUWUl4Y2E4QnZTRlJvTzJNOFdXQmhnTWJIeGlyTG_SAWBBVV95cUxNODdKblZYWnNqSEhMMUlfdFFRU25YYmo4RDhuOUxrTkZtX0V6NS05QlhHeUo5a29EX1Z5cEc1bEFlZ1l6NUJQYUlMNlhkRXJPRWc3dGpXNENMQ2tKTDNWbWY?oc=5",
+          "source_label": "연합뉴스",
+          "published": "2026-12-09"
         }
       ]
     },
@@ -400,12 +406,6 @@
         {
           "title": "12월 결산법인 외부감사인 선임 임박…계속감사 회사 2월 15일까지",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLQWJJM1A4cVdGZGJjOW9DMDJxZjJfTHNJX1VvVVhQRDE1UHlrUkh4ZmZtZmlTMDZMVmwxWm1KZ21uZzZuSndQNWZFWF9xZDFfOHA2WTI4VmlQS0twbWNMOG01U0lCRGtxS0E?oc=5",
-          "source_label": "Daily NTN",
-          "published": "2026-12-09"
-        },
-        {
-          "title": "외부감사인 선임기한·절차 위반시 감사인이 지정될 수 있습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kdnR0dkUtR0RoRndyZDRLWUVjeEtqemZYWmFzZW9lUkdpZ19rZ2d4Qm0xTk55alFzdUZvdWtjOVRLdlhTRW1EaWJpaFZoX296YWJicW9vaXNmQU1GcnV6TnJvZ2h5aTIya3c?oc=5",
           "source_label": "Daily NTN",
           "published": "2026-12-09"
         },
@@ -638,16 +638,6 @@
           "published": "2026-12-03"
         }
       ]
-    },
-    {
-      "source": "gnews_세무",
-      "source_label": "뉴스홈(newshome)",
-      "title": "대전시, 방사성폐기물 과세 근거 마련 나서…지방세법 개정 추진",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAybHdfRWw4ZXZ3TzB6R2RFaFYwUkNsSXllT0k2RllOb1VYeDl4aUpmdFNkbGlMejFXMUxxOHpjWXNDQ3JEanFoWkxseDNUYTJRU01yVkJKUFpqY1ZxT0tRV280REJ4NE8wLWpRVGhB?oc=5",
-      "published": "2026-12-21",
-      "published_at": "2026-12-21T01:21:38",
-      "summary": "",
-      "category": "세무"
     },
     {
       "source": "gnews_세무",
@@ -985,14 +975,20 @@
     },
     {
       "source": "gnews_감사_2",
-      "source_label": "KB Think",
-      "title": "갈수록 박해지는 감사보수…매출 6조에도 못 웃는 회계법인",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WMllQdGJBTmJFeTMzT0V0cVhpckZYQjMtYjlKVlA4WEVSNlJwd1ZWU1N4Q3BUajZtUGN4V0pxWl9TMVJJeFdkSnhnYXFwV0V6b3hmSXV4OTZwd280SENaUFhTdnUzODVzVnBvZDlZR3RqQQ?oc=5",
+      "source_label": "MTN 머니투데이방송",
+      "title": "회계법인 매출 늘었지만…감사보수는 3년째 뒷걸음",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PaXhzYlZsUWVneVBWUlR0bjh6cWR0NXpJRWRVTUFlU2pQaC1sQ2lnQjMtSjFFSzg4N2VZdDkzV1VwMFVzOW40NjBkM21OVE5pNm1xWm9OOTlDdi01eTNj?oc=5",
       "published": "2026-12-08",
       "published_at": "2026-12-08T08:00:00",
       "summary": "",
       "category": "감사",
       "dupes": [
+        {
+          "title": "갈수록 박해지는 감사보수…매출 6조에도 못 웃는 회계법인",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WMllQdGJBTmJFeTMzT0V0cVhpckZYQjMtYjlKVlA4WEVSNlJwd1ZWU1N4Q3BUajZtUGN4V0pxWl9TMVJJeFdkSnhnYXFwV0V6b3hmSXV4OTZwd280SENaUFhTdnUzODVzVnBvZDlZR3RqQQ?oc=5",
+          "source_label": "KB Think",
+          "published": "2026-12-08"
+        },
         {
           "title": "회계법인 감사보수 3년 연속 하락…빅4는 4.8% 줄어",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mV3ZxTmdjdi14Y05MZmM5NFlodVBDZnhlR1h5UzAyRnlWYV9xYVZLQ240MF9ycWxXUnRMdkRDRXZSVThCcWxFTE1YT2VESEVEU0HSAVNBVV95cUxNYUNqa3ZnLWtrTHVoRFVWU1c3WjhaMGtUdjdfbEFmT0FUNTlnT1ZMbWphazBKRlJlbjBReUc2c001aDRBR20xZzk0Y2F1YmV0dzZfMA?oc=5",

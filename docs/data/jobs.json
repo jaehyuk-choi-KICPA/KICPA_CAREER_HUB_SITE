@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-21T14:31:30",
+  "generated_at": "2026-12-21T15:01:47",
   "soon_days": 7,
   "counts": {
-    "total": 89,
-    "open": 53,
+    "total": 91,
+    "open": 55,
     "closed": 36,
-    "new": 4,
-    "soon": 21,
+    "new": 6,
+    "soon": 22,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
       "안진": 12,
       "한영": 20,
-      "로컬": 51,
+      "로컬": 53,
       "기타": 2
     },
     "by_qualification": {
-      "수습CPA": 50,
+      "수습CPA": 52,
       "자격무관": 39
     },
     "by_emp_kind": {
       "인턴": 22,
-      "정규직": 32,
+      "정규직": 33,
       "계약직": 4,
-      "파트타임": 31
+      "파트타임": 32
     }
   },
   "postings": [
@@ -292,6 +292,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795593001795",
       "dday": 4,
       "first_seen": "2026-12-09T16:31:38"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[회계법인성지] 서울숲지점 파트타임 수습회계사 모집",
+      "company": "회계법인성지 서울숲지점",
+      "deadline": "2026-12-25",
+      "posted_date": "2026-12-21",
+      "location": "서울 전체",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797831187048",
+      "dday": 4,
+      "first_seen": "2026-12-21T15:01:47"
     },
     {
       "source": "kicpa_susup",
@@ -843,6 +862,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797698603632",
       "dday": 10,
       "first_seen": "2026-12-20T02:01:44"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": true,
+      "title": "대현회계법인에서 수습회계사를 모집합니다.",
+      "company": "대현회계법인",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-21",
+      "location": "서울 전체",
+      "emp_type": "Full Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797832111115",
+      "dday": 10,
+      "first_seen": "2026-12-21T15:01:47"
     },
     {
       "source": "kicpa_susup",

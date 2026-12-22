@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-22T09:31:38",
+  "generated_at": "2026-12-22T10:01:43",
   "soon_days": 7,
   "counts": {
-    "total": 89,
-    "open": 51,
+    "total": 90,
+    "open": 52,
     "closed": 38,
-    "new": 8,
+    "new": 9,
     "soon": 16,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
       "안진": 11,
       "한영": 17,
-      "로컬": 55,
+      "로컬": 56,
       "기타": 2
     },
     "by_qualification": {
       "수습CPA": 54,
-      "자격무관": 35
+      "자격무관": 36
     },
     "by_emp_kind": {
       "인턴": 21,
-      "정규직": 31,
+      "정규직": 32,
       "계약직": 4,
       "파트타임": 33
     }
@@ -919,6 +919,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1797841290000",
       "dday": 24,
       "first_seen": "2026-12-21T17:31:25"
+    },
+    {
+      "source": "kicpa_cpa",
+      "source_label": "구인(CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": true,
+      "title": "[대륜회계법인여의도지점] 기장업무 신입 및 경력직원 모집",
+      "company": "대륜회계법인 여의도지점",
+      "deadline": "2027-01-29",
+      "posted_date": "2026-12-22",
+      "location": "서울 전체",
+      "emp_type": "정규직",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1797901028011",
+      "dday": 38,
+      "first_seen": "2026-12-22T10:01:43"
     },
     {
       "source": "kicpa_susup",

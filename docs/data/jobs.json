@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T15:01:37",
+  "generated_at": "2026-12-22T15:31:32",
   "soon_days": 7,
   "counts": {
     "total": 90,
     "open": 52,
     "closed": 38,
-    "new": 7,
+    "new": 5,
     "soon": 16,
     "by_firm": {
       "삼일": 3,
@@ -168,7 +168,7 @@
       "qualification": "수습CPA",
       "emp_kind": "파트타임",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "[회계법인성지] 서울숲지점 파트타임 수습회계사 모집",
       "company": "회계법인성지 서울숲지점",
       "deadline": "2026-12-25",
@@ -245,15 +245,15 @@
       "emp_kind": "인턴",
       "status": "open",
       "is_new": false,
-      "title": "EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴",
+      "title": "컨설팅부문 EMP팀 AI 인턴",
       "company": "EY한영",
       "deadline": "2026-12-27",
       "posted_date": "2026-12-18",
       "location": "",
-      "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137870",
+      "emp_type": "신입",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917",
       "dday": 5,
-      "first_seen": "2026-12-18T13:01:37"
+      "first_seen": "2026-12-18T16:31:35"
     },
     {
       "source": "hanyoung",
@@ -264,15 +264,15 @@
       "emp_kind": "인턴",
       "status": "open",
       "is_new": false,
-      "title": "컨설팅부문 EMP팀 AI 인턴",
+      "title": "EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴",
       "company": "EY한영",
       "deadline": "2026-12-27",
       "posted_date": "2026-12-18",
       "location": "",
-      "emp_type": "신입",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137870",
       "dday": 5,
-      "first_seen": "2026-12-18T16:31:35"
+      "first_seen": "2026-12-18T13:01:37"
     },
     {
       "source": "kicpa_cpa",
@@ -776,7 +776,7 @@
       "qualification": "수습CPA",
       "emp_kind": "정규직",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "대현회계법인에서 수습회계사를 모집합니다.",
       "company": "대현회계법인",
       "deadline": "2026-12-31",

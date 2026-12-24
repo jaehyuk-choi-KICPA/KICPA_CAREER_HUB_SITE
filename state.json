@@ -1775,7 +1775,8 @@
     "uid": "kicpa_susup:1798097427102",
     "first_seen": "2026-12-24T16:32:52",
     "last_seen": "2026-12-24",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-24"
   },
   "hanyoung:138492": {
     "source": "hanyoung",
@@ -1793,6 +1794,7 @@
     "uid": "hanyoung:138492",
     "first_seen": "2026-12-24T16:32:52",
     "last_seen": "2026-12-24",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-24"
   }
 }

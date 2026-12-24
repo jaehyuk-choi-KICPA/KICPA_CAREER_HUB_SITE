@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T16:32:52",
+  "generated_at": "2026-12-24T17:01:39",
   "soon_days": 7,
   "counts": {
     "total": 88,
-    "open": 53,
-    "closed": 35,
-    "new": 7,
+    "open": 54,
+    "closed": 34,
+    "new": 8,
     "soon": 41,
     "by_firm": {
       "삼일": 3,
@@ -921,6 +921,25 @@
       "first_seen": "2026-12-21T17:31:25"
     },
     {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[세영회계법인] 수습회계사 모집 공고",
+      "company": "세영회계법인",
+      "deadline": "2027-01-15",
+      "posted_date": "2026-12-24",
+      "location": "대구 전체",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1798098891319",
+      "dday": 22,
+      "first_seen": "2026-12-24T17:01:39"
+    },
+    {
       "source": "anjin",
       "source_label": "딜로이트안진",
       "firm": "안진",
@@ -1601,25 +1620,6 @@
       "location": "서울 전체",
       "emp_type": "정규직",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1797331266036",
-      "dday": -4,
-      "first_seen": ""
-    },
-    {
-      "source": "kicpa_susup",
-      "source_label": "구인(수습CPA)",
-      "firm": "로컬",
-      "field": "감사",
-      "qualification": "수습CPA",
-      "emp_kind": "파트타임",
-      "status": "closed",
-      "is_new": false,
-      "title": "[광교회계법인] 수습회계사 모집 공고",
-      "company": "광교회계법인",
-      "deadline": "2026-12-20",
-      "posted_date": "2026-12-18",
-      "location": "서울 전체",
-      "emp_type": "Part Time",
-      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797412265524",
       "dday": -4,
       "first_seen": ""
     },

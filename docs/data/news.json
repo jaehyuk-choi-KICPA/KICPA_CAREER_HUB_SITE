@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:32:46",
+  "generated_at": "2026-12-24T22:02:54",
   "items": [
     {
       "source": "gnews_세무",
@@ -220,6 +220,12 @@
           "published": "2026-12-21"
         },
         {
+          "title": "국세청, 대신증권 비정기 세무조사…전직 간부 주가조작 의혹 여파",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlTVVhMElTRVFQSkFGYUc4WEZsMkJaank4c210aUVNOW9QUnhXbWhIMkNrLVdaY2daaDVvT1cwd0tXQUpQX3hibjJybFdyOHBMQWfSAVNBVV95cUxQSzBaVWd4T0RKTVpiTDkwdXI2bTlHcWltU3hmcUpUWS1MS0Vzc3MweVB6WWFjWFREeHZIc0VBVkQ4bVcyOTBMQ1FQdFhGQkR6LXloVQ?oc=5",
+          "source_label": "서울경제",
+          "published": "2026-12-21"
+        },
+        {
           "title": "[단독] 국세청, 대신증권 세무조사 착수…서울청 조사4국 60명 투입",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Rjc0R2dkWTV2S1hvQkdYWTJXOHBpZ0ZCZjlWRVZ0TXNQNFNYaWJpVzQ4U2gwV3VnNW4tWmFkTi1GeF9CenIxV0Z6UklWZVdTMkRWOGpWdEtjREN3MVdIR25pTGtoVms3V1NZaA?oc=5",
           "source_label": "세정일보",
@@ -392,16 +398,6 @@
       "category": "감사"
     },
     {
-      "source": "gnews_세무",
-      "source_label": "고발뉴스닷컴",
-      "title": "김어준 세무조사 주장 진짜 이유는?..황교안 등장에 당황한 대학생들..",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UHNieFQ1NlI2SGMweHgyQS1PbWZFRGp6Y21LQ3lJWlJEcjh6LXlQTURoSEQ4UG5VSEtYSmx1YmJta1VuNkVvcUE2aWhsNkxZVUtlSzFJbkhNbHFTcXgwN2NEbGNwUHZLRjhJUA?oc=5",
-      "published": "2026-12-23",
-      "published_at": "2026-12-23T13:06:38",
-      "summary": "",
-      "category": "세무"
-    },
-    {
       "source": "gnews_감사_2",
       "source_label": "이데일리",
       "title": "상장사 감사-외부감사인 소통 늘었다",
@@ -418,21 +414,9 @@
           "published": "2026-12-23"
         },
         {
-          "title": "감사위·외부감사인 소통 늘었다…핵심 감사 사항은 '1개'로 집중",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LZE1GdVp2cF8ya2plQWd6NlRCdEF3QkUzTzJoMTRJQnBmdTVLcHNyMExHNVhqWDZseTdPQVNCMG5hM0Q4NXM1VElRYlNCSW5xTjVOVkd5Vm8zYVM4?oc=5",
-          "source_label": "뉴스핌",
-          "published": "2026-12-23"
-        },
-        {
           "title": "상장사 감사위·외부감사인 소통 늘었다…2020년 이후 최대폭 증가",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uN1BZTHQ3ZHlVakM3TG55YThNaExEaWxnaHNxeVpxWVl1M3pQdklsMWRuck1ITmdySG9RUlk3SVpzbWNXaTFxcW1LZ1oyY1Bfb3fSAVNBVV95cUxOaDZBV0w3VFJ4Ymc1Zl94VVhlR01rVG9KWXBzYUh5OEdCb0FMYnhTVUR6OE9yTVFUdXE1cmczdjdjRUxjVk5IdGFtUGNtSHU1eEhzbw?oc=5",
           "source_label": "서울경제",
-          "published": "2026-12-23"
-        },
-        {
-          "title": "감사위·외부감사인 소통, 작년 회사당 3.95회…\"2020년 이후 가장 큰 폭\"",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zMnFVUDBfaGZWMmRXNHMxZ2NYRHdYV3RiU1JKX2c3dklpWnJaZUs3c3l2TlBvWkxEcjVvak84WnppN0NkM1V2dGxBVUNrQ0lQNVgwcEpkV2VpOXpzLWFYUnhSSTUwOTNy?oc=5",
-          "source_label": "CBC뉴스",
           "published": "2026-12-23"
         },
         {
@@ -451,7 +435,27 @@
       "published": "2026-12-23",
       "published_at": "2026-12-23T08:45:00",
       "summary": "",
-      "category": "감사"
+      "category": "감사",
+      "dupes": [
+        {
+          "title": "금감원, 18일 회계법인·감사반 회계현안 설명회...내년 감독 방향 공유",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3aDh2OUl1TktNTjJCSGw2ZV9fdGpGX3d0dW5PSjNINU1iMk5ybmxMTlVCV0NHQXZuY3dLXzdfSWlCOFhyc25HNjJOTlYyZ3VWV0drYldxMGhCWjZGQU9DYjlCR2lXUQ?oc=5",
+          "source_label": "조세금융신문",
+          "published": "2026-12-03"
+        },
+        {
+          "title": "올해 회계 감독방향은…금감원, 외부감사인 회계현안 설명회 개최",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqdUdLVGg4QS1LZjJFcjZPREY5Q1NoNU9XQ08xeWt5UHdtN2dKc0pNcXJzbEUyamxwemwxTlBFTUpTWk1mQ3c3N3VRVU95T0lVV1RCMGF3SkgwUUJndXpGVg?oc=5",
+          "source_label": "아시아경제",
+          "published": "2026-12-03"
+        },
+        {
+          "title": "금감원, 회계법인·감사반 회계현안 설명회…감리 지적사례·감독방향 공유",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oTzNrTnV2bC1ESFRIWDkwempybVA2WmNGUVlRLTBCdXNNWmNWdG5CNHRuU2tNNVNrSV9RTWxtZERfUUZuNGw3THo3elI1SEVOdkc1SW1vekZtN3dubGdsQWItQ2dlel90RHc?oc=5",
+          "source_label": "조세일보",
+          "published": "2026-12-03"
+        }
+      ]
     },
     {
       "source": "gnews_감사",
@@ -554,18 +558,6 @@
           "published": "2026-12-16"
         },
         {
-          "title": "회장 횡령 숨기고 회계처리…대우산업개발 과징금 13억 부과",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90X3Y3MXRQd0xhcW5BbWIzb1MxUFZsZG04cGlvaWlQel82cjdwWWljQUo1TnUxRFlQNVEtTC1oaWV5U1dMOERIQU9aQklXeXNFMnZnS0Zsc2pmYnEtMU9DMU5QVHZmbzkx0gFuQVVfeXFMTWJkN0Zmcl95cU9Jaktibk1mQkdycFYyZEpsSDY0RGFPS2xxRnh6RmdfVVNCOHNGajB5N0piMmZ2YWlQM2lySnZ3RllkdlZSa1hTNXpqM1MxalFkLS1mVENjZTNHNEpsVTQ2ci1nM2c?oc=5",
-          "source_label": "머니투데이",
-          "published": "2026-12-16"
-        },
-        {
-          "title": "'회계처리 위반' 대우산업개발 등 금융위 제재…과징금 24억원",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zakdENm5YYzFDYnBDS093WWtkZ2pxeklGMW9WUmNBOGgyU09TNkQ1ZWFuZ3BWQ1ZSSlV3ZnpwRW5LVklYWHF3aTdhSFdHRzF3YzduVnVZRWQtT042MklOX9IBeEFVX3lxTE1SaEdDTHFTVlkzeXY2UU94ZUxnVmJDOERyX2gwZlVrdjlFeFo1Ylk1TTFDa3JuaENIc0doYXNibmE4Q1FkTGNoUmZ6UzVtNUgxM0oyRlM5U1RsaDdBRE5wa0FDTE5BNEZuNnRTWmlnLWFLM0t4SnE5UQ?oc=5",
-          "source_label": "뉴시스",
-          "published": "2026-12-16"
-        },
-        {
           "title": "증선위, 회계처리 위반한 5개사 및 관련 감사인 제재 의결",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcVZYeng3NndhR3MzYWliOE1TVHByOUsyd0JnTTlUa1lyNGRxdHVHOHQxU2Y2OFJZcVJaZUprSlg3LU5WZ0JXYkVFNm1KbTZ4V0h2UnM5RU9Ldw?oc=5",
           "source_label": "서남투데이",
@@ -584,15 +576,15 @@
           "published": "2026-12-10"
         },
         {
-          "title": "외부감사인 선임 놓치면 '강제 지정'…금감원, 결산법인 주의 당부",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xSHlQdHFYc1BDSGxxbHh5WXd6SHBwV2RqWEZ2dnZLdUYtQS1TTWNNMUtOVmtnanR1cUFhUXlSX21lVUJLbTVBWDcyRDBUaUtBMWhudEJzdzZhdGg3?oc=5",
-          "source_label": "뉴스핌",
-          "published": "2026-12-10"
-        },
-        {
           "title": "“회계감사인 선임 늦었다가 낭패”…금감원, 기업 419곳 감사인 강제 지정",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45ek81TlVfTHQxZERLZGpTQndvM2piSkxqRzBFTTc5WFU1VGNLbE9TQzJkSFJfRUNFbDBINjVlYXQ5azFOOUQ4dmkxYWEyN1lpVDdzbmtnT1RQN0NyQWpUY01n?oc=5",
           "source_label": "디지털데일리",
+          "published": "2026-12-10"
+        },
+        {
+          "title": "외부감사인 선임 놓치면 '강제 지정'…금감원, 결산법인 주의 당부",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xSHlQdHFYc1BDSGxxbHh5WXd6SHBwV2RqWEZ2dnZLdUYtQS1TTWNNMUtOVmtnanR1cUFhUXlSX21lVUJLbTVBWDcyRDBUaUtBMWhudEJzdzZhdGg3?oc=5",
+          "source_label": "뉴스핌",
           "published": "2026-12-10"
         },
         {
@@ -608,18 +600,6 @@
           "published": "2026-12-10"
         },
         {
-          "title": "\"외부감사인 선임기한 넘기면 감사인 지정\"…금감원 주의 당부",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tR2J2V3E3eVl4Skdfc29USDFLUFdDNDdJVEpXQnZpSmNvam13LWR3UFlJdkRobVJ1VmptY2hzRHVtZTJnS2RrRkxhaEg4WWNsc3hUcXA0dkJfUEpENDhsbUFaRQ?oc=5",
-          "source_label": "뉴스1",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "외부감사인 선임절차 위반에 감사인 지정 2년 새 3.4배…금감원, 주의 당부",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPejJSdHZHYW9oUDBNTUowRVo4MHJnZzhXbzZlWlI5NjR5ZFJrV0hncnJkX1FjaF9RMnEyUXZlMU9RTldnLWc1azFfN2lRZGQ0WFowa3VfOVZhZVFpX1pfVklPSWpaYVJBNWlvVE4waUVWLTZDUkVzLXhKVlpNVjNFag?oc=5",
-          "source_label": "이데일리",
-          "published": "2026-12-09"
-        },
-        {
           "title": "첫 외부감사 대상 회사, 내년 4월말까지 외부감사인 뽑아야",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMZDdVUUZtdW1rSG1OQlhjSGRUbUZWcEhxY19FVVNZNXNpNjlTSUVpZ1FTekI1MjJwRUR0MWtkanEzc0dEZE1VSXh1THJfRDQyNjdjS3RSWXVYWk51UllsWU1Wd1ljenEt0gFuQVVfeXFMTnBJTFhibW1KOXU3WjI0NGtWTHNTazlIX0JmR096QXRwX1l2TmRQZmx1X2pCelZTQ3lpdEFabmdVU29sOVFxejE2RUkwV1BFWHRpZkk1N0t0VVY4Q3lfMVJMenNSN2JuYU1ENFM4WGc?oc=5",
           "source_label": "머니투데이",
@@ -630,6 +610,18 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLQWJJM1A4cVdGZGJjOW9DMDJxZjJfTHNJX1VvVVhQRDE1UHlrUkh4ZmZtZmlTMDZMVmwxWm1KZ21uZzZuSndQNWZFWF9xZDFfOHA2WTI4VmlQS0twbWNMOG01U0lCRGtxS0E?oc=5",
           "source_label": "Daily NTN",
           "published": "2026-12-10"
+        },
+        {
+          "title": "\"외부감사인 선임기한 넘기면 감사인 지정\"…금감원 주의 당부",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tR2J2V3E3eVl4Skdfc29USDFLUFdDNDdJVEpXQnZpSmNvam13LWR3UFlJdkRobVJ1VmptY2hzRHVtZTJnS2RrRkxhaEg4WWNsc3hUcXA0dkJfUEpENDhsbUFaRQ?oc=5",
+          "source_label": "뉴스1",
+          "published": "2026-12-10"
+        },
+        {
+          "title": "외부감사인 선임절차 위반에 감사인 지정 2년 새 3.4배…금감원, 주의 당부",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPejJSdHZHYW9oUDBNTUowRVo4MHJnZzhXbzZlWlI5NjR5ZFJrV0hncnJkX1FjaF9RMnEyUXZlMU9RTldnLWc1azFfN2lRZGQ0WFowa3VfOVZhZVFpX1pfVklPSWpaYVJBNWlvVE4waUVWLTZDUkVzLXhKVlpNVjNFag?oc=5",
+          "source_label": "이데일리",
+          "published": "2026-12-09"
         },
         {
           "title": "감사인 선임 규정 위반 2년 새 3.4배…금감원 \"기한·절차 준수해야\"",
@@ -656,15 +648,9 @@
           "published": "2026-12-09"
         },
         {
-          "title": "'회계기준 위반' 아진산업 등 코스닥 5개사에 과징금",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UQk5sUEthSzR2NWZGT2RYVENpZG1XVE1YVF9ldV8wUWdvdUtVN1NuR25rSFpXYWFDMDZMNGNubzhWc0RYdkE3TXg1OHVET2djZHU5QTJGc0JnRVFJQnZiWGdPYnk3bUVi0gFuQVVfeXFMTW1PT2FNYjBhdjZQNjZYMWNxbTZJOGpkdGVaZ2RUUnFFU0R4cmt2WnZ0MDQxODQzaWUyNHREdm1XU1VkMlZmSDlQRzNSOW8xTWI4R21nSzhqQ1haQkFoNG5TNDBfd3NHQjVVWldjT3c?oc=5",
-          "source_label": "머니투데이",
-          "published": "2026-12-09"
-        },
-        {
-          "title": "금융당국, '회계기준 위반' 휴민로보틱스 등 5곳 감사인 지정 조치",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52cVIwcHZXSjVQSU82LUU1cTFGaUpqUW1wQTJFeVVhVGZZbkNHVnBmUE45MEp6UWc4eFBGLXR2Znp0c1duTWRtcGJ4aGRaSHNfV2VBRzZNWkt1bTVkNDhlMNIBeEFVX3lxTE9KTklaaHJzMHFkUUVkbldnZ3NoZkU4bUFNOEVDZHpKVWdnV0dWNlFaVjlZSE5XSURNcl9JM1JUUHRXY0NUbkkyVjJJU211RW5pRTIxcXlMcWpTZlpONklENnR3MkRTd3o5eTlxeE5aTjZRSkZTc0JMZw?oc=5",
-          "source_label": "뉴시스",
+          "title": "증선위, ‘회계처리기준 위반’ 휴민로보틱스·세인홈시스 등 5곳 제재",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vWTVVTzRnOW4tRW55SHhmY3pxaHB1b1c5RHFvbjVRVWxQejgzQXF5VXk2T1k1b2dVY3VlRWxMRk8wY0Z1a3FzZm80Q3pSOG1kQjZlM05nVzFfLTV1blk2V0FmWQ?oc=5",
+          "source_label": "조세금융신문",
           "published": "2026-12-09"
         }
       ]
@@ -967,16 +953,6 @@
     },
     {
       "source": "gnews_감사_2",
-      "source_label": "Daily NTN",
-      "title": "“10억 이상은 감사인, 1억 이상은 세무사가 보조금 정산하자\"",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBMXlHc1VQYndWM1J4UjF6cFBjRnRvNjBKOTFZY2hyWUhFd0lVdXhjbHhQejBaNG9YaTczSHZlMzN6WmxfcU4yaHFMUkZiaThYNkZwNkRtSzBQTHJEZjk3N0FpYjlMMHVYV3c?oc=5",
-      "published": "2026-12-17",
-      "published_at": "2026-12-17T07:19:14",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
       "source_label": "뉴스토마토",
       "title": "(롯데면세점 민낯)③리워드 포인트 회계처리…임원 발언과 다른 해명",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ma1lJR0h6VzJXRUl5Rm9DWVFzLXhjTlhsR2oyOExubFhqX0xCekpwLTdJRC1QNXY3QmJMZ2RNUFVHU2MwQjhOVzVVS0lheUtkQjdkMExNNXdIZkl2NFg2Sw?oc=5",
@@ -992,6 +968,16 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82dzVJWHVzU1NQVmFJaWJQTWI1TXQ5SE1VaUxLU3ZVMF9hZjh2UXpKSlpaRUxDNVRYaXVXS2xLaUhKcm5YNHRUR3lOMWNoTWRLb0V0bFFXbDBycVRFd2RmS21FYWFBM0VwX1BwY9IBcEFVX3lxTE1naEg0bGtLa3FxV19rV3M4VUt4Ml9xS2xYWHNuREFzWEstTDJ4d21MVDRzTUVhZVJGOU1BSUp4U3MzaXRjaXBZRWMxbm5jSUVHa2VJVEZqcDJCYWhqeTZ5RHJNVVN2T0RkRVhSTXB0eDY?oc=5",
       "published": "2026-12-17",
       "published_at": "2026-12-17T05:30:23",
+      "summary": "",
+      "category": "감사"
+    },
+    {
+      "source": "gnews_감사_2",
+      "source_label": "머니투데이",
+      "title": "회장 횡령 숨기고 회계처리…대우산업개발 과징금 13억 부과",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90X3Y3MXRQd0xhcW5BbWIzb1MxUFZsZG04cGlvaWlQel82cjdwWWljQUo1TnUxRFlQNVEtTC1oaWV5U1dMOERIQU9aQklXeXNFMnZnS0Zsc2pmYnEtMU9DMU5QVHZmbzkx0gFuQVVfeXFMTWJkN0Zmcl95cU9Jaktibk1mQkdycFYyZEpsSDY0RGFPS2xxRnh6RmdfVVNCOHNGajB5N0piMmZ2YWlQM2lySnZ3RllkdlZSa1hTNXpqM1MxalFkLS1mVENjZTNHNEpsVTQ2ci1nM2c?oc=5",
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T10:17:50",
       "summary": "",
       "category": "감사"
     },
@@ -1035,16 +1021,6 @@
     },
     {
       "source": "gnews_감사_2",
-      "source_label": "서울신문",
-      "title": "[열린세상] 외부감사인 민사책임의 딜레마",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0pMM0M1U0NpTEhTWFF1dEQ2XzU5N3pOWmNBUFd4Uk9uRVFvaXB1TEVLQ1cyaEhHS1RXVjRZMGRfMVlNbDF1M2JjVnhmS0ZndVpMUl9kMzV0VGhhSmQ0ejh0WlM0aHFTVlFVbVN1bmFJeWREbEhqSmgxVHhFSFJ0Q3hDNHV5WmM?oc=5",
-      "published": "2026-12-10",
-      "published_at": "2026-12-10T13:42:46",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
       "source_label": "조세일보",
       "title": "외감대상 4만4626사…선임 실수 한 번에 감사인 ‘지정’",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wR1N4T3FvcmlUekZ6WC1YZEdUYVg5d09TeEd2U1hNbWJfOUk3cGpZRDlaYnlCNTlOSWxrLWc0NS1XUEUzVWZqTVAwbnRidVJQYTFmMThKZjFiS0lmOGpV?oc=5",
@@ -1055,27 +1031,13 @@
     },
     {
       "source": "gnews_감사_2",
-      "source_label": "연합인포맥스",
-      "title": "상폐 피하려 회사 돈 돌려 유상증자…증선위, 코스닥 전 대표 고발",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12OTVjTHJMcXRQQlhzUU1fYTF3Ym5KMTJLY1RxX0g3NU9LSDFkWVZUVkplLXhaV2ljSkFhSzJNSkJRT3pDZXhvLXo2LUluVmRrNlhVTU5NWU9zamcwUDZ0dGhDRFh4bll2ME8tREtZank?oc=5",
-      "published": "2026-12-10",
-      "published_at": "2026-12-10T08:00:00",
+      "source_label": "머니투데이",
+      "title": "상폐 피하려 회삿돈으로 거짓 유상증자… 증선위, 코스닥 전 대표 고발",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90M0xhQTNHa3huMGQ0VWk4aDE0SlViWThjQ3JTOEkyX0Z4d290cmpSaDlwOWNXZzRDdE53eVNWS3d1cVYzV3l5V0NXU3ZGbUN4eXJWeFpRZU1uOHI0NHAzTC1tSHRVSXpP0gFuQVVfeXFMUGdiUVRmaEdwUGd1TTBPYjBCZ3JrbjI3a1o1am5MYjdVS182cTRMSENxU0tDQWtaU3BEREZxRGRmVGJkV1o2LTZpdFlOOUpjVTdNZ1NLcV8zOFFqR1BTNGxuOEJpWkdFbTRIWXVzTGc?oc=5",
+      "published": "2026-12-09",
+      "published_at": "2026-12-09T08:00:00",
       "summary": "",
-      "category": "감사",
-      "dupes": [
-        {
-          "title": "상폐 피하려 회삿돈으로 거짓 유상증자… 증선위, 코스닥 전 대표 고발",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90M0xhQTNHa3huMGQ0VWk4aDE0SlViWThjQ3JTOEkyX0Z4d290cmpSaDlwOWNXZzRDdE53eVNWS3d1cVYzV3l5V0NXU3ZGbUN4eXJWeFpRZU1uOHI0NHAzTC1tSHRVSXpP0gFuQVVfeXFMUGdiUVRmaEdwUGd1TTBPYjBCZ3JrbjI3a1o1am5MYjdVS182cTRMSENxU0tDQWtaU3BEREZxRGRmVGJkV1o2LTZpdFlOOUpjVTdNZ1NLcV8zOFFqR1BTNGxuOEJpWkdFbTRIWXVzTGc?oc=5",
-          "source_label": "머니투데이",
-          "published": "2026-12-09"
-        },
-        {
-          "title": "증선위, '허위 유상증자'로 상폐 모면 시도 코스닥 전 대표 고발",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFNpU3ZIZVdrYkRGLUVsaWtidTM5SENhdGJkeFA2d3ZYb014MUY4SGpfTWFFcGpob1dIS09nbUVDQURfaUxVN3JlSFk2Zm5vcXVJU2xKM21FbUU5a0p6Ty1EV21wNTJJTWtFRnNySjdJRFRsS1Q5TTRQSTZDMFNfNFBuZlM?oc=5",
-          "source_label": "글로벌이코노믹",
-          "published": "2026-12-09"
-        }
-      ]
+      "category": "감사"
     },
     {
       "source": "gnews_감사_2",
@@ -1104,6 +1066,12 @@
           "published": "2026-12-08"
         },
         {
+          "title": "회계법인 감사보수 3년 연속 하락…빅4는 4.8% 줄어",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mV3ZxTmdjdi14Y05MZmM5NFlodVBDZnhlR1h5UzAyRnlWYV9xYVZLQ240MF9ycWxXUnRMdkRDRXZSVThCcWxFTE1YT2VESEVEU0HSAVNBVV95cUxNYUNqa3ZnLWtrTHVoRFVWU1c3WjhaMGtUdjdfbEFmT0FUNTlnT1ZMbWphazBKRlJlbjBReUc2c001aDRBR20xZzk0Y2F1YmV0dzZfMA?oc=5",
+          "source_label": "서울경제",
+          "published": "2026-12-08"
+        },
+        {
           "title": "감사보수 3년째 하락…세무·자문으로 버틴 회계법인",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84TjJJV0hnUU8zZFMxYWJkN3FWNG5PankyUE9oMVJlRTBadjhpdDc3b01BVDlIQkpkUGx6VFY4RHVIX0pHVHA4cV8zdXJjdWpsWEZR?oc=5",
           "source_label": "경제타임스",
@@ -1113,12 +1081,6 @@
           "title": "저연차 회계사 비중 30% 밑으로…감사보수는 3년째 하락",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1cwNkdsQXEyOGhVTjN0dFFRWXdNTjdITG4yMFFOUVgwMWFWWlBwMklXSUNCY3hRR1lENkdyWDBvbVdHRlV6M2JnY2NXTmhSaTYzUmhUa0tFbXZpZEtpTV83X0w3akRncDRqOFB5alZIaHR5ZUEtWlpUaDlrV1hzdg?oc=5",
           "source_label": "이데일리",
-          "published": "2026-12-08"
-        },
-        {
-          "title": "회계법인 감사보수 3년 연속 하락…빅4는 4.8% 줄어",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mV3ZxTmdjdi14Y05MZmM5NFlodVBDZnhlR1h5UzAyRnlWYV9xYVZLQ240MF9ycWxXUnRMdkRDRXZSVThCcWxFTE1YT2VESEVEU0HSAVNBVV95cUxNYUNqa3ZnLWtrTHVoRFVWU1c3WjhaMGtUdjdfbEFmT0FUNTlnT1ZMbWphazBKRlJlbjBReUc2c001aDRBR20xZzk0Y2F1YmV0dzZfMA?oc=5",
-          "source_label": "서울경제",
           "published": "2026-12-08"
         }
       ]
@@ -1142,24 +1104,6 @@
       "published_at": "2026-12-06T08:00:00",
       "summary": "",
       "category": "채용·시험"
-    },
-    {
-      "source": "gnews_감사",
-      "source_label": "조세금융신문",
-      "title": "금감원, 18일 회계법인·감사반 회계현안 설명회...내년 감독 방향 공유",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3aDh2OUl1TktNTjJCSGw2ZV9fdGpGX3d0dW5PSjNINU1iMk5ybmxMTlVCV0NHQXZuY3dLXzdfSWlCOFhyc25HNjJOTlYyZ3VWV0drYldxMGhCWjZGQU9DYjlCR2lXUQ?oc=5",
-      "published": "2026-12-03",
-      "published_at": "2026-12-03T08:00:00",
-      "summary": "",
-      "category": "감사",
-      "dupes": [
-        {
-          "title": "금감원, 회계법인·감사반 회계현안 설명회…감리 지적사례·감독방향 공유",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZZktOS2hjd1dmbUlfYmRRQW1pQUhaczV1RnRVbUxGQ3pzU1ZUTGlMU0kxa0d5aW44OGFwNlVkVmRiQV96WjRjdk5DeGxmVFZheHJUeC14RVkzLWttWnc?oc=5",
-          "source_label": "조세일보",
-          "published": "2026-12-03"
-        }
-      ]
     },
     {
       "source": "gnews_감사",

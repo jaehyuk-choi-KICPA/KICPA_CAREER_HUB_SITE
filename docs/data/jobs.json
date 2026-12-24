@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-24T16:01:40",
+  "generated_at": "2026-12-24T16:32:52",
   "soon_days": 7,
   "counts": {
-    "total": 87,
-    "open": 52,
+    "total": 88,
+    "open": 53,
     "closed": 35,
-    "new": 5,
+    "new": 7,
     "soon": 41,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
       "안진": 11,
-      "한영": 19,
+      "한영": 20,
       "로컬": 51,
       "기타": 2
     },
     "by_qualification": {
       "수습CPA": 50,
-      "자격무관": 37
+      "자격무관": 38
     },
     "by_emp_kind": {
-      "인턴": 22,
-      "정규직": 31,
+      "인턴": 23,
+      "정규직": 32,
       "계약직": 4,
-      "파트타임": 30
+      "파트타임": 29
     }
   },
   "postings": [
@@ -218,25 +218,6 @@
       "first_seen": "2026-12-08T17:01:35"
     },
     {
-      "source": "kicpa_susup",
-      "source_label": "구인(수습CPA)",
-      "firm": "로컬",
-      "field": "감사",
-      "qualification": "수습CPA",
-      "emp_kind": "파트타임",
-      "status": "open",
-      "is_new": false,
-      "title": "[삼덕회계법인] 수습공인회계사 모집 공고",
-      "company": "삼덕회계법인",
-      "deadline": "2026-12-28",
-      "posted_date": "2026-12-17",
-      "location": "지역무관 지역무관",
-      "emp_type": "Part Time",
-      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797473228342",
-      "dday": 4,
-      "first_seen": "2026-12-17T11:31:33"
-    },
-    {
       "source": "hanyoung",
       "source_label": "EY한영",
       "firm": "한영",
@@ -330,6 +311,25 @@
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138313",
       "dday": 6,
       "first_seen": "2026-12-23T14:01:46"
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": true,
+      "title": "컨설팅부문 글로벌 자동차 프로젝트 인턴",
+      "company": "EY한영",
+      "deadline": "2026-12-30",
+      "posted_date": "2026-12-24",
+      "location": "",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492",
+      "dday": 6,
+      "first_seen": "2026-12-24T16:32:52"
     },
     {
       "source": "anjin",
@@ -843,6 +843,25 @@
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5270",
       "dday": 14,
       "first_seen": "2026-12-09T18:31:37"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": true,
+      "title": "수습공인회계사 모집 공고",
+      "company": "회계법인 올빛",
+      "deadline": "2027-01-08",
+      "posted_date": "2026-12-24",
+      "location": "서울 강동구",
+      "emp_type": "Full Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1798097427102",
+      "dday": 15,
+      "first_seen": "2026-12-24T16:32:52"
     },
     {
       "source": "kicpa_susup",

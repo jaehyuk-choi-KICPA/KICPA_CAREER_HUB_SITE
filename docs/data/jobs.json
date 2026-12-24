@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-24T15:31:29",
+  "generated_at": "2026-12-24T16:01:40",
   "soon_days": 7,
   "counts": {
-    "total": 86,
-    "open": 51,
+    "total": 87,
+    "open": 52,
     "closed": 35,
-    "new": 4,
-    "soon": 40,
+    "new": 5,
+    "soon": 41,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
       "안진": 11,
       "한영": 19,
-      "로컬": 50,
+      "로컬": 51,
       "기타": 2
     },
     "by_qualification": {
-      "수습CPA": 49,
+      "수습CPA": 50,
       "자격무관": 37
     },
     "by_emp_kind": {
       "인턴": 22,
       "정규직": 31,
       "계약직": 4,
-      "파트타임": 29
+      "파트타임": 30
     }
   },
   "postings": [
@@ -273,6 +273,25 @@
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138356",
       "dday": 5,
       "first_seen": "2026-12-23T17:01:42"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[한미회계법인 4본부] 신입 수습회계사 채용",
+      "company": "한미회계법인",
+      "deadline": "2026-12-29",
+      "posted_date": "2026-12-24",
+      "location": "서울 전체",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1798095515877",
+      "dday": 5,
+      "first_seen": "2026-12-24T16:01:40"
     },
     {
       "source": "hanyoung",

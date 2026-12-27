@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:31:36",
+  "generated_at": "2026-12-27T21:01:48",
   "items": [
     {
       "source": "gnews_세무",
@@ -177,12 +177,6 @@
           "title": "금감원 \"올해 결산부터 자금부정통제 의무공시 확대\"",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uemVNTnE3ZElkUmc0UVdjTE00dXMwVl9lM3cyTnZjQnZnVXVNenNORjFld3I1Q1Z5N19nQWlIakljbFZFOGhmZ0Nndno3ZUJqeEJTd05FZVh0V2vSAWBBVV95cUxNOFJrem5DUTRMWExqRldrVEhmU1VpMExGUXN5RkcwbnFqWFFmMzM4QURYVHg5WTlUSzhCbGxSTlFfX0xmNmVEV3JxZmlaNFZFcTZxU0lSWnlRRkdmLU5IZWQ?oc=5",
           "source_label": "연합뉴스",
-          "published": "2026-12-23"
-        },
-        {
-          "title": "자금부정통제 공시 전면 시행…금감원, 2026년 외부감사 안내",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LUjdjVThndG9tRTNWcDBtNnpjSzdwalpzQVhxZWtkUjhhTERDYkRaMk1uVmljS1NtZTJTQmJCUF9VdzJLQjJMdkYtcDBTbDNqcmVR0gFYQVVfeXFMTjl0RTZMYndfWHlYWjNlbktxdU4zVmZxelFvSDQxWEU1VXVhaGlxZm1YSmdiWWxaLUZ2SGJqcG9BczdLc2x2bXF5c21RbEh4NTZCVzIwT2FNRQ?oc=5",
-          "source_label": "SBS Biz",
           "published": "2026-12-23"
         },
         {
@@ -551,23 +545,27 @@
     },
     {
       "source": "gnews_감사",
-      "source_label": "매일경제 마켓",
-      "title": "경제인협회, 국제회계기준위원장 초청 주요그룹 CFO 간담회",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mcmdRZ1BpdDUxU3ZWdF9wcUZENjgySklpc2k2S0x0MGNSck5IVzY0XzMzT3RNakRHNFJ5eDhuaENNY2JhTUl6ZXR3NjhSN1dtTmc?oc=5",
-      "published": "2026-12-18",
-      "published_at": "2026-12-18T08:00:00",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사",
       "source_label": "조세일보",
       "title": "한경협, 글로벌 회계기준 변화 대응…주요 그룹 CFO 한자리에",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JeEtaZUtKMnBubzBQVDFkTzc2UTBaVkZqbnBHVEtTZWFHVmFweXptWkFmUVNYNjJCTnVSMVZLWGxTbjROZWd3RXlKdTNJMXF1ZW4ta21xSlpydXVobkRJ?oc=5",
       "published": "2026-12-17",
       "published_at": "2026-12-17T22:30:06",
       "summary": "",
-      "category": "감사"
+      "category": "감사",
+      "dupes": [
+        {
+          "title": "경제인협회, 국제회계기준위원장 초청 주요그룹 CFO 간담회",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mcmdRZ1BpdDUxU3ZWdF9wcUZENjgySklpc2k2S0x0MGNSck5IVzY0XzMzT3RNakRHNFJ5eDhuaENNY2JhTUl6ZXR3NjhSN1dtTmc?oc=5",
+          "source_label": "매일경제 마켓",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "한경협, IASB 위원장과 주요 그룹 CFO 회동…회계기준 개선 논의",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zNzhRTy03b0lGLVlteDdGSS01WXVSTllKLS0wQ2xEVmZNRnB5QTZ2UGF2VnFHMTFpWGZuaGQ1TjhobGRSV09maFo1SGpscVEwYWwtUg?oc=5",
+          "source_label": "이투데이",
+          "published": "2026-12-17"
+        }
+      ]
     },
     {
       "source": "gnews_감사",

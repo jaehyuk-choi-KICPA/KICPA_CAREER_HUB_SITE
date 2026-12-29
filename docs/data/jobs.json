@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-29T13:02:59",
+  "generated_at": "2026-12-29T13:31:29",
   "soon_days": 7,
   "counts": {
-    "total": 89,
-    "open": 49,
+    "total": 90,
+    "open": 50,
     "closed": 40,
-    "new": 3,
-    "soon": 34,
+    "new": 4,
+    "soon": 35,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
       "안진": 11,
-      "한영": 21,
+      "한영": 22,
       "로컬": 51,
       "기타": 2
     },
     "by_qualification": {
       "수습CPA": 51,
-      "자격무관": 38
+      "자격무관": 39
     },
     "by_emp_kind": {
-      "인턴": 25,
+      "인턴": 26,
       "정규직": 30,
       "계약직": 4,
       "파트타임": 30
@@ -653,6 +653,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1798423979262",
       "dday": 7,
       "first_seen": "2026-12-28T11:32:42"
+    },
+    {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": true,
+      "title": "감사부문 AI 솔루션 개발 및 IT 보안 인턴",
+      "company": "EY한영",
+      "deadline": "2027-01-05",
+      "posted_date": "2026-12-29",
+      "location": "",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138694",
+      "dday": 7,
+      "first_seen": "2026-12-29T13:31:29"
     },
     {
       "source": "hanyoung",

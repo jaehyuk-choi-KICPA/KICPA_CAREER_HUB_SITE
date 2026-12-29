@@ -1719,7 +1719,8 @@
     "uid": "kicpa_susup:1798527417487",
     "first_seen": "2026-12-29T16:01:36",
     "last_seen": "2026-12-29",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-29"
   },
   "anjin:5279": {
     "source": "anjin",
@@ -1737,6 +1738,7 @@
     "uid": "anjin:5279",
     "first_seen": "2026-12-29T16:01:36",
     "last_seen": "2026-12-29",
-    "notified": false
+    "notified": true,
+    "notified_date": "2026-12-29"
   }
 }

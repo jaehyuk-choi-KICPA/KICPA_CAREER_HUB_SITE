@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-29T14:31:51",
+  "generated_at": "2026-12-29T15:01:39",
   "soon_days": 7,
   "counts": {
-    "total": 91,
-    "open": 51,
+    "total": 92,
+    "open": 52,
     "closed": 40,
-    "new": 5,
+    "new": 6,
     "soon": 35,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
       "안진": 12,
       "한영": 22,
-      "로컬": 51,
+      "로컬": 52,
       "기타": 2
     },
     "by_qualification": {
-      "수습CPA": 51,
+      "수습CPA": 52,
       "자격무관": 40
     },
     "by_emp_kind": {
       "인턴": 26,
       "정규직": 30,
       "계약직": 5,
-      "파트타임": 30
+      "파트타임": 31
     }
   },
   "postings": [
@@ -691,6 +691,25 @@
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138677",
       "dday": 7,
       "first_seen": "2026-12-29T11:32:09"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "[정동회계법인] 파트타임 수습회계사 채용 공고",
+      "company": "정동회계법인",
+      "deadline": "2027-01-06",
+      "posted_date": "2026-12-29",
+      "location": "서울 전체",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1798523210795",
+      "dday": 8,
+      "first_seen": "2026-12-29T15:01:39"
     },
     {
       "source": "anjin",

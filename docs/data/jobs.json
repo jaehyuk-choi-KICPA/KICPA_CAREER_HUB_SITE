@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-29T14:02:31",
+  "generated_at": "2026-12-29T14:31:51",
   "soon_days": 7,
   "counts": {
-    "total": 90,
-    "open": 50,
+    "total": 91,
+    "open": 51,
     "closed": 40,
-    "new": 3,
+    "new": 5,
     "soon": 35,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
-      "안진": 11,
+      "안진": 12,
       "한영": 22,
       "로컬": 51,
       "기타": 2
     },
     "by_qualification": {
       "수습CPA": 51,
-      "자격무관": 39
+      "자격무관": 40
     },
     "by_emp_kind": {
       "인턴": 26,
       "정규직": 30,
-      "계약직": 4,
+      "계약직": 5,
       "파트타임": 30
     }
   },
@@ -605,16 +605,16 @@
       "qualification": "수습CPA",
       "emp_kind": "파트타임",
       "status": "open",
-      "is_new": false,
+      "is_new": true,
       "title": "[정인회계법인 대구지점] 파트타임 회계사님 모십니다.",
       "company": "정인회계법인",
       "deadline": "2026-12-31",
-      "posted_date": "2026-12-28",
+      "posted_date": "2026-12-29",
       "location": "대구 전체",
       "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1797306302697",
       "dday": 2,
-      "first_seen": "2026-12-28T11:03:59"
+      "first_seen": "2026-12-29T14:31:51"
     },
     {
       "source": "anjin",
@@ -919,6 +919,25 @@
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchGnrl/detail.face?ijIdNum=1797901028011",
       "dday": 31,
       "first_seen": "2026-12-22T10:01:43"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "감사",
+      "qualification": "자격무관",
+      "emp_kind": "계약직",
+      "status": "open",
+      "is_new": true,
+      "title": "회계감사부문 금융감사 및 자문그룹 (FS Audit & Assurance) 계약직 컨설턴트",
+      "company": "딜로이트 안진",
+      "deadline": "2027-01-29",
+      "posted_date": "2026-12-28",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5278",
+      "dday": 31,
+      "first_seen": "2026-12-29T14:31:51"
     },
     {
       "source": "kicpa_susup",

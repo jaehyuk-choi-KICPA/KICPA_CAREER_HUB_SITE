@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:02:46",
+  "generated_at": "2026-12-31T00:31:43",
   "soon_days": 7,
   "counts": {
     "total": 91,
@@ -21,9 +21,9 @@
     },
     "by_emp_kind": {
       "인턴": 22,
-      "정규직": 32,
+      "정규직": 31,
       "계약직": 5,
-      "파트타임": 32
+      "파트타임": 33
     }
   },
   "postings": [
@@ -1743,15 +1743,15 @@
       "firm": "로컬",
       "field": "감사",
       "qualification": "수습CPA",
-      "emp_kind": "정규직",
+      "emp_kind": "파트타임",
       "status": "closed",
       "is_new": false,
       "title": "대주회계법인_겨울시즌 동안 근무할 회계사",
       "company": "대주회계법인",
       "deadline": "2026-12-30",
       "posted_date": "2026-12-28",
-      "location": "",
-      "emp_type": "",
+      "location": "서울 전체",
+      "emp_type": "Part Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1798424595160",
       "dday": -1,
       "first_seen": ""

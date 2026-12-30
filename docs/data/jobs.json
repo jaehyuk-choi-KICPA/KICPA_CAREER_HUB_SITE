@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-30T16:31:41",
+  "generated_at": "2026-12-30T17:01:38",
   "soon_days": 7,
   "counts": {
-    "total": 91,
-    "open": 52,
+    "total": 92,
+    "open": 53,
     "closed": 39,
-    "new": 1,
-    "soon": 35,
+    "new": 2,
+    "soon": 36,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
       "안진": 13,
       "한영": 18,
-      "로컬": 54,
+      "로컬": 55,
       "기타": 2
     },
     "by_qualification": {
-      "수습CPA": 54,
+      "수습CPA": 55,
       "자격무관": 37
     },
     "by_emp_kind": {
       "인턴": 22,
       "정규직": 31,
       "계약직": 5,
-      "파트타임": 33
+      "파트타임": 34
     }
   },
   "postings": [
@@ -596,6 +596,25 @@
       "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5267",
       "dday": 2,
       "first_seen": "2026-12-04T13:36:21"
+    },
+    {
+      "source": "kicpa_susup",
+      "source_label": "구인(수습CPA)",
+      "firm": "로컬",
+      "field": "감사",
+      "qualification": "수습CPA",
+      "emp_kind": "파트타임",
+      "status": "open",
+      "is_new": true,
+      "title": "(동남회계법인) 2026년 신입 수습회계사(Part-time) 모집의 건",
+      "company": "동남회계법인",
+      "deadline": "2027-01-04",
+      "posted_date": "2026-12-30",
+      "location": "서울 강남구",
+      "emp_type": "Part Time",
+      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1798616309093",
+      "dday": 5,
+      "first_seen": "2026-12-30T17:01:38"
     },
     {
       "source": "kicpa_cpa",

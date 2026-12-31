@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T18:33:51",
+  "generated_at": "2026-12-31T19:01:41",
   "soon_days": 7,
   "counts": {
     "total": 92,
     "open": 51,
     "closed": 41,
-    "new": 2,
+    "new": 1,
     "soon": 34,
     "by_firm": {
       "삼일": 3,
@@ -757,7 +757,7 @@
       "qualification": "자격무관",
       "emp_kind": "인턴",
       "status": "open",
-      "is_new": true,
+      "is_new": false,
       "title": "감사부문 포렌식팀 인턴(전환형)",
       "company": "EY한영",
       "deadline": "2027-01-10",

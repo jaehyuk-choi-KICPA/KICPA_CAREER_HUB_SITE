@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:32:29",
+  "generated_at": "2026-12-31T17:01:49",
   "items": [
     {
       "source": "gnews_세무",
@@ -781,7 +781,15 @@
       "published": "2026-12-21",
       "published_at": "2026-12-21T12:22:00",
       "summary": "",
-      "category": "세무"
+      "category": "세무",
+      "dupes": [
+        {
+          "title": "알박기 등 개발지역 탈세 1,500억 세무조사",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByTGJONUlkOFZSR3JTb0E1NjBKSWJ2YnV1WkEyU0RmU0IzQkZESkFBbHFucjVVR190SEdzcFU5ZzMyd01SZ1Jhb094dnhVUDBGQTEwcmk0SGhVNnRtanhYOXQ0ajFtWU0?oc=5",
+          "source_label": "연합뉴스TV",
+          "published": "2026-12-10"
+        }
+      ]
     },
     {
       "source": "gnews_감사",

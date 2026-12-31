@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-31T10:01:48",
+  "generated_at": "2026-12-31T10:32:47",
   "soon_days": 7,
   "counts": {
-    "total": 91,
-    "open": 50,
+    "total": 92,
+    "open": 51,
     "closed": 41,
     "new": 3,
-    "soon": 33,
+    "soon": 34,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
       "안진": 13,
-      "한영": 18,
+      "한영": 19,
       "로컬": 54,
       "기타": 2
     },
     "by_qualification": {
       "수습CPA": 54,
-      "자격무관": 37
+      "자격무관": 38
     },
     "by_emp_kind": {
-      "인턴": 22,
+      "인턴": 23,
       "정규직": 31,
       "계약직": 5,
       "파트타임": 33
@@ -522,6 +522,25 @@
       "first_seen": "2026-12-04T13:36:21"
     },
     {
+      "source": "hanyoung",
+      "source_label": "EY한영",
+      "firm": "한영",
+      "field": "기타",
+      "qualification": "자격무관",
+      "emp_kind": "인턴",
+      "status": "open",
+      "is_new": false,
+      "title": "컨설팅부문 글로벌 자동차 프로젝트 인턴",
+      "company": "EY한영",
+      "deadline": "2027-01-03",
+      "posted_date": "2026-12-24",
+      "location": "",
+      "emp_type": "인턴",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492",
+      "dday": 3,
+      "first_seen": "2026-12-31T10:32:47"
+    },
+    {
       "source": "kicpa_susup",
       "source_label": "구인(수습CPA)",
       "firm": "로컬",
@@ -568,15 +587,15 @@
       "emp_kind": "인턴",
       "status": "open",
       "is_new": false,
-      "title": "감사부문 ESG 경영 컨설턴트 인턴",
+      "title": "감사부문 AI 솔루션 개발 및 IT 보안 인턴",
       "company": "EY한영",
       "deadline": "2027-01-05",
       "posted_date": "2026-12-29",
       "location": "",
       "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138677",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138694",
       "dday": 5,
-      "first_seen": "2026-12-29T11:32:09"
+      "first_seen": "2026-12-29T13:31:29"
     },
     {
       "source": "hanyoung",
@@ -587,15 +606,15 @@
       "emp_kind": "인턴",
       "status": "open",
       "is_new": false,
-      "title": "감사부문 AI 솔루션 개발 및 IT 보안 인턴",
+      "title": "감사부문 ESG 경영 컨설턴트 인턴",
       "company": "EY한영",
       "deadline": "2027-01-05",
       "posted_date": "2026-12-29",
       "location": "",
       "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138694",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138677",
       "dday": 5,
-      "first_seen": "2026-12-29T13:31:29"
+      "first_seen": "2026-12-29T11:32:09"
     },
     {
       "source": "kicpa_susup",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:31:35",
+  "generated_at": "2026-12-31T21:02:33",
   "items": [
     {
       "source": "gnews_세무",
@@ -8,6 +8,16 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtTzNnMjZmUlQ4d1VNVGt4YVJvVXVNLTdNaklwNDhXREFZZDFhQ2VFSlFudWR2SFJPRm81enFRNm1oZS1CTFpsQkFTY2tQY0FLS2Iza296X1BESnVJZXhYRjlqcw?oc=5",
       "published": "2026-12-31",
       "published_at": "2026-12-31T11:21:54",
+      "summary": "",
+      "category": "세무"
+    },
+    {
+      "source": "gnews_세무",
+      "source_label": "필드뉴스",
+      "title": "경기도, 지방세법 개정안 국회 통과 환영…소방공무원 인건비 전면 국고 지원 촉구",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SakZSZS1vdHR0aDFLSmpKcWFwaVZwMEp1Y1VSXy1lOVpDclJkalVyTDl0OTQ1VTZhMWFsdTAzYXo5WkxmalZURkExb1hCT1dSSE1hYW5vNUtOeTdpYU9tMjNNX3l6bVBC0gFsQVVfeXFMTXVhNk5lU3BuRUZSUEgxMmFLcmc5bFZqZEoxdHdyV21BTDBnR1pOUHl2YlVxNFBkY1hhcXNvb0duLVJ2UElKSjkwbWJVMThpM253RU0telpmU1lQSDdOTEx0eC1yRUlOTjB3Snpq?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T11:21:39",
       "summary": "",
       "category": "세무"
     },
@@ -73,7 +83,21 @@
       "published": "2026-12-31",
       "published_at": "2026-12-31T08:11:30",
       "summary": "",
-      "category": "감사"
+      "category": "감사",
+      "dupes": [
+        {
+          "title": "감사원 “LH, 2029년까지 6.8조 흑자라더니 실제로는 4조 적자 예상”…회계처리 시정 통보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZU0ZQcFAxUzl5RjhLb1l1R0ZOWWpBQjhCNGlVY1NERHFqMWpVLVY0S2d0Y0pqOU45UUdHak5KX3E2UktKN0twN1diZ0ZTZTN0WUZtdDVGVFpjbncyODVHcjE3QnVKSXBoNnc?oc=5",
+          "source_label": "https://www.sisaworld.kr/",
+          "published": "2026-12-31"
+        },
+        {
+          "title": "감사원, LH 회계처리 오류 적발…전세사기 피해자 지원 부채도 누락",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GMEhPWk1EUVRJWGJONTR1VldfUUVSVXQ3R3h6Q0ZYcjFUc1VsRl9PcTlFUUcxQTNaY3NEaFN5Q2J0VVh2cUJwTE1DbnVTUjdEQ2hfM0t6UUp5Wnp5Ymc?oc=5",
+          "source_label": "뉴스1",
+          "published": "2026-12-31"
+        }
+      ]
     },
     {
       "source": "gnews_세무",
@@ -113,6 +137,12 @@
           "title": "11월 누적 국세 453조9000억…전년 대비 100조3000억 급증",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OY0M5NUNSc2tvanRXd2wxLUlyZDFjNDVKcVk0NGx3WGVEeFN2X0stcUtwUGtWcTloUE9DWi15QlpDVzBXY3M0ZGRkb3d1VkNTMXRRakRmMWRiWEJROXNKZ21QV0ZTVk9V0gFsQVVfeXFMT3NZMWE0WmstVlV1Z3RGMEV4dXpVTjZra0gxZGI3U00zZEJadDB6WnN3Y1RGVU5DYmZXREtGTVBVZkxVTkZzMmNrTUREbmJobERSNjE3WFVscnFaUmEzakhNVFdTUUluQXNzZmhH?oc=5",
           "source_label": "직썰",
+          "published": "2026-12-31"
+        },
+        {
+          "title": "지난해보다 무려 100조원이나 더…올해 걷힌 세금의 놀라운 규모",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45RGN0aHdJU0ZQdVNoMFB3ajFwQTJTTW1KXzZjcVNzYmlIWUFUTkpyZDdraE9IQjFQVlBLZHBybkVHVGFvTVNqbGtCVVlZSWRtRllHYnZ3?oc=5",
+          "source_label": "위키트리",
           "published": "2026-12-31"
         },
         {
@@ -218,16 +248,6 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoV3ZZXzIxb0MtelZKRDBFREtIWk9JNXNldUxCVXNLTE8xSnFrVllPNDZPUE40MHdqSm1kME9wenpmcmhNY2JxT3YwajJYTGlrblhPa0MxbjZCWDRNMTkzNXM5alN0LW5NdXozZ2RLeXE?oc=5",
       "published": "2026-12-31",
       "published_at": "2026-12-31T04:14:49",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사_2",
-      "source_label": "뉴스1",
-      "title": "감사원, LH 회계처리 오류 적발…전세사기 피해자 지원 부채도 누락",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GMEhPWk1EUVRJWGJONTR1VldfUUVSVXQ3R3h6Q0ZYcjFUc1VsRl9PcTlFUUcxQTNaY3NEaFN5Q2J0VVh2cUJwTE1DbnVTUjdEQ2hfM0t6UUp5Wnp5Ymc?oc=5",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T03:11:21",
       "summary": "",
       "category": "감사"
     },
@@ -496,16 +516,6 @@
       "published_at": "2026-12-28T21:45:00",
       "summary": "",
       "category": "감사"
-    },
-    {
-      "source": "gnews_세무",
-      "source_label": "머니투데이",
-      "title": "배당 길 열리는 보험사… 법인세 부담 '변수'",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kMDcxVUZvVU9VUGNFMnBnZ25HWGtPRnJnR0NBS0ZrNC10Z0RQZldwUGk0UFpyZUFGeWpFbW1tblg3TzNlME5HTVR5V2hjeGtSdG1yNXkyN0xRdnRkaGF1NTYtNkhvZkI3bkF30gFwQVVfeXFMTThCTy16Skp4THVqNVVMVkNCWGp1MFhoQjR5X0thT2JoR0dKRkRXM3FXTEUxbVZtUDZoMXZUX3pXVU4wRHBGbWxUMUNKZWQ4RmxxUUpBLTNvNy1oT3BrRlJfOXRmZGs3MXhzUzlmb1VOSw?oc=5",
-      "published": "2026-12-28",
-      "published_at": "2026-12-28T18:46:00",
-      "summary": "",
-      "category": "세무"
     },
     {
       "source": "gnews_감사",

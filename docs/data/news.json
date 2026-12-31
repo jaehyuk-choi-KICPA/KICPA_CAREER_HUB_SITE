@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:34:30",
+  "generated_at": "2027-01-01T01:03:42",
   "items": [
     {
       "source": "gnews_세무",
@@ -805,16 +805,6 @@
     },
     {
       "source": "gnews_감사",
-      "source_label": "https://www.2news.co.kr/",
-      "title": "금융감독원, 내년 K-IFRS 제1118호 시행 대비 12월 7일·14일 회계기준 설명회 개최",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BLXB0cXMtTmVuYXRYTHZCWFM0X29teW5ObkxPeW14SzE3Y3pMTkdxWmhoM2l5ZFZ0XzZWTTdkemc1VWNJOXg3QWZ2djdEaktZbE4tckc4YXY4U0xPQTRzV1NVMXdCRmps?oc=5",
-      "published": "2026-12-21",
-      "published_at": "2026-12-21T08:00:00",
-      "summary": "",
-      "category": "감사"
-    },
-    {
-      "source": "gnews_감사",
       "source_label": "매일경제 마켓",
       "title": "경제인협회, 국제회계기준위원장 초청 주요그룹 CFO 간담회",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mcmdRZ1BpdDUxU3ZWdF9wcUZENjgySklpc2k2S0x0MGNSck5IVzY0XzMzT3RNakRHNFJ5eDhuaENNY2JhTUl6ZXR3NjhSN1dtTmc?oc=5",
@@ -835,13 +825,21 @@
     },
     {
       "source": "gnews_감사",
-      "source_label": "아시아경제",
-      "title": "삼성전자·SK·현대차 재무 임원들, 글로벌 회계기준 수장과 마주 앉았다",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zWnRUVDNSeDRNWWVrWGQ0Njl0UzVjN0I1U0ZzX2dZTDUwVjBSMlRHMUFQaGJHT3Zjd0VzNHJsQTdYbVgzT2RNYzdiWmFaT0tub0hpVFFuejdMRmNmdzVxc0hn?oc=5",
+      "source_label": "매일일보",
+      "title": "한경협, 삼성·SK·현대차 등 11개사와 국제회계기준 현안 논의",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oSkVUUWxXbXcyRlhlMHNVZzFITFhWdVlsOG9nMG4zTjdPYVVTa25TMkQ1WHd5NzNFdHV1bjFxZmZCUEpycWVfY2draEd6RGpUVmVJMjdTdDZsak5rY1pPV2ZTT2k?oc=5",
       "published": "2026-12-18",
       "published_at": "2026-12-18T08:00:00",
       "summary": "",
-      "category": "감사"
+      "category": "감사",
+      "dupes": [
+        {
+          "title": "삼성전자·SK·현대차 재무 임원들, 글로벌 회계기준 수장과 마주 앉았다",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zWnRUVDNSeDRNWWVrWGQ0Njl0UzVjN0I1U0ZzX2dZTDUwVjBSMlRHMUFQaGJHT3Zjd0VzNHJsQTdYbVgzT2RNYzdiWmFaT0tub0hpVFFuejdMRmNmdzVxc0hn?oc=5",
+          "source_label": "아시아경제",
+          "published": "2026-12-18"
+        }
+      ]
     },
     {
       "source": "gnews_감사",

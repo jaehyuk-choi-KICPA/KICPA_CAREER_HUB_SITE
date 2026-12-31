@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:31:38",
+  "generated_at": "2027-01-01T04:03:03",
   "items": [
     {
       "source": "gnews_세무",
@@ -267,7 +267,15 @@
       "published": "2026-12-31",
       "published_at": "2026-12-31T02:29:53",
       "summary": "",
-      "category": "세무"
+      "category": "세무",
+      "dupes": [
+        {
+          "title": "국세청, 역외탈세 혐의자 46명 전격 세무조사",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UQkRZd21IcXZYRnRDUEVkYlM4U0gwT1dEeGczUzFfQVdnOER4Vmw1QjBNNmhYSTJtMmpGamMwZDV5cmxocXdIY3lHREdyOWFhS0ZvbHdsMTZHOUxvb1REa2w4TWg?oc=5",
+          "source_label": "한국세정신문",
+          "published": "2026-12-21"
+        }
+      ]
     },
     {
       "source": "gnews_감사_2",
@@ -316,16 +324,6 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16WHVlMXRoc05yWTFwMXdLMnp3TVpuNFB0UGxYMFBLNDlmZS12TzNfR3lwLUhjYkJpNFExR1hBMXBpUWRyMGUtZFRhSkFRNWFiX0RZVUdsVUVxd0duU2E4OWhrVmhxT3hpVHc?oc=5",
       "published": "2026-12-31",
       "published_at": "2026-12-31T00:00:00",
-      "summary": "",
-      "category": "세무"
-    },
-    {
-      "source": "gnews_세무",
-      "source_label": "세정일보",
-      "title": "[세미콜론] ‘인천국세청’ 유독 빡센 이유 있었다",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42dEc4dHotXzNHMTRWVDlxR2MyVjJaaGJib1RBdWktV2NyeFVVZngxM2tlMWxXT0s2aFZQWlBJeFFPTDl6LWNFamY0OHJVckt5cldYSjVxbm5fbXhCakpHaExKdThscXdMZXpHRw?oc=5",
-      "published": "2026-12-30",
-      "published_at": "2026-12-30T23:04:49",
       "summary": "",
       "category": "세무"
     },

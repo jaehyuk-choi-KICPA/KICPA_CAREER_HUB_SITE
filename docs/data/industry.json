@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:31:51",
+  "generated_at": "2027-01-01T06:31:52",
   "categories": [
     "반도체·전자",
     "자동차·모빌리티",
@@ -255,64 +255,124 @@
   "dart_url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm={q}",
   "items": [
     {
-      "source": "gnews_ind_자동차·모빌리티",
-      "source_label": "데일리카",
-      "title": "“미국 ESS·배터리 생산 거점 확대”..삼성SDI, 스텔란티스 합작사 지분 전량 인수",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TeEt1TGNEWlJhLUJoTTFjcWhERjdMcXd0N0REOHUtWG1OOWt0TWIyanhMUlR2aXVxTXFDNEJ1TlgwVkQ3UGk3LVNJU3BJdkhYbHZ0UjZHdkhsc1F6WmpJQ0tFQWh3VkVDOFBGS2lGWWE5OUpFNlE?oc=5",
+      "source": "gnews_ind_금융·보험",
+      "source_label": "연합뉴스",
+      "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZ1NlWkZkaFYxcW9iZ1NHWXF2ZzZJblQwUGpuM2hfR1E5SUU5NGVGU2FkdXRCWFZXdlNCUGhwVTVnckd0MldIYXU5Q0lTMG9mUFdjX2lIYzBVZTA?oc=5",
       "published": "2026-12-31",
-      "published_at": "2026-12-31T16:41:44",
+      "published_at": "2026-12-31T21:10:00",
+      "category": "금융·보험",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_제약·바이오",
+      "source_label": "히트뉴스",
+      "title": "CDMO 인허가 지원, HLB 합병서류 오류, 46호 국산 신약 경쟁…",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mRWVucDVpVXpraHB4RThTNzFKaVhQNmdBZDlqMkdWTVhZWnJtNmhrTlNpRlNYY04xcDdZd2FXNmJyMGh4UjBtS1owdVRzMFRFU0pVTWIycXhudjlhaV83M0NvTEFXNUNPS3Fr?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T21:03:00",
+      "category": "제약·바이오",
+      "companies": [
+        "HLB"
+      ]
+    },
+    {
+      "source": "gnews_ind_금융·보험",
+      "source_label": "매일경제 마켓",
+      "title": "[5대 금융회장 전망] ⑥ \"올해도 순익 성장…배당·자사주 소각 확대\"",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vOGdDdUVmbzY4YlVTWXZaMmMxeFJHblF5ZTZrSl91MEptZUVkLVQwUGNCVzJNSDlMb0xSMkdROV9qanpJXzU2enpPTFZHLXpFa1E?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T21:01:07",
+      "category": "금융·보험",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_반도체·전자_2",
+      "source_label": "뉴스1",
+      "title": "\"4천피 추락 가능\" \"반도체 실적 확인시 1만피\"…증권가도 엇갈려",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SeDVabTVEOG1zbE11dWc1T0piUUpJU0prR0t4WVUtLVJqOHNodHk3M2p3enFkYktzSlY0SExVVmY4anFGemtkbGRxODF4TVpPbm1XNW0zZV80Q1VtN2Vv?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T21:00:00",
+      "category": "반도체·전자",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_에너지·화학",
+      "source_label": "비즈니스포스트",
+      "title": "재생에너지 20년 장기계약 시대, 발전사업자는 수익 안정성·정부는 발전단가 인하로 '윈-윈'",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IQ29NSXVXcjJhSzNsWWlrMGdNWU1GcWtZMUZWbVhpQlBaVVg5MjVUM3lkVW1ZUHhUUzZ6UG4yTXcwYmpmUk9tMW40eHdGMUhjUmxKd0dKV1U4bHRUQmV3Uno2YjczVXJVTXlmQTc4TVFrMlE?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T21:00:00",
+      "category": "에너지·화학",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_제약·바이오",
+      "source_label": "한스경제",
+      "title": "[기고] 바이오헬스 M&A의 착각…몸집 키우면 경쟁력 커질까",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yQUdqM25PaXFTX1l1c3RiNk1ueGZsNFNFQmJNeXR0OXdobzNOUTVmc09aMEtTNFBkWFBWT0dEaXZpZ1VrbGN2RmltQk1LNjBUS3JuR1A3amVpaTZxMzdxN2F0YTZZbmpaZ0Zz0gFvQVVfeXFMTjgxdmtSOWdHSUtFV0ZpVU5PVlcwZWpldExUeFNZb3N5RmxSQnloRjh2THI2TzNET2NORjBWVzhlQzBUWTE4T1NFQ3NWdTVKV05mQVFZekFENnNZRHJsT25YRjJVbDB1Z2lDbTl6MUdZ?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T21:00:00",
+      "category": "제약·바이오",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_제약·바이오",
+      "source_label": "이투데이",
+      "title": "삼성바이오로직스, 노사 갈등 봉합하고 새해 성장 집중…매출 6조 시대 눈앞",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rc3lsLWdXRDFyUm1BNG1ZLXFvdVNUdG1KTDZfbVJ4Vy1nbUlOb0FKZzBDRHlfVG9SY2FSQVl0WkVlOHFBYmlXNHdrMnJUaUowNWUyWQ?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T21:00:00",
+      "category": "제약·바이오",
+      "companies": [
+        "삼성바이오로직스"
+      ]
+    },
+    {
+      "source": "gnews_ind_반도체·전자",
+      "source_label": "한국일보",
+      "title": "반도체 초호황 이후는… “장기계약 늘리고, 다른 주력산업 경쟁력 키워야”",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsaVItUXR0UDNHaDdOS2hZVWRYRzRQWXpnNmdoa1hLSW5ocWwwekh1dGFaRzR4cURlZDZTN2tCal91NVFsaTB2VHFBeVl3R2pGcXh4ZWNwZ1N6WWdHNGw1bndTNGp4Umh0ckM0Y05n0gFzQVVfeXFMTmdzcWZiTnVsNkRNUU5jcHl1UVY5ajBERmk0T3RaTVVuaHRlOS1TaUh2bkpOSVBjT0FHckY2X1lBaWxSQzZpSDRQd1h4UGx3TktEWlNIREF0Sk04UHZiQ3YxeHkzWkNBcGo0eDBPRjRLN3hBVQ?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T19:30:00",
+      "category": "반도체·전자",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_반도체·전자",
+      "source_label": "한국일보",
+      "title": "잠들지 않는 K반도체… \"3년전 '적자 악몽' 생각나, 작년 호황만 같길\"",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3dGs4LXl2VmlFVW1rYTZnQ1A2VDl4enBidDZIbGc4cXh1clhnM01odXF2dy1Rd19iTmVqcjExOW5BUl9peXJreE5wYy0xQlEtV1U5NUJqUFRJVmVCb3AwR0dFcUNLWG4yUU1iMEVn0gFzQVVfeXFMTUNLOElIel9EMW4yd1E4X1FWUHNlamhEbkhyTzZCR1NEdmFDbjNic1BmREtqeUZOZExpbGhrX0g1ek9JR2hSM0k0WkdRS1RhT283bWN0d2wyOGVMdUlwYnpIa0hmdlc5VzRLZUktcVdBd1RpSQ?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T19:30:00",
+      "category": "반도체·전자",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_자동차·모빌리티",
+      "source_label": "글로벌이코노믹",
+      "title": "[전망 2027·배터리 지형도③]LG엔솔·삼성SDI·SK온 ESS 반등, 중국보다 3배 높은 미국 원가가 관문",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN2E4TGN0OEtFNjNjN0U0SjRlcXNKSUFqZVRiaUZPU29zNldkdlpfZTJTRHBndWw3Ml92WmpJbF9hM2xycl9GSlJDb1VzUDAtZ1ByaEtwMWluaHJYLXdIaFJwS3dJVUdrb0E1WlR5M1Z4WXV5Q1NsWlRMeXZzVzdJbzZR?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T19:00:00",
       "category": "자동차·모빌리티",
       "companies": [
-        "삼성SDI"
+        "LG에너지솔루션",
+        "삼성SDI",
+        "SK온"
       ],
       "dupes": [
         {
-          "title": "최주선의 삼성SDI, 美 배터리 합작사 '단독 운영'으로…스텔란티스 지분 인수",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tSkpzUVlWZUx6MkdETkNhbXRtUzdvRlB6SXpocHNTeXZ0WDlLRUxuVzNXa2NlRWJEdzkzYnVIbElpcDJZNEd2aFdOU3VVVHVTT09BMjRPa2drZFhIZnQydmpNV1lKajQ?oc=5",
-          "source_label": "팍스경제TV",
+          "title": "“미국 ESS·배터리 생산 거점 확대”..삼성SDI, 스텔란티스 합작사 지분 전량 인수",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TeEt1TGNEWlJhLUJoTTFjcWhERjdMcXd0N0REOHUtWG1OOWt0TWIyanhMUlR2aXVxTXFDNEJ1TlgwVkQ3UGk3LVNJU3BJdkhYbHZ0UjZHdkhsc1F6WmpJQ0tFQWh3VkVDOFBGS2lGWWE5OUpFNlE?oc=5",
+          "source_label": "데일리카",
           "published": "2026-12-31"
         },
         {
-          "title": "삼성SDI 美 공장, 씨케이솔루션이 ESS 라인으로 바꾼다··LFP 배터리 공사 연속 수주",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VTl95dHhvVndkWENRQVNuNXhuOVpyYkdUZ2t4SU0wOTVIOFg1Nk03Wm9kWnIwbHBvaDQxS2k3R3phWDk5UW1yUmppSUZQcWh6MzgtYmRONlg4V2o3dF9pREcyWWNrMUxIeHhwOXF4NEplRDA?oc=5",
-          "source_label": "데이터투자",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "CATL, 세계 최대 60GWh 나트륨이온 배터리 수주 '대량 상용화 진입'",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fSmdZU3JHMGtsVk90dXd2VlV4dTZxTUpoczN5M2tWbzFac2t3bWNiZjJ4NU1WWXBrV01iUHU2X0EwRTZfcmpvSGo1dTdjRXc0d2F1NjFxVVhqUkl2MkE?oc=5",
-          "source_label": "다나와 자동차",
+          "title": "LG엔솔·삼성SDI, 4Q 흑자 전환 이어 내년에도 고속 성장…ESS 수요 급증에 성장세 지속",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkX1ZUM0cyTXVhajJ2TXF5SnlSckhMOGMwakhWZWEydEF5STk5M1dxdWNYU3VXUzYzX3A5eVNJNWdfTlFNSmFTel9ncmlwSmphdGRCWjRXTFh6RlJQUjRUVw?oc=5",
+          "source_label": "뉴시스",
           "published": "2026-12-30"
-        },
-        {
-          "title": "비테스코 테크놀로지스, 전기차 배터리 관련 사업 수주하며 전동화 주요 기술 발전 선도",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04VWt6ajRUQUlVaUVpMWczZTc4TWpDX1ZRYTQ2YjVROGZYU2dVSjdYODk3WGRpek5jZy1HNEFELU1ELU9Cc0ZJajh3NTN5YVFhMWw4aGFTZU5GUkstTmc?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-27"
-        },
-        {
-          "title": "마그나, 쉐보레 실버라도 전기 픽업트럭 배터리 케이스 사업 수주",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85Uk11LV9oWC12QncxelMyQWRjWVRLcDhaeVVIVmZQWmwwcDVMaFdLSTNScTdmT3VQQ1JMeGJYQ3pjYlBEdUpTMnB4ODJwaUFBSkJ3cnNIRDhMdTNleUE?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-26"
-        },
-        {
-          "title": "엠오티, 배터리 부품 생산장비 37억원 수주",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nQU5iN1NrbVVjUUM1OS1TMlR4UXlfWFBIbW1BcHBKQ2JXZnNsYkxEN2t6amQ1ZVVSS01Ud21JZzBTb3Vjc3Z1MW5vUXppdGlzbE1KZDZKeDB5T3J3SkQ2dHZHUDE2dw?oc=5",
-          "source_label": "디일렉",
-          "published": "2026-12-18"
-        },
-        {
-          "title": "엠오티, 37억원 배터리 부품 자동화 설비 수주",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBodEJFcGdlTEZyem00cmQwdzkwcWRVRURpYmNtUVhlVnNtamk0WDJpQ3FWR2JuVnVPVEZhVHFiWTJMaHF6Zmw2eldSY2dNcW1JRXowbFRKUUhuNWdDR3Q1TmJncnpaY3dYSkFj0gFvQVVfeXFMUFNLUnR3SXBJR190MTdBR2VFc1ZUSVhVa19LX0NfcVJPTGgtWmxwcFpESlNBdUNmV2x6eGdVTFFrRnAxQnVfY0o4SFJqUjJ5MjktYlIyYWtXNGhIcENmWkctbExlMmMzNnNGOVFQM1JJ?oc=5",
-          "source_label": "한스경제",
-          "published": "2026-12-18"
-        },
-        {
-          "title": "삼성SDI 美서 3조원대 ESS 배터리 수주 10GWh 물량 확보",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DQTNtZjk4cGZQUkVmcFlnbW1FWUFHTXVjUXpLNWVJbHBzUm01STY0dUJaU2dsOF9iS3ozcXVuMzJTeWkzS2h1Tm9ySlB5LUZFWlVEZWpnc3FtVnk2Z2U1TnBRdk5wbDJ6U1ZB?oc=5",
-          "source_label": "한국신용신문",
-          "published": "2026-12-15"
         }
       ]
     },
@@ -325,110 +385,6 @@
       "published_at": "2026-12-31T14:46:00",
       "category": "조선·방산·기계",
       "companies": []
-    },
-    {
-      "source": "gnews_ind_자동차·모빌리티_2",
-      "source_label": "다나와 자동차",
-      "title": "2026년 7월 국내 완성차 5사 판매실적, 기아 홀로 웃었다",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xU00xSjZmbmJZeGJjWks4cTd0aWdTR3AySFdHRS1FemFQSUNlaXVGNXV2Z2l4dFFvT1J1UGxhZm95VVphcHBJbW83cEJYRVNYRHdIbGtMRjZ6dzhyV2c?oc=5",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T14:14:45",
-      "category": "자동차·모빌리티",
-      "companies": [
-        "기아"
-      ],
-      "dupes": [
-        {
-          "title": "2026년 4월 국내 완성차 5사 판매실적, 현대·기아 내수 동반 부진",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuM2lWaTBnX3ZWV3p0cXJYNzdjZ0toNkw5Z1FSWmVlYzY2ZEVaZE4zN1B0azUtMTlFbjdZb3Vyd2FvVTAxMVNYNm1abzEwT0NtVVNFYXYtNnBCdjR5WURLU2J3?oc=5",
-          "source_label": "mauto.danawa.com",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "2월 완성차 5사 판매실적, 2달 연속 증가세 기록",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYTUlhd201TEM2elNzZWdDTlpLck5VOXZGX3g1ZmN4dUJWZkdzbmtmZ196dmlFU1hMbldVbG9iNnFVSlB6Z3Mtc1d5OWRMbEJPY2s3Njl4RkxCRHRZUHc?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "3월 완성차 5사 판매실적, 양극화 심화되는 국내 시장",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00dENoRG5EMXhJbnFzdWpQVmVzN1ljRlo2MklhbzlnazZvYUpwNUJ3UFRxTHpMdjduY00xaGx6ektUS2tocFJvWWN2VlR4UDZPd3VQZmRlUDI2UnlUT3c?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-30"
-        },
-        {
-          "title": "2026년 3월 국내 완성차 5사 판매실적, 쏘렌토 1위 수성 & 필랑트 깜짝 8위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSeXJ6eExOZkR5cV9EcHpBWVNmOElMWFQxRkdQa1dHai1XaWJTVzlvcmpXbTk2bTFKN3d3NnRlMTdDVFdEWDM1T3BUS0FMZlZfZG80UlBMOVFJR2hianc?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-29"
-        },
-        {
-          "title": "11월 국내 5사 판매실적 발표... 불확실성 커지는 자동차 시장",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MOVEzWlNwT3NCSVhoeDc1MHFxeUNlM2l4YzJEX3pldGRnNXJUNGNKaTNETWxmeGVocWg2ZlpQRVFyNmVHUHdRY0F1YXhyNFFHTHBIbEkwdEJwWk9INGc?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-29"
-        },
-        {
-          "title": "완성차 4월 실적 전년비 3.4% 감소... 기아 내수 28년만 현대차 추월",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pQnNscFNvNVBZWXoyUko5S0syV2pqeXkyOHZSUW4tTGMtRTgzQ0kxMFZRWjFBUVRpSXlLS2VLRW11ODRmckJPZnYweG1leHRCSUlKR0w5Z3M4dWNUREE?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "2025년 8월 완성차 5사 판매 실적, SUV와 친환경차가 성장세 견인",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WUE1hYWtNNVNIR3lmOXNoUWFnZ3I2MXJHUWxsemhhdEtjSGlpWlAyUHRqV3lBY1NnV0sySk1sakxGVzY4d1NjVzRDQUM?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-30"
-        },
-        {
-          "title": "4월 국내 완성차 5개사 판매 실적 '지속된 내수 부진 수출로 만회'",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5dlFSMk5EbDNlSFd2TWR2SmZuU2k0Q0RMQktWdDhjVlJXaGpMMnVUV29CQWowck5kdm00bnZvY0YzTmx2ODhuanlnZWFjclpzQWZsaXBfNVVXaEdqSUE?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-24"
-        },
-        {
-          "title": "26년 2월 국내 완성차 5사 판매실적, 내수 위축 속 '기아 전기차' 독주",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWkwOVdMUmZvcWlFaWV1X0dBdEpNejZsbzlBTkN0czRubWxuOVZHb2hoNmY5azhvVkhwekczX2JtYkhlcHY4SzVlMjFNb2ZzWU0zZmNLLVdSOEtrdlRYN2huTmtNOW9QTDlGOTJRZDc0dC14LVQxanNTNU9waWVCZzdwMUhmcWJhbEQwZGtleXpGTnVQN2xKdUVHWVVSajlheWlsVQ?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-24"
-        },
-        {
-          "title": "10월 완성차 5사 판매실적, 내수 급감에도 수출로 버텼다",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kemlPcGdrSVJUbXk3Q1MxNTJzRXA0bUR4b211QUZzanNweUJHVmI0Qk1kVUpITDhnTzlySkNpSHRRV0pXaWRvbXRyS3E?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-23"
-        },
-        {
-          "title": "11월 국내 완성차 5사 판매실적, 내수는 반등, 수출은 둔화",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KU1AxaDlhQUpiVlZiR2h3MWs5UHNGMlRXRzViOF9vVVFHckI5b1FsTmNFUWhoOG9TemlZWFlfTDVLN1NtMFVmSUQ4ZC0?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-23"
-        },
-        {
-          "title": "국내 완성차 5사, 2025년 2월 판매 실적…내수·수출 모두 증가세",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01djRpaU1URHRER0loZHVqRk9HVjFjd3FNbmpndWdhREJmMENuVGhLTmd2VmdEZkZxZEhyZDRuOFBvSzRCdTc2blliQ1c?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-23"
-        },
-        {
-          "title": "GM 한국사업장, 10월 완성차 판매 3만9,630대… 트랙스 크로스오버가 실적 견인",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85MmQwUmdGNmV2RC1fOVFYQUg5N2NjTl9iMlk0TE9lSlhVWDVpbWpuR3E1SXQtclY4ZGdRVU81SG0wMHhOcWlOck5QTnE?oc=5",
-          "source_label": "다나와 자동차",
-          "published": "2026-12-23"
-        },
-        {
-          "title": "완성차 10월 실적, 기아·한국GM 호조 현대차 주춤",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mZEFfMnhYc0NMTHM2TTBrVGZuVWNuTFpPRk1SR19weVdVTndJRzZJSDhBSnFKdnFVUEVWRk5PUmljY1MzUEJwODdoZkdWdl91WU1XQXliTVVXVUg2dEJFRl8xajJlODNs?oc=5",
-          "source_label": "2news.co.kr",
-          "published": "2026-12-22"
-        },
-        {
-          "title": "현대차 주춤한 사이 기아 질주…완성차업계 실적 양극화",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUTJDX1E5M1dfVGowbjNNbzM5eXUzMzNSYS1YNWJsOGR0dFpnOVZzbE9sSm5oZjZnTXgzVGFIMDFnQjVzT1dtVjF1dXJOZGduWEQ3ODNhSVNMbkdzZThfOTk3cjlqUTdVNUxB?oc=5",
-          "source_label": "애드뉴스인천",
-          "published": "2026-12-02"
-        }
-      ]
     },
     {
       "source": "gnews_ind_철강·소재",
@@ -461,16 +417,51 @@
       ]
     },
     {
-      "source": "gnews_ind_자동차·모빌리티",
-      "source_label": "디일렉",
-      "title": "에코프로비엠, SK온 양극재 공급계약 1.6조원으로 축소",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HNW9zbXA1N0dnd0N2Z0hwRG54ZXlFSDJ5ZE1ZRG1NN0tXWUdDTU0wYzJYVkppNFpoaXlObm1lT04yZlc0YVlfaUxNdUFoOC1OTTFIR2pHa0lHTU5nUmVwTC04aU5iZw?oc=5",
+      "source": "gnews_ind_자동차·모빌리티_3",
+      "source_label": "다나와 자동차",
+      "title": "CATL, 세계 최대 60GWh 나트륨이온 배터리 수주 '대량 상용화 진입'",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uczJLT3Z6UTU5RUQzWHZkX0dJaExKeUpxczhLMjJldGhyZ0VvMkNiZUpVZkJydnJsRzlUQnVVVWoxZFRhcUlpSHgzUzZsdHdQUEVHelZBYVAyWUQyM2c?oc=5",
       "published": "2026-12-31",
-      "published_at": "2026-12-31T11:48:45",
+      "published_at": "2026-12-31T12:23:51",
       "category": "자동차·모빌리티",
-      "companies": [
-        "에코프로비엠",
-        "SK온"
+      "companies": [],
+      "dupes": [
+        {
+          "title": "삼성SDI, 배터리 단독공장 더블로 간 이유...각형 ESS용 배터리 수주 자신감?",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04eXZPMnlIR3pwSnVqTG1pdW5PYkpCLXpuNDRZUU4wT0NPSGk3Tk1MVUFxWUZfWEpoXzlVM3doMWRHYVhFSkduZC05RlNMWkdkRjZaanhETnp1SjVVMEhFcDBzMjbSAWdBVV95cUxPdWYyNXZxT1htZ1k5Y3I3MmQ3TEJzaC1OQTVKdWFhbVR5bEN4bXQzVnFacG5hOFo2MmdIMnFvcFdmRjJncWVzaVZEbWp0SkE2TUpzd2ZqcXo2UWZmdGRyanJKcEVzdmVz?oc=5",
+          "source_label": "리버티코리아포스트",
+          "published": "2026-12-31"
+        },
+        {
+          "title": "삼성SDI 美 공장, 씨케이솔루션이 ESS 라인으로 바꾼다··LFP 배터리 공사 연속 수주",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VTl95dHhvVndkWENRQVNuNXhuOVpyYkdUZ2t4SU0wOTVIOFg1Nk03Wm9kWnIwbHBvaDQxS2k3R3phWDk5UW1yUmppSUZQcWh6MzgtYmRONlg4V2o3dF9pREcyWWNrMUxIeHhwOXF4NEplRDA?oc=5",
+          "source_label": "데이터투자",
+          "published": "2026-12-31"
+        },
+        {
+          "title": "최주선의 삼성SDI, 美 배터리 합작사 '단독 운영'으로…스텔란티스 지분 인수",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tSkpzUVlWZUx6MkdETkNhbXRtUzdvRlB6SXpocHNTeXZ0WDlLRUxuVzNXa2NlRWJEdzkzYnVIbElpcDJZNEd2aFdOU3VVVHVTT09BMjRPa2drZFhIZnQydmpNV1lKajQ?oc=5",
+          "source_label": "팍스경제TV",
+          "published": "2026-12-31"
+        },
+        {
+          "title": "엠오티, 배터리 부품 생산장비 37억원 수주",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nQU5iN1NrbVVjUUM1OS1TMlR4UXlfWFBIbW1BcHBKQ2JXZnNsYkxEN2t6amQ1ZVVSS01Ud21JZzBTb3Vjc3Z1MW5vUXppdGlzbE1KZDZKeDB5T3J3SkQ2dHZHUDE2dw?oc=5",
+          "source_label": "디일렉",
+          "published": "2026-12-18"
+        },
+        {
+          "title": "엠오티, 37억원 배터리 부품 자동화 설비 수주",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBodEJFcGdlTEZyem00cmQwdzkwcWRVRURpYmNtUVhlVnNtamk0WDJpQ3FWR2JuVnVPVEZhVHFiWTJMaHF6Zmw2eldSY2dNcW1JRXowbFRKUUhuNWdDR3Q1TmJncnpaY3dYSkFj0gFvQVVfeXFMUFNLUnR3SXBJR190MTdBR2VFc1ZUSVhVa19LX0NfcVJPTGgtWmxwcFpESlNBdUNmV2x6eGdVTFFrRnAxQnVfY0o4SFJqUjJ5MjktYlIyYWtXNGhIcENmWkctbExlMmMzNnNGOVFQM1JJ?oc=5",
+          "source_label": "한스경제",
+          "published": "2026-12-18"
+        },
+        {
+          "title": "삼성SDI 美서 3조원대 ESS 배터리 수주 10GWh 물량 확보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DQTNtZjk4cGZQUkVmcFlnbW1FWUFHTXVjUXpLNWVJbHBzUm01STY0dUJaU2dsOF9iS3ozcXVuMzJTeWkzS2h1Tm9ySlB5LUZFWlVEZWpnc3FtVnk2Z2U1TnBRdk5wbDJ6U1ZB?oc=5",
+          "source_label": "한국신용신문",
+          "published": "2026-12-15"
+        }
       ]
     },
     {
@@ -482,222 +473,6 @@
       "published_at": "2026-12-31T11:05:45",
       "category": "조선·방산·기계",
       "companies": []
-    },
-    {
-      "source": "gnews_ind_금융·보험",
-      "source_label": "블로터",
-      "title": "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4d0FFQzRUNXlSTFJNb0RWMW41Vk1WUUU0aF9lajEtdHVWZEplRU0zZXg3emlYOVlIRFpma0ZSeTJ3dVI0ZzREOXFYcTFEMnF1d1IxcmNsMlFyNl8xWXVWQ0FpNEF3MHR00gFsQVVfeXFMT3Zmb3F1UjJQdVlETUt4TVM0NVJhMW9ZTHJaTHVnS2w1YldXbVYyWi03dVhOLVJaZmowT05OZkVaQmtpTWswZC1CcVV2QlBrY0Y4ZG0tVU5IYUxEaE4wOGhESjlFSjJLYlVFZ1o5?oc=5",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T11:00:00",
-      "category": "금융·보험",
-      "companies": [],
-      "dupes": [
-        {
-          "title": "보험사 해약환급금준비금 39조 줄인다…배당 재개·신상품 개발 '숨통'",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92Y0k4LTZBUVlRTURHSzZtUVJjem5zeVpKOGFQMW0xNW9NVDZ4dVkzVTNqcDlTOFV6cGVhX2hFR2l6S3B2YkRCY2dyWmtpdTJqVDY0M0t1LU0tVXZGNFNpeTRCc3FpSzF1NzJUdUxfcjM?oc=5",
-          "source_label": "위키리크스한국",
-          "published": "2026-12-29"
-        },
-        {
-          "title": "해약환급금준비금 부담 39조 완화… 보험사 배당 숨통",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VN1hRRXo5bWR2emdFTVFUZ3JDOVBDSjQxQXBXZUtHT1luek9kWVo3dHdyVFowbFpDaVdUV2NHdmhfck0wMm5OZmlQYTYtMmdraURvZ3JybHNwQlRUN0VTVmdIeWJEMGllTGZ3WlA3UQ?oc=5",
-          "source_label": "이코리아",
-          "published": "2026-12-29"
-        },
-        {
-          "title": "보험사 해약환급금준비금 39조 줄인다…배당 여력 확대",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RalJpNUkyU2RpcE9VZllmbnlhSk16cTh6a2drXzFTazdOS3RWc1hjX3BYZXZYSU8zRHUyajZwUmprbml3TG5GZFNTdjVNTFE?oc=5",
-          "source_label": "딜사이트",
-          "published": "2026-12-28"
-        },
-        {
-          "title": "금융당국, 보험사 해약환급금준비금 38.8조원 줄인다…배당 여력 확대·건전성 관리 병행",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40R090dER6bjQ1cjFVaTZ3d1hiMFRJY29vQk1YYW43bDM2RDdhWV9pd1M2WDdGdnlFRmxLR1pCQ3ZBZHg2WXlDWGpGNjV2MEdIWHFNUjFxOE4zQ28yM3dTRG51a3pPUGdsdUxRbTRB?oc=5",
-          "source_label": "폴리뉴스 Polinews",
-          "published": "2026-12-29"
-        },
-        {
-          "title": "보험사 해약환급금준비금 38조8000억 줄어든다…배당 여력 확대",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3OFpEUjdSLTA5elZQTVhaSUs5OWlGLTFnMC1BVEVhS2xBMmJoSjR1eGJ2OTl0ampqTmN1TnEzREpMSTVsSm5nTEhjaDY4VUc2dVZ1ZFJQMHotWjVCWWRnNDhoaWxESVZ0aHRQS0dJTdIBckFVX3lxTFAtejhyeFdSNXowYW1hUVFULUNVYUhYczEtckpUQjdBVmJyZUc2TGwwR2xWU1ZLT2xVQV9PbnlmM25JMXZVV0VZaVlpZmtOQ3N1aVFLU1JkZVhWOExsR0ViQ1NkRUZhMTFvaF9XZkR6X096QQ?oc=5",
-          "source_label": "팝콘뉴스",
-          "published": "2026-12-28"
-        },
-        {
-          "title": "보험사 해약환급금준비금 39조원 줄어든다…배당 여력 확대",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lRnFvQUlOcHpneW96c1lQRjJlZ1FORWJPbjhaTFNDYmJPWEZvMkhTRmZCMjhWNHM3QVE4cFF1QnBud0R0YVJJNTdNRzhZRkYtWmdoQWFFWnphNjBl?oc=5",
-          "source_label": "뉴스핌",
-          "published": "2026-12-28"
-        },
-        {
-          "title": "보험사 배당 여력 38.7조 생긴다…해약환급금준비금 손질에 보험업계 '환영'",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1A5TnQtVXc2RnR1RHIwR3hYZUtkVnYxbnd5U1FfZE8tTFU2d0ViWDdKMmJpN0E4ZVltdEM3bkV5UG12Z255WGVvZnJLTWR4QXpFZmdzaTVfRDN1aHdvYXZtWGdpRTVnUW1sSHNpSTM2RnRTLW80blBpb3UzcGlFSA?oc=5",
-          "source_label": "edaily.co.kr",
-          "published": "2026-12-28"
-        },
-        {
-          "title": "변액보험 준비금 부담 해소…생보사 배당 여력 커진다",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWkFkNjJuVEp2WlhBRlRMcUtSNW9VRGN4c2ZSd2dBUzFWekI4T2FyeHU4dmYtbVFhRmlEa3JtV2lxUzNfV3d3SnN0bTVLTFptODVkTVdIOE5FejBVYWJiX05qNFp6Mkds?oc=5",
-          "source_label": "보험매일",
-          "published": "2026-12-29"
-        },
-        {
-          "title": "해약환급금준비금 39兆 줄인다는데 배당 여력은 ‘글쎄’ ···준비금 재누적 속도가 관건",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2Q0xLSXQyeDFBOWlibVZRT3FxSHNnOTZlZXQwQnBGaXVtR2I1cDl0c25WYTlRZjNrNGNIRmdVcHVQZ2FPanJCU2dKVDRkU185TzZjSFJnS25DWWVveFA2R1BPbG9KNUNfcEZqQ0ZGdFM2QdIBdkFVX3lxTE5xcGpncG1XbWloaDhadGM2R2Z6WmMtcmpRdFpxODdyaEF5TjBXV1J4MGM1LWJLTy1HTjliNVIxazJqX2NNUXN5VVk2VkRiRWw0V2g3VWNzSGJIcnNKZEYyMUc3TE8ydUtLZC10dXBGdVpqaVJib2c?oc=5",
-          "source_label": "시사저널e",
-          "published": "2026-12-29"
-        },
-        {
-          "title": "해약준비금 족쇄 풀린 보험사…배당 재개 가능성은 '제각각'",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lOHp3SDdKamtjVkhxMjlaRHJPaDhMQkU1WTVwdUU2NlpaNTNtTmpfejJzN09ETzhYY1o0WDBWdDBDQjloaDNlX25HaGRlNnU0VEVPZFJyaktYSm92bGhFTHRIeUNYLUctNkZMdQ?oc=5",
-          "source_label": "프라임경제",
-          "published": "2026-12-29"
-        },
-        {
-          "title": "보험사 해약준비금 39조원 축소…배당 확대 길 열린다",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MUExUMHdwN05kQzA3X0s1MHlTdVVYYkRKQXBPY2N6WVZzcURUejJESXlSOFFxMVhRNW1ZT1FZZ1ctYjZEQ21xZ21JN0kweVRDR3Rma0JkbmFORW5oZlVhZ1FQMDBkeEQ4RjlZcg?oc=5",
-          "source_label": "스페셜경제",
-          "published": "2026-12-28"
-        },
-        {
-          "title": "미뤗던 배당 재개?… 보험사 해약준비금 개선",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PRFNRYUFVYVExbHhTQV9QOHhvRXdKYkV4WlFXX2gzT0xLNXN4Tl9pZ2dWRTRsSEEteVlUQkdlLWtRZ2MxaE5IUC01cnR2TURpTENTYW5yakIyUHBiWXU3TFd6eXc?oc=5",
-          "source_label": "매일일보",
-          "published": "2026-12-28"
-        },
-        {
-          "title": "보험사 배당 막은 준비금 57% 축소…수수료 경쟁엔 제동",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uZHVQem40OFE0THU2RGhGNVVLRVVHX0tzYnd2WHBPRzNzdGJDTG9ibEVWY1ZraWNsbFdneElOeTNGX2k4WGJCUHNReFZib2U0UDNIanJ1X3BYOXBnSS1ka0J0UzM3VGtz?oc=5",
-          "source_label": "자본시장뉴스",
-          "published": "2026-12-28"
-        },
-        {
-          "title": "보험사 준비금 부담 38.8조원 던다…배당 여력 늘고 수수료 규제는 강화",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMXJQeWwwYXE4UjczOHp3Sjk2UDJUVTUtYVlPWFhsNk5KZjJXSGY0VkxuUzMwY19hSWJYZlhqdkhYSFJWNTlIVklybHVocTI5WVlKeWpkQkFUZlE?oc=5",
-          "source_label": "뉴스투데이",
-          "published": "2026-12-28"
-        },
-        {
-          "title": "보험사 준비금 부담 39조원 줄면 배당 늘어날까…계약자 보호는 어떻게?",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyY1dxcXc2OUwwbUpKOC13NmlMQkJDM1lqTFF5QzhjcDBuLW05bThQWlV4UFhsTWZoVFJkSFVCNzhWemdfeVlxbDNzM05kbTZCZUExb2tLQTlYVXIxcXFIVG5TdUU5TV9iWXpvUdIBcEFVX3lxTFB3X3dzc0VBU2t0d2pMeko3YUVXWndOUmxOdzFldHNTWlBoZkhqWjYxZ2JsVkYwbmFuazRYSzBTbDg2a0FHbW9PRHAwZUpDWU1fRVRGbERMTjMxVFc5VXlOSUNaWXZTNEYxT1FpV191OHo?oc=5",
-          "source_label": "내외뉴스통신",
-          "published": "2026-12-28"
-        },
-        {
-          "title": "보험사 해약환급준비금 39兆 줄어든다… 배당 확대는 법인세가 변수",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lRkQzVXl6bWNNSDlRcXF6Y0FnaVpsaGplTWRveDdqNUItcnpXZ1FqN3I5czNrcnNXTDdpaFhqRktmZGN3Qzc4NXZrNjRnU2dCeVVZR1FLcVFZWU1Ja2h4a3J1ZVh2bk4xbmpBbDZQLVZIQTBs?oc=5",
-          "source_label": "파이낸셜포스트",
-          "published": "2026-12-28"
-        }
-      ]
-    },
-    {
-      "source": "gnews_ind_반도체·전자",
-      "source_label": "티제이비",
-      "title": "(R)[아듀2026④]'타임월드 매각설부터 140조 반도체 투자까지…격동의 2026년",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xRXZESXFzamd2STdnVl9nUGpZMC00dUgweXUtcW5INlJIX19kd0NGQzJsbElMWnNnMEdnZS1qOHVyOVZSbWJEY194akhFdHRMUElVeTNpV2ZjeVc4?oc=5",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T10:58:19",
-      "category": "반도체·전자",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "헤럴드경제",
-      "title": "새해 첫 주 증시, 이것만은 꼭 챙겨야…삼성전자 실적부터 CES까지 [증시 예보]",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81V3dWakZBREQ4Z05nd1RMZXk2NEp1SF9kQ3ctWkNvVnFGUVBsdHpjNjVzdjF6MVRPNFNhZjNfZDY3aUJVMUY5eEhHYWVGYzNYNXZ4U0NR?oc=5",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T10:40:00",
-      "category": "반도체·전자",
-      "companies": [
-        "삼성전자"
-      ],
-      "dupes": [
-        {
-          "title": "2027년 코스피 9,300선 도전하나…증권가 반도체 실적 회복에 기대",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLMjJQaXVQd3Yzd083UmY2TmFoUXdqTFQ3VkxmeXB0ZmNjdEc3c1VXNklnekNZc0d5d3BMM0lhdVVOeTFieC1Bc2dJTExLWnV2SXI2UXFMY2wzeEQyRDRPZkxqZlRJMGM?oc=5",
-          "source_label": "제민일보",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "대신증권 반도체 실적·미중 갈등, 연초 코스피 좌우",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KOFFESENyU1BzWUdHd0JlNENyUDN4S0YxenU2ZWVoT19Wck5HZFRWd29wYmdxaUNNNm9ZQTZSc3lYQnJqWndjUnJiRVBOWHBsVWVF0gFYQVVfeXFMT1FYZmFoaS1SV2xKZEQ1SlBXeUFmMWtTTVFyc2RGaUxldEplZVdJS0hQbnA1S0dQMXhOYmtoYzZSYU1fSzFQSFFLRmU4ako0b1F6ZklaYXUtSg?oc=5",
-          "source_label": "SBS Biz",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xOWdySlFjQVhpUFVXbC1JRWxUaHd4aXA1N3AxdVNSS3ZpWWVXQ05hNjFhZnhqNHlvMFNOeUFtRnFnU0o4S2YtM2YtNENTTThsemc?oc=5",
-          "source_label": "매일경제 마켓",
-          "published": "2026-12-30"
-        },
-        {
-          "title": "대신증권 “새해 초 코스피, 반도체 실적·미중 갈등이 분수령”",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JV3ZsRGFiWGVOTXF0QnItNzEtTzdaY2g4NjdETEFZdHZiMm52cUUycGswbGsxaERzamF1UGlUeUp0MGJCalhiY2pPUl91MXhWT29ZNU9PYkNKaFZielBmUkZKeHNVN1XSAWtBVV95cUxOdnN0U040ai1nYkJRSnNaakxHNDh4SjBGZDhMM1puRW1BSXRxdWwzVHZqYVNoTzVySzRvbVZXQWhGXzdpME8xOTBNVkRqaUh5VkVuVER6QUJZZ2ZCLU14T0RMV0NfdVNndkVOdw?oc=5",
-          "source_label": "SR타임스",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "대신증권 \"연초 코스피 첫 시험대⋯반도체 실적ㆍCES 주목\"",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBadERjNXNLMk1HeURUWXZqZHZQTk5XYzlQbXpVU0c1V0QtaF9sRzN2SkEwRmd0cWVKRUVIRnQtM3B5clprYUxFN3l6b3hOTFUzV0lKSg?oc=5",
-          "source_label": "이투데이",
-          "published": "2026-12-30"
-        },
-        {
-          "title": "대신증권, 연초 코스피 반등에 반도체 실적·CES 변수",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQUxkbFFFV0drOGFsVTVLUTZ1YXBzY0hLdzRSWlZ0c0R6Y1NhSzR1Sk00TUZpb0dBR1VuN1NvLUo4UmxheFItSDdJZDFxRkY3a1ZEXzBla1pfX1dSekRFb19yS1NGS3hiZDRFSFM1dzJMSGpfOGhKSTFNQTFuWWk5R2laQlFGTnBDeUpIMEhYVWFrWk4yRXJEeQ?oc=5",
-          "source_label": "데일리바이트",
-          "published": "2026-12-30"
-        },
-        {
-          "title": "대신證 “코스피, 저평가 국면 지속…새해 반등 열쇠는 반도체 실적·CES”",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wUUhuMFZPbm9lYTN2U0dwcUxEUUFmTkRieVZvRUJTUlpwWEtEMlN4UWxiSmNFSWw1dlZYZHZfNFV4U2x0dmNkakJPY3JiSkwtUWJxQUdMVnNjZ2RfQzlnNTQxbw?oc=5",
-          "source_label": "쿠키뉴스",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "대신證 \"새해 코스피 반등 기대…삼성전자 실적·CES 주목\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ubkx3UlNtOUEyd1k5WDlYRlpfQWxrVjZUbFZGSmlmLVVRWjBvcVNpSDBQUk04RjJVa1pyaDhxSGpKVVlHNHEwZTJnMFpzMmhjYWs2aWkwR3RCQQ?oc=5",
-          "source_label": "아주경제",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "“새해 코스피 반등 시험대…삼성전자 실적·CES 주목”",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Xb2k0NVBxZ0RXLWhrMDREQ2ctbzZzTWl4OUcyN2FZaUhEbGNUZC1RcElnT0VVdGpCeGNNQ1pCeURaSFZxSEc3cW16VDlJeHRaNHFBMlNoVWI1NFlmUlE?oc=5",
-          "source_label": "뉴스투데이",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "대신증권 \"다음주 코스피 반등 가능, 삼성전자 실적발표와 CES 기대감 받는다\"",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6WlZQVTI4QmdrQU5PbGlvWkVuMDFHaC1OVWdrNVkxcjEyeVVqOFN1Wm4zRWJnbHhnVG9PWV9lb1dUMm1PTWtibU1iRGpRVzRfMUJ6NklFa19YSUo1czRFRzRPVVQzZENXOWFZQVJaSnVIRG8?oc=5",
-          "source_label": "비즈니스포스트",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "대신證 \"5200선 밑돈 코스피…새해 반도체 실적·CES가 첫 시험대\"",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OMVRBUldUaXdRUmlXdHFmdDg2UUMxU2hHNUwtS3hPNkttNmJ0bUFzd1pCU3NoaS1xNWdYN0x5UEtueXpveHBQQmVBRTZvX3p3c1RwUUdwWFE2NmZDRVh3?oc=5",
-          "source_label": "뉴스1",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "코스피, 연초 반등 ‘반도체’에 달렸다…미중 갈등·실적이 변수",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wb3p1bTRMYWQzeTVJU2ZkbjUtMnhNcDhMSEZOaXpTWXBqQjRXZm5ucTBHcGNRMmJEaWdwc0RhTWhGcFVRbHlMNlVQOWRyMkh2VXV4X3JGMUhTc1ljUXlYR3N3?oc=5",
-          "source_label": "CWN",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "[증시-마감] 코스피, 美 반도체 훈풍에 반등…마이크론 실적 주목",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6OWFyaFdmZFJJNHNzMnhFTGQzOFlnYlNOQl84cS1SVDlBZkJoZXVQNS1hLU1zZVBKcVA0YWVEMXpJY2FOYndlckJGWHJaMkNTeDhBbW5QaUxCekVadUU2eDVwMjlrekRFa2FUVGxZU2c?oc=5",
-          "source_label": "연합인포맥스",
-          "published": "2026-12-17"
-        },
-        {
-          "title": "오라클·마이크론 실적 주간, AI 반도체 바닥을 가를 숫자 4개… 하이닉스 −59% 자리에서 제가 먼저 볼 것",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclJfTHFYU2lHOEVZWUJuS1ExMXE3TG5uY0hIUUJhejlTUDFJNmxodkd5WG5lZW8tdXBxNTBtdmpJMlo0TmlFdS14TXhUUklsOTNmZThDX3hjQkc2NGlPVElqd3pjb1dYMUVvTDAxX2R2Z3NlVE9WN3pPVXZSR3ZLOThONzZRYkxsS3NCencwQkNpUFZM?oc=5",
-          "source_label": "네이버 프리미엄콘텐츠",
-          "published": "2026-12-12"
-        }
-      ]
     },
     {
       "source": "gnews_ind_조선·방산·기계_2",
@@ -755,15 +530,7 @@
       "published": "2026-12-31",
       "published_at": "2026-12-31T07:34:50",
       "category": "유통·소비재",
-      "companies": [],
-      "dupes": [
-        {
-          "title": "명품도 안 팔려…11월 백화점 매출 17개월 만에 감소",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGQzZ3NQZEhYT0xXMjZLdWhHR3QwWVBCS25rMVlNU0pQR1pqMXFFUHNrTkxBSkxUREZtLVNvSXVHYVFQZFdfcF91MzVkY01Ea0tqcEhrSmhXb3pGYjBiVFU5VUdJY1BtVllMVllfdTVTMXFQSWhZdjRNNkhGZEZJYXcwdG4tUdIBmgFBVV95cUxNTEVXY3drTHBXcG5MZl9KZzFwZ1Rjd1I3MnIwUnlkTERKb3lQdG1DTnR2RUpHLVUtd1oySHNhN3BTdDROVTRjMHd1eVU1OHRaOWptWms2Sm5mWkNzM0VCN0gyd21aeWVQdC1MT1ZGbFl1XzRPMmcxYUw2bDRSLTVRMUdyRHpsTFJNUkpIMjRMN2hzVVhMSHczWmt3?oc=5",
-          "source_label": "Chosunbiz",
-          "published": "2026-12-30"
-        }
-      ]
+      "companies": []
     },
     {
       "source": "gnews_ind_조선·방산·기계",
@@ -804,19 +571,6 @@
       "published_at": "2026-12-31T06:25:17",
       "category": "금융·보험",
       "companies": []
-    },
-    {
-      "source": "gnews_ind_금융·보험_3",
-      "source_label": "핀포인트뉴스",
-      "title": "변동성 커진 증권시장… 키움증권·한국금융지주 실적 변수 부상",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVdm04Tk5BcGJZbjVYNGRYNW1ldGZsT2JoSXJabDh1YW9KZUlFN0RYUHhlcHE3WW0tRGppTlFYSDFFdEJPckhpQWk1UXV6MEQzUHlab1VXR0dRTWZNclAzalRPSnRUUXBidmxMMndKM1FiT1k?oc=5",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T06:20:27",
-      "category": "금융·보험",
-      "companies": [
-        "키움증권",
-        "한국금융지주"
-      ]
     },
     {
       "source": "gnews_ind_자동차·모빌리티",
@@ -869,18 +623,6 @@
       ]
     },
     {
-      "source": "gnews_ind_반도체·전자_2",
-      "source_label": "더트래커",
-      "title": "[2026 재계 결산①] 삼성전자, AI 반도체로 실적 신기록…로봇·공조로 미래 확장",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4dTNzcXliNHMtYmU3a3ZtTVNpRC1NMXQ1OEpja184QlBYYkliNHZYTllMQjgwSTBua2RzTFZLc3JlNEhiNnFjcERzRUJvcnd5UFl5b1lzbV8?oc=5",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T05:10:52",
-      "category": "반도체·전자",
-      "companies": [
-        "삼성전자"
-      ]
-    },
-    {
       "source": "gnews_ind_에너지·화학_2",
       "source_label": "뉴스펭귄",
       "title": "[온실가스 100만톤클럽 시즌4] 감축실적 널뛰는 석유화학, 온열질환 9만명 늘린다",
@@ -901,13 +643,109 @@
       "companies": []
     },
     {
-      "source": "gnews_ind_제약·바이오",
-      "source_label": "더구루",
-      "title": "롯데 신사업 투자 '결실'…동박 분기 최대 매출·바이오 첫 수주",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5YlRIWnNLdXFBVC05cDVqSnNoTjhpSUUwWjNjc0x1V0lkZ1F6cTZHdURSWThfSDdnUXV3X3NhdUw5S2ZpV3pWaDY0TlcwcnZwWlFEMlBNVkd5a0x6cW5XclZTWQ?oc=5",
+      "source": "gnews_ind_자동차·모빌리티_2",
+      "source_label": "mauto.danawa.com",
+      "title": "2026년 3월 국내 완성차 5사 판매실적, 쏘렌토 1위 수성 & 필랑트 깜짝 8위",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBU1NFNGx6cmhzX2J1ZGJFdnM0UmU0LWRrT1FfZ2ZZTUhBQVJKcEM3WkJqSWlhR1NMMkRTWkJQc2lGcTZMWXRKVjZOeFRRLWUxaFVqT0ZWa3UwemdURlNjN3hB?oc=5",
       "published": "2026-12-31",
-      "published_at": "2026-12-31T04:15:05",
-      "category": "제약·바이오",
+      "published_at": "2026-12-31T04:46:21",
+      "category": "자동차·모빌리티",
+      "companies": [],
+      "dupes": [
+        {
+          "title": "3월 완성차 5사 판매실적, 양극화 심화되는 국내 시장",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00dENoRG5EMXhJbnFzdWpQVmVzN1ljRlo2MklhbzlnazZvYUpwNUJ3UFRxTHpMdjduY00xaGx6ektUS2tocFJvWWN2VlR4UDZPd3VQZmRlUDI2UnlUT3c?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-30"
+        },
+        {
+          "title": "2026년 7월 국내 완성차 5사 판매실적, 기아 홀로 웃었다",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wcXR5STZ2U014eHJJOVZ3YjI2Zk1LOS0wc1JHZ2ZhUzVYSGhqTUpQQTlvWTJkWFpBZnZIVjVLVFE0Wmw0c2FuRUE1TUNGSFlzOEstSXdTWVViUDJjY3c?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-30"
+        },
+        {
+          "title": "11월 국내 5사 판매실적 발표... 불확실성 커지는 자동차 시장",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MOVEzWlNwT3NCSVhoeDc1MHFxeUNlM2l4YzJEX3pldGRnNXJUNGNKaTNETWxmeGVocWg2ZlpQRVFyNmVHUHdRY0F1YXhyNFFHTHBIbEkwdEJwWk9INGc?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-29"
+        },
+        {
+          "title": "2026년 4월 국내 완성차 5사 판매실적, 현대·기아 내수 동반 부진",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZVEhPbjJHRlNDek5MREtsZGVrbEkzcGNxbllBbjRuOHBlXzRPYWFoaE1TbnR6TXNucm9TbnBjUTRyMVp3NExuUEVkWVZzeUh3akhydVFxT2dBZmpGYlE?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-29"
+        },
+        {
+          "title": "2025년 8월 완성차 5사 판매 실적, SUV와 친환경차가 성장세 견인",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WUE1hYWtNNVNIR3lmOXNoUWFnZ3I2MXJHUWxsemhhdEtjSGlpWlAyUHRqV3lBY1NnV0sySk1sakxGVzY4d1NjVzRDQUM?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-30"
+        },
+        {
+          "title": "완성차 4월 실적 전년비 3.4% 감소... 기아 내수 28년만 현대차 추월",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTmxPV0RFTV9ONU9GVHI1RlVLZGMtQXhZQXlCdHN6U1R1eDZrMktOcGpyVUJOd01kcWYwYXc1WEhNdmNtU3JiWFdFYlViMnVwWFF6a3FmRmVXMjBnay15enMxTkpqVjFRdG0wdFRiaHZjZjg2YWYtMHJzUGtPaHNqZWtXMlNJbjRMSFVjdHBfNEk4aEhBeldBTzE0MHNjRjh5YXVMUGlSaUNMS3d1UU8xTHltdVM1Y0ptd1RYd0xMZldEUG4yOEFjY3ZfZ0o?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "4월 국내 완성차 5개사 판매 실적 '지속된 내수 부진 수출로 만회'",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5dlFSMk5EbDNlSFd2TWR2SmZuU2k0Q0RMQktWdDhjVlJXaGpMMnVUV29CQWowck5kdm00bnZvY0YzTmx2ODhuanlnZWFjclpzQWZsaXBfNVVXaEdqSUE?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-24"
+        },
+        {
+          "title": "26년 2월 국내 완성차 5사 판매실적, 내수 위축 속 '기아 전기차' 독주",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWkwOVdMUmZvcWlFaWV1X0dBdEpNejZsbzlBTkN0czRubWxuOVZHb2hoNmY5azhvVkhwekczX2JtYkhlcHY4SzVlMjFNb2ZzWU0zZmNLLVdSOEtrdlRYN2huTmtNOW9QTDlGOTJRZDc0dC14LVQxanNTNU9waWVCZzdwMUhmcWJhbEQwZGtleXpGTnVQN2xKdUVHWVVSajlheWlsVQ?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-24"
+        },
+        {
+          "title": "10월 완성차 5사 판매실적, 내수 급감에도 수출로 버텼다",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kemlPcGdrSVJUbXk3Q1MxNTJzRXA0bUR4b211QUZzanNweUJHVmI0Qk1kVUpITDhnTzlySkNpSHRRV0pXaWRvbXRyS3E?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "11월 국내 완성차 5사 판매실적, 내수는 반등, 수출은 둔화",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KU1AxaDlhQUpiVlZiR2h3MWs5UHNGMlRXRzViOF9vVVFHckI5b1FsTmNFUWhoOG9TemlZWFlfTDVLN1NtMFVmSUQ4ZC0?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "국내 완성차 5사, 2025년 2월 판매 실적…내수·수출 모두 증가세",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01djRpaU1URHRER0loZHVqRk9HVjFjd3FNbmpndWdhREJmMENuVGhLTmd2VmdEZkZxZEhyZDRuOFBvSzRCdTc2blliQ1c?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "GM 한국사업장, 10월 완성차 판매 3만9,630대… 트랙스 크로스오버가 실적 견인",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85MmQwUmdGNmV2RC1fOVFYQUg5N2NjTl9iMlk0TE9lSlhVWDVpbWpuR3E1SXQtclY4ZGdRVU81SG0wMHhOcWlOck5QTnE?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-23"
+        },
+        {
+          "title": "완성차 10월 실적, 기아·한국GM 호조 현대차 주춤",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mZEFfMnhYc0NMTHM2TTBrVGZuVWNuTFpPRk1SR19weVdVTndJRzZJSDhBSnFKdnFVUEVWRk5PUmljY1MzUEJwODdoZkdWdl91WU1XQXliTVVXVUg2dEJFRl8xajJlODNs?oc=5",
+          "source_label": "2news.co.kr",
+          "published": "2026-12-22"
+        },
+        {
+          "title": "현대차 주춤한 사이 기아 질주…완성차업계 실적 양극화",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUTJDX1E5M1dfVGowbjNNbzM5eXUzMzNSYS1YNWJsOGR0dFpnOVZzbE9sSm5oZjZnTXgzVGFIMDFnQjVzT1dtVjF1dXJOZGduWEQ3ODNhSVNMbkdzZThfOTk3cjlqUTdVNUxB?oc=5",
+          "source_label": "애드뉴스인천",
+          "published": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "source": "gnews_ind_에너지·화학",
+      "source_label": "에너지데일리",
+      "title": "[초점] 반도체 가스시설 검사 합리화 추진…석유화학 사업재편에도 조건부 특례",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OTTBJZ2hQSmU2OGxqcUpqcGpPTUoxdHUtcktIcHlEcnZvdkdtd3dMOTdRdFpXd2FBb3BKLWFQQ3JhSXlXT3Nod3JfMW9OZGJWM3JQbGs2UC0zUGFra1EteG9VZ1BuQnpPTFJBYkhYWkx6UQ?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T04:30:33",
+      "category": "에너지·화학",
       "companies": []
     },
     {
@@ -921,36 +759,6 @@
       "companies": [
         "현대건설"
       ]
-    },
-    {
-      "source": "gnews_ind_제약·바이오",
-      "source_label": "청년의사",
-      "title": "CDMO 특별법 시행…해외 수주 기대에도 원료 국산화는 ‘글쎄’",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rUzRVOFZyUi1XTUxaaGNyaExsQ0k4NXpUMHMxQWpYMzNrQ2R5ZkxSeXBmc05KMk5sOWgtczlOZzF6QWZ4eVgtOVhxSnFTa0sxNGJrN0NjQ2NTaHlkSjA3Y09udHJNQjJXVENhQWl2RUvSAXRBVV95cUxOdlhvWklKS0dHaUh2SUlMWmlINHpUdnZSc3J3MmptVGhubXhQVHV1YVJ4SXhHWVZ3Z1VBT096RkNEWVo4SmhXSVc0SEJlZDU5RDJkRFdjbzJ6RDhNQ3pSUmFoVWdYVVlLcTA5a2NMQWY3bG05cg?oc=5",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T01:43:09",
-      "category": "제약·바이오",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_제약·바이오",
-      "source_label": "바이오스펙테이터",
-      "title": "12월 비상장 바이오투자, 1곳 34억..“사실상 제로(0)\"",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ERzdRZUtxNHFtQkJuWG5iMjNWcWFyci1LdFNxdlpZZ0hNX242RldCaEdzUElsR1hBcEpvQjVLQnpCT1NKS1AzVmFYS2dHc0RZN0R0bVN2dw?oc=5",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T01:10:00",
-      "category": "제약·바이오",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_에너지·화학",
-      "source_label": "솔라투데이",
-      "title": "[스페셜리포트] 2027년 태양광 시장, 성장 기대 속 ‘계통접속·수익성’ 검증대",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zR0ZpcXAxTmRid1dXd0JYZ2JuQ0hCcjVWSDh4WlNuQlUtRkVVQWx3bklSZXNxQVJ1Qk9pOTBnZ3A2RlRKU3F3LUpKamZJOW5VckxsXy1CWU9vSWMzcWJDRzRsRFBON3hVaWxOYzQ1UEY?oc=5",
-      "published": "2026-12-31",
-      "published_at": "2026-12-31T00:17:57",
-      "category": "에너지·화학",
-      "companies": []
     },
     {
       "source": "gnews_ind_반도체·전자_2",
@@ -983,16 +791,6 @@
       "companies": []
     },
     {
-      "source": "gnews_ind_금융·보험",
-      "source_label": "주간동아",
-      "title": "금감원, 4대 금융지주 은행장 인선 점검",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vdUhCQXV1NFNGU3ZncVp6R2w5c29KS2dJcl80NmVWWmxTdmROV2diVXlGQlRpeTZfamp4R05vTU12RUVUSFViWUtBN2dIZWZoMXgzLXNNbU9yV1dvVWtTZjFkb1Q?oc=5",
-      "published": "2026-12-30",
-      "published_at": "2026-12-30T22:00:02",
-      "category": "금융·보험",
-      "companies": []
-    },
-    {
       "source": "gnews_ind_조선·방산·기계_2",
       "source_label": "조세일보",
       "title": "한화오션 맹추격에도…삼성중공업, 수주 2위 탈환 눈앞",
@@ -1003,6 +801,24 @@
       "companies": [
         "한화오션",
         "삼성중공업"
+      ]
+    },
+    {
+      "source": "gnews_ind_제약·바이오_2",
+      "source_label": "ThinkPool",
+      "title": "씽크풀 : [실적속보]위더스제약, 3년 중 최고 매출 달성, 영업이익은 전년동기 대비 2.5%↑ (개별)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wSVZfeWJCMUN2NzUzTUhQTkJJT29iMnFPT2ZKMTFpdXlQOV81Y0hjcXNIQjNfLWdsYmp4dTNaMXlHSXFNUWFyckNpblcxOE51QnMyRExuWk9oTVBlakczQnZFMmVGdmV4?oc=5",
+      "published": "2026-12-30",
+      "published_at": "2026-12-30T19:34:08",
+      "category": "제약·바이오",
+      "companies": [],
+      "dupes": [
+        {
+          "title": "씽크풀 : [실적속보]명문제약, 3년 중 가장 낮은 영업이익, 매출액은 전년동기 대비 -2.1%↓ (연결)",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4Y1ZwZGo4S0J1WFNyZ1Z6UFR6VTBhUTcyOEdrRVh1RFdqc2RNWnN2cERZSmdzTnZNcFlDZUhfOC1kNVE5bHEzX2tCY283Q1J3VGZHcmliV1pOSmFxOTZVUC14cm5qaXZZ?oc=5",
+          "source_label": "ThinkPool",
+          "published": "2026-12-29"
+        }
       ]
     },
     {
@@ -1038,6 +854,12 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mYS1LYTZ4d09hV2dBRkFsUVpnWmRnSzdFdmRZUmRUTUNkMU94NlFfT0lSaUR0aG5kWE94UGlvOTk2ZldfdVBna2RFUjU1TE1KT1FFVWN1OGhyeWp4eUFqMHliLS1aMzla?oc=5",
           "source_label": "ThinkPool",
           "published": "2026-12-30"
+        },
+        {
+          "title": "씽크풀 : [실적속보]유나이티드제약, 올해 3Q 영업이익 급감 28.2억원... 전년동기比 -77%↓ (개별)",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YN2w1cDRyZHdmZEcyYmROVFVHTmpDNXJYdlpXLUQ4NEtwUEF2eWRkbG5QVE95SG5xZzlGcWFTTll6V1ViN05PWW8teFlLTWlwa0RKVXFKSExFdGcyalRDcjl5eEJNYXpX?oc=5",
+          "source_label": "ThinkPool",
+          "published": "2026-12-29"
         }
       ]
     },
@@ -1050,6 +872,24 @@
       "published_at": "2026-12-30T14:52:24",
       "category": "자동차·모빌리티",
       "companies": []
+    },
+    {
+      "source": "gnews_ind_자동차·모빌리티",
+      "source_label": "PwC",
+      "title": "생산능력 확보에서 사업 재설계로…배터리 M&A의 새로운 공식",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPclNBLWcxX09Fd2NSNGk5a2VscThxTDJmeU1ldHRFSGVzR1dKSGRfWGhvc0FLWU9LaENPTlNra01LVjVublFFck8wMzN4RmhOdkpRb19vSVZNWWd0TmdPNWFmTExaNS1CVG1TMUU3QUJHSDFKRmZ4MF9Iek5OMk43Z3VR?oc=5",
+      "published": "2026-12-30",
+      "published_at": "2026-12-30T11:15:16",
+      "category": "자동차·모빌리티",
+      "companies": [],
+      "dupes": [
+        {
+          "title": "비테스코 테크놀로지스, 전기차 배터리 관련 사업 수주하며 전동화 주요 기술 발전 선도",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04VWt6ajRUQUlVaUVpMWczZTc4TWpDX1ZRYTQ2YjVROGZYU2dVSjdYODk3WGRpek5jZy1HNEFELU1ELU9Cc0ZJajh3NTN5YVFhMWw4aGFTZU5GUkstTmc?oc=5",
+          "source_label": "다나와 자동차",
+          "published": "2026-12-27"
+        }
+      ]
     },
     {
       "source": "gnews_ind_반도체·전자_2",
@@ -1084,16 +924,21 @@
       "companies": []
     },
     {
-      "source": "gnews_ind_자동차·모빌리티_3",
-      "source_label": "뉴시스",
-      "title": "LG엔솔·삼성SDI, 4Q 흑자 전환 이어 내년에도 고속 성장…ESS 수요 급증에 성장세 지속",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkX1ZUM0cyTXVhajJ2TXF5SnlSckhMOGMwakhWZWEydEF5STk5M1dxdWNYU3VXUzYzX3A5eVNJNWdfTlFNSmFTel9ncmlwSmphdGRCWjRXTFh6RlJQUjRUVw?oc=5",
+      "source": "gnews_ind_유통·소비재",
+      "source_label": "포커스타임즈",
+      "title": "백화점 3사 매출 17개월 만에 감소…건당 구매액 9.4% 줄어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxU0V3dGZDRW02SnlaTEVjbEZsRExSdzVjbEVZQ1VkQ1V0a1VPQnFXdWhWQU1SZ0VwYXo2cDZ1LXFMN2VGdFBJcmJ4Skx0aWwyRlJiOHRFdnU?oc=5",
       "published": "2026-12-30",
-      "published_at": "2026-12-30T05:09:28",
-      "category": "자동차·모빌리티",
-      "companies": [
-        "LG에너지솔루션",
-        "삼성SDI"
+      "published_at": "2026-12-30T04:20:12",
+      "category": "유통·소비재",
+      "companies": [],
+      "dupes": [
+        {
+          "title": "명품도 안 팔려…11월 백화점 매출 17개월 만에 감소",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGQzZ3NQZEhYT0xXMjZLdWhHR3QwWVBCS25rMVlNU0pQR1pqMXFFUHNrTkxBSkxUREZtLVNvSXVHYVFQZFdfcF91MzVkY01Ea0tqcEhrSmhXb3pGYjBiVFU5VUdJY1BtVllMVllfdTVTMXFQSWhZdjRNNkhGZEZJYXcwdG4tUdIBmgFBVV95cUxNTEVXY3drTHBXcG5MZl9KZzFwZ1Rjd1I3MnIwUnlkTERKb3lQdG1DTnR2RUpHLVUtd1oySHNhN3BTdDROVTRjMHd1eVU1OHRaOWptWms2Sm5mWkNzM0VCN0gyd21aeWVQdC1MT1ZGbFl1XzRPMmcxYUw2bDRSLTVRMUdyRHpsTFJNUkpIMjRMN2hzVVhMSHczWmt3?oc=5",
+          "source_label": "Chosunbiz",
+          "published": "2026-12-30"
+        }
       ]
     },
     {
@@ -1253,33 +1098,104 @@
       "companies": []
     },
     {
-      "source": "gnews_ind_철강·소재",
-      "source_label": "경북매일",
-      "title": "한국내화 美법인, 현대제철·포스코 美 제철소서 549억 수주",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mVjZ5a2xEZ2F4R2k1dkRXVGZZZno1Wm5FcjRWNnZHVWdBRkFpT0tXQ0ZnVkw3ckNvbEphVy1NX2NOYXpSN3pPbWxPdnQ5Y1YwbjlYNFpPY1JoQQ?oc=5",
+      "source": "gnews_ind_금융·보험_2",
+      "source_label": "보험매일",
+      "title": "변액보험 준비금 부담 해소…생보사 배당 여력 커진다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWkFkNjJuVEp2WlhBRlRMcUtSNW9VRGN4c2ZSd2dBUzFWekI4T2FyeHU4dmYtbVFhRmlEa3JtV2lxUzNfV3d3SnN0bTVLTFptODVkTVdIOE5FejBVYWJiX05qNFp6Mkds?oc=5",
       "published": "2026-12-29",
-      "published_at": "2026-12-29T10:37:00",
-      "category": "철강·소재",
-      "companies": [
-        "현대제철",
-        "포스코홀딩스"
-      ]
-    },
-    {
-      "source": "gnews_ind_제약·바이오_2",
-      "source_label": "ThinkPool",
-      "title": "씽크풀 : [실적속보]명문제약, 3년 중 가장 낮은 영업이익, 매출액은 전년동기 대비 -2.1%↓ (연결)",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4Y1ZwZGo4S0J1WFNyZ1Z6UFR6VTBhUTcyOEdrRVh1RFdqc2RNWnN2cERZSmdzTnZNcFlDZUhfOC1kNVE5bHEzX2tCY283Q1J3VGZHcmliV1pOSmFxOTZVUC14cm5qaXZZ?oc=5",
-      "published": "2026-12-29",
-      "published_at": "2026-12-29T09:29:49",
-      "category": "제약·바이오",
+      "published_at": "2026-12-29T11:41:29",
+      "category": "금융·보험",
       "companies": [],
       "dupes": [
         {
-          "title": "씽크풀 : [실적속보]유나이티드제약, 올해 3Q 영업이익 급감 28.2억원... 전년동기比 -77%↓ (개별)",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YN2w1cDRyZHdmZEcyYmROVFVHTmpDNXJYdlpXLUQ4NEtwUEF2eWRkbG5QVE95SG5xZzlGcWFTTll6V1ViN05PWW8teFlLTWlwa0RKVXFKSExFdGcyalRDcjl5eEJNYXpX?oc=5",
-          "source_label": "ThinkPool",
+          "title": "보험사 해약환급금준비금 39조 줄인다…배당 재개·신상품 개발 '숨통'",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92Y0k4LTZBUVlRTURHSzZtUVJjem5zeVpKOGFQMW0xNW9NVDZ4dVkzVTNqcDlTOFV6cGVhX2hFR2l6S3B2YkRCY2dyWmtpdTJqVDY0M0t1LU0tVXZGNFNpeTRCc3FpSzF1NzJUdUxfcjM?oc=5",
+          "source_label": "위키리크스한국",
           "published": "2026-12-29"
+        },
+        {
+          "title": "해약환급금준비금 부담 39조 완화… 보험사 배당 숨통",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VN1hRRXo5bWR2emdFTVFUZ3JDOVBDSjQxQXBXZUtHT1luek9kWVo3dHdyVFowbFpDaVdUV2NHdmhfck0wMm5OZmlQYTYtMmdraURvZ3JybHNwQlRUN0VTVmdIeWJEMGllTGZ3WlA3UQ?oc=5",
+          "source_label": "이코리아",
+          "published": "2026-12-29"
+        },
+        {
+          "title": "보험사 해약환급금준비금 39조 줄인다…배당 여력 확대",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RalJpNUkyU2RpcE9VZllmbnlhSk16cTh6a2drXzFTazdOS3RWc1hjX3BYZXZYSU8zRHUyajZwUmprbml3TG5GZFNTdjVNTFE?oc=5",
+          "source_label": "딜사이트",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "금융당국, 보험사 해약환급금준비금 38.8조원 줄인다…배당 여력 확대·건전성 관리 병행",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40R090dER6bjQ1cjFVaTZ3d1hiMFRJY29vQk1YYW43bDM2RDdhWV9pd1M2WDdGdnlFRmxLR1pCQ3ZBZHg2WXlDWGpGNjV2MEdIWHFNUjFxOE4zQ28yM3dTRG51a3pPUGdsdUxRbTRB?oc=5",
+          "source_label": "폴리뉴스 Polinews",
+          "published": "2026-12-29"
+        },
+        {
+          "title": "보험사 해약환급금준비금 38조8000억 줄어든다…배당 여력 확대",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3OFpEUjdSLTA5elZQTVhaSUs5OWlGLTFnMC1BVEVhS2xBMmJoSjR1eGJ2OTl0ampqTmN1TnEzREpMSTVsSm5nTEhjaDY4VUc2dVZ1ZFJQMHotWjVCWWRnNDhoaWxESVZ0aHRQS0dJTdIBckFVX3lxTFAtejhyeFdSNXowYW1hUVFULUNVYUhYczEtckpUQjdBVmJyZUc2TGwwR2xWU1ZLT2xVQV9PbnlmM25JMXZVV0VZaVlpZmtOQ3N1aVFLU1JkZVhWOExsR0ViQ1NkRUZhMTFvaF9XZkR6X096QQ?oc=5",
+          "source_label": "팝콘뉴스",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "보험사 해약환급금준비금 39조원 줄어든다…배당 여력 확대",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lRnFvQUlOcHpneW96c1lQRjJlZ1FORWJPbjhaTFNDYmJPWEZvMkhTRmZCMjhWNHM3QVE4cFF1QnBud0R0YVJJNTdNRzhZRkYtWmdoQWFFWnphNjBl?oc=5",
+          "source_label": "뉴스핌",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "보험사 배당 여력 38.7조 생긴다…해약환급금준비금 손질에 보험업계 '환영'",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1A5TnQtVXc2RnR1RHIwR3hYZUtkVnYxbnd5U1FfZE8tTFU2d0ViWDdKMmJpN0E4ZVltdEM3bkV5UG12Z255WGVvZnJLTWR4QXpFZmdzaTVfRDN1aHdvYXZtWGdpRTVnUW1sSHNpSTM2RnRTLW80blBpb3UzcGlFSA?oc=5",
+          "source_label": "edaily.co.kr",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "해약환급금준비금 39兆 줄인다는데 배당 여력은 ‘글쎄’ ···준비금 재누적 속도가 관건",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2Q0xLSXQyeDFBOWlibVZRT3FxSHNnOTZlZXQwQnBGaXVtR2I1cDl0c25WYTlRZjNrNGNIRmdVcHVQZ2FPanJCU2dKVDRkU185TzZjSFJnS25DWWVveFA2R1BPbG9KNUNfcEZqQ0ZGdFM2QdIBdkFVX3lxTE5xcGpncG1XbWloaDhadGM2R2Z6WmMtcmpRdFpxODdyaEF5TjBXV1J4MGM1LWJLTy1HTjliNVIxazJqX2NNUXN5VVk2VkRiRWw0V2g3VWNzSGJIcnNKZEYyMUc3TE8ydUtLZC10dXBGdVpqaVJib2c?oc=5",
+          "source_label": "시사저널e",
+          "published": "2026-12-29"
+        },
+        {
+          "title": "해약준비금 족쇄 풀린 보험사…배당 재개 가능성은 '제각각'",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lOHp3SDdKamtjVkhxMjlaRHJPaDhMQkU1WTVwdUU2NlpaNTNtTmpfejJzN09ETzhYY1o0WDBWdDBDQjloaDNlX25HaGRlNnU0VEVPZFJyaktYSm92bGhFTHRIeUNYLUctNkZMdQ?oc=5",
+          "source_label": "프라임경제",
+          "published": "2026-12-29"
+        },
+        {
+          "title": "보험사 해약준비금 39조원 축소…배당 확대 길 열린다",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MUExUMHdwN05kQzA3X0s1MHlTdVVYYkRKQXBPY2N6WVZzcURUejJESXlSOFFxMVhRNW1ZT1FZZ1ctYjZEQ21xZ21JN0kweVRDR3Rma0JkbmFORW5oZlVhZ1FQMDBkeEQ4RjlZcg?oc=5",
+          "source_label": "스페셜경제",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "미뤗던 배당 재개?… 보험사 해약준비금 개선",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PRFNRYUFVYVExbHhTQV9QOHhvRXdKYkV4WlFXX2gzT0xLNXN4Tl9pZ2dWRTRsSEEteVlUQkdlLWtRZ2MxaE5IUC01cnR2TURpTENTYW5yakIyUHBiWXU3TFd6eXc?oc=5",
+          "source_label": "매일일보",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "보험사 배당 막은 준비금 57% 축소…수수료 경쟁엔 제동",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uZHVQem40OFE0THU2RGhGNVVLRVVHX0tzYnd2WHBPRzNzdGJDTG9ibEVWY1ZraWNsbFdneElOeTNGX2k4WGJCUHNReFZib2U0UDNIanJ1X3BYOXBnSS1ka0J0UzM3VGtz?oc=5",
+          "source_label": "자본시장뉴스",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "보험사 준비금 부담 38.8조원 던다…배당 여력 늘고 수수료 규제는 강화",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMXJQeWwwYXE4UjczOHp3Sjk2UDJUVTUtYVlPWFhsNk5KZjJXSGY0VkxuUzMwY19hSWJYZlhqdkhYSFJWNTlIVklybHVocTI5WVlKeWpkQkFUZlE?oc=5",
+          "source_label": "뉴스투데이",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "보험사 준비금 부담 39조원 줄면 배당 늘어날까…계약자 보호는 어떻게?",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyY1dxcXc2OUwwbUpKOC13NmlMQkJDM1lqTFF5QzhjcDBuLW05bThQWlV4UFhsTWZoVFJkSFVCNzhWemdfeVlxbDNzM05kbTZCZUExb2tLQTlYVXIxcXFIVG5TdUU5TV9iWXpvUdIBcEFVX3lxTFB3X3dzc0VBU2t0d2pMeko3YUVXWndOUmxOdzFldHNTWlBoZkhqWjYxZ2JsVkYwbmFuazRYSzBTbDg2a0FHbW9PRHAwZUpDWU1fRVRGbERMTjMxVFc5VXlOSUNaWXZTNEYxT1FpV191OHo?oc=5",
+          "source_label": "내외뉴스통신",
+          "published": "2026-12-28"
+        },
+        {
+          "title": "보험사 해약환급준비금 39兆 줄어든다… 배당 확대는 법인세가 변수",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lRkQzVXl6bWNNSDlRcXF6Y0FnaVpsaGplTWRveDdqNUItcnpXZ1FqN3I5czNrcnNXTDdpaFhqRktmZGN3Qzc4NXZrNjRnU2dCeVVZR1FLcVFZWU1Ja2h4a3J1ZVh2bk4xbmpBbDZQLVZIQTBs?oc=5",
+          "source_label": "파이낸셜포스트",
+          "published": "2026-12-28"
         }
       ]
     },
@@ -1479,19 +1395,6 @@
       "companies": []
     },
     {
-      "source": "gnews_ind_자동차·모빌리티_3",
-      "source_label": "더퍼블릭",
-      "title": "中 98% 장악 LFP 양극재… 포스코퓨처엠·엘앤에프, 10조 수주로 뚫었다",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaaF9jV0lzZnVEYkwtUThISkNkb2ZpNkZPMFllOHVXWVpBcDFDSUgyNGR2b1VLY2REZkc2SnJRVmFTYWhKOHJUWGZ1M0psOElDcTM0eWxfSE42UlFLSTRja1NMMGR2bE1GOFZJ0gFvQVVfeXFMTWtjZEJ3bTlHelFfT3NJNl9HaGs0M0RIOFotUGN6TVdhaDNuR0VfaHhTcWk2UHRjbWd1SDdpQnoyajgyY0FKMlk1a1RhVXJWQzJUQkZpbjBSb3I4Y0cyNjFFN0ZBMWItVlVpMGM1OWhv?oc=5",
-      "published": "2026-12-28",
-      "published_at": "2026-12-28T04:23:20",
-      "category": "자동차·모빌리티",
-      "companies": [
-        "포스코퓨처엠",
-        "엘앤에프"
-      ]
-    },
-    {
       "source": "gnews_ind_IT·플랫폼·게임_2",
       "source_label": "지디넷코리아",
       "title": "카카오게임즈, 최대주주 변경 반년…새해 실적 반등 기대감",
@@ -1599,6 +1502,16 @@
       "published": "2026-12-26",
       "published_at": "2026-12-26T13:22:35",
       "category": "통신·미디어·엔터",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_조선·방산·기계_2",
+      "source_label": "www.cn-insight.kr",
+      "title": "조선 시장 호황, 수주 잔고 2031년까지 밀려…선주들 프리미엄 전매로 차익 실현",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15ZzlCbHRDcm9fVW9wdlNVU3lfSGR3V2xDVllnVmR0VmR4WHcwYUdfWEtYa0llN0EzME9yNTVERFFmWEdHenJXUFFzSWdzcU1PVzdfTnhqeEZQZTFjMGExUFdsTkxHTmtEdFE?oc=5",
+      "published": "2026-12-25",
+      "published_at": "2026-12-25T22:49:26",
+      "category": "조선·방산·기계",
       "companies": []
     },
     {
@@ -1807,6 +1720,16 @@
     },
     {
       "source": "gnews_ind_반도체·전자_2",
+      "source_label": "블루밍비트",
+      "title": "시티, 내년 S&P500 8300 전망…반도체 실적 둔화에도 주가 반등 가능",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Tc1d2a21HblBJN015OXdaSVljQUxjN3FTeW9mTUNlMU50OEdKTHhpNmhBTzBkcVI1UlBfOXJhSjNwQk4yVXg1MmQtT1d2MFdZ?oc=5",
+      "published": "2026-12-23",
+      "published_at": "2026-12-23T21:41:16",
+      "category": "반도체·전자",
+      "companies": []
+    },
+    {
+      "source": "gnews_ind_반도체·전자_2",
       "source_label": "연합뉴스",
       "title": "반도체 호황에 기업실적 개선…업종 양극화·한계기업 증가",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95bnpfOUFRdTlVN1pqWVNVOHNITm9jZnBJQzJXUVd2clkweEtnRndqM0F1VzBXU3dsY0RFMEROalRZTWZtME9SYVNlXzd1bWhXU09MSjVnekRFXzTSAWBBVV95cUxObkdiQUtOWW41anZLYVVsVTV6b3QyZEU1bGZRSUdVemg2RGt0bEtMeGFtdWRrWldwZnA4TW94blFvRUVfNi1DcUtrNVZyRUZoc055SzJYeWVRUzRLZGNOdVQ?oc=5",
@@ -1855,16 +1778,6 @@
       "published": "2026-12-23",
       "published_at": "2026-12-23T00:50:54",
       "category": "반도체·전자",
-      "companies": []
-    },
-    {
-      "source": "gnews_ind_IT·플랫폼·게임_2",
-      "source_label": "국민일보",
-      "title": "AI 악재에⋯ 게임사, 뜨거운 실적에도 차디찬 주가",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TRFN5YTd0b3Ztd1hfMl9rMGh0NG5UQmdLeElDdWtOOVFULXhkbWhDNHF1VDZkcjdxQVdLamhxZDFlcHJ3V09pZ1FobXRtZjJLNVNrX3J0UjI?oc=5",
-      "published": "2026-12-22",
-      "published_at": "2026-12-22T17:25:00",
-      "category": "IT·플랫폼·게임",
       "companies": []
     },
     {
@@ -1924,6 +1837,16 @@
           "published": "2026-12-10"
         }
       ]
+    },
+    {
+      "source": "gnews_ind_자동차·모빌리티_3",
+      "source_label": "디일렉",
+      "title": "민테크, 34억원 규모 SOFC 평가시스템 수주",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0V00xWW5YOG9iOUM2NFdDNlYtUXpvVnNUQlNKMzlYOEtRYnFVNUMtQXpFT3lqOTZ1bVQxYzJmMzBzM3J2ZUI2S1J0ZTdhNzNPNkdjQzJFV0ZEbzRreXVnZ3Z1NmgzUQ?oc=5",
+      "published": "2026-12-21",
+      "published_at": "2026-12-21T08:00:00",
+      "category": "자동차·모빌리티",
+      "companies": []
     },
     {
       "source": "gnews_ind_유통·소비재_3",
@@ -2004,6 +1927,16 @@
       "companies": [
         "삼성전자"
       ]
+    },
+    {
+      "source": "gnews_ind_IT·플랫폼·게임_2",
+      "source_label": "파이낸셜포스트",
+      "title": "같은 실적, 다른 성적표...내년 달라지는 게임사 영업이익 셈법",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Tem1Tc0twMV84dkNWUHYxQ0JVQmtIR2ozN1hmUEEtMkxlOHFlRmpUU0kxc1BNcFE3WmRiYWw0N0VJX3Q1OTJPSXRjUEU1ZzdKTjItclVibXNnYzVxWkN4OWlaZUZ0VEtWYlJVbGVGTUxMbVYx?oc=5",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T02:12:53",
+      "category": "IT·플랫폼·게임",
+      "companies": []
     },
     {
       "source": "gnews_ind_자동차·모빌리티_3",
@@ -2307,14 +2240,6 @@
       "category": "자동차·모빌리티",
       "companies": [
         "현대차"
-      ],
-      "dupes": [
-        {
-          "title": "자동차 3사 현대-기아-KGM 11월 판매 실적, 현대차 저조,기아 급증, KGM 증가...현대차 33만1494대,기아 27만8180대,KGM 6805대 판매",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0YVNpUkF4THcyVklwSE1aaFRaaXVHRmRFVlhIajhIOU1oeWJSdkRLcmVWeWdOeHJLRlZKTU5RVkR2WDM2bFc0ZQ?oc=5",
-          "source_label": "국민뉴스",
-          "published": "2026-12-02"
-        }
       ]
     },
     {

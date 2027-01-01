@@ -238,7 +238,7 @@
     "native_id": "5224",
     "uid": "anjin:5224",
     "first_seen": "2026-10-30T14:01:31",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "notified": true
   },
   "kicpa_susup:1796361487567": {
@@ -332,7 +332,7 @@
     "native_id": "5270",
     "uid": "anjin:5270",
     "first_seen": "2026-12-09T18:31:37",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "notified": true,
     "notified_date": "2026-12-09"
   },
@@ -370,7 +370,7 @@
     "native_id": "5273",
     "uid": "anjin:5273",
     "first_seen": "2026-12-18T17:01:42",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "notified": true,
     "notified_date": "2026-12-18"
   },
@@ -446,7 +446,7 @@
     "native_id": "5276",
     "uid": "anjin:5276",
     "first_seen": "2026-12-23T12:01:33",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "notified": true,
     "notified_date": "2026-12-23"
   },
@@ -636,7 +636,7 @@
     "native_id": "5278",
     "uid": "anjin:5278",
     "first_seen": "2026-12-29T14:31:51",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "notified": true,
     "notified_date": "2026-12-29"
   },
@@ -674,7 +674,7 @@
     "native_id": "5279",
     "uid": "anjin:5279",
     "first_seen": "2026-12-29T16:01:36",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "notified": true,
     "notified_date": "2026-12-29"
   },
@@ -768,7 +768,7 @@
     "native_id": "5191",
     "uid": "anjin:5191",
     "first_seen": "2027-01-01T00:01:41",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "notified": true
   },
   "kicpa_cpa:1794891710425": {
@@ -788,5 +788,23 @@
     "first_seen": "2027-01-01T00:34:26",
     "last_seen": "2027-01-02",
     "notified": true
+  },
+  "anjin:5137": {
+    "source": "anjin",
+    "source_label": "딜로이트안진",
+    "title": "경영자문부문 Monitor Deloitte M&A Professional",
+    "company": "딜로이트 안진",
+    "deadline": "2027-01-14",
+    "posted_date": "2026-06-25",
+    "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5137",
+    "body_excerpt": "",
+    "category": "",
+    "location": "",
+    "emp_type": "",
+    "native_id": "5137",
+    "uid": "anjin:5137",
+    "first_seen": "2027-01-02T00:31:39",
+    "last_seen": "2027-01-02",
+    "notified": false
   }
 }

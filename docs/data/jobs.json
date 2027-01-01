@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-02T00:03:11",
+  "generated_at": "2027-01-02T00:31:39",
   "soon_days": 7,
   "counts": {
-    "total": 79,
-    "open": 24,
+    "total": 80,
+    "open": 25,
     "closed": 55,
     "new": 0,
     "soon": 12,
     "by_firm": {
       "삼일": 3,
       "삼정": 1,
-      "안진": 7,
+      "안진": 8,
       "한영": 19,
       "로컬": 47,
       "기타": 2
     },
     "by_qualification": {
       "수습CPA": 47,
-      "자격무관": 32
+      "자격무관": 33
     },
     "by_emp_kind": {
       "인턴": 19,
-      "정규직": 27,
+      "정규직": 28,
       "계약직": 4,
       "파트타임": 29
     }
@@ -273,6 +273,25 @@
       "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131142",
       "dday": 8,
       "first_seen": "2026-12-30T19:01:38"
+    },
+    {
+      "source": "anjin",
+      "source_label": "딜로이트안진",
+      "firm": "안진",
+      "field": "딜",
+      "qualification": "자격무관",
+      "emp_kind": "정규직",
+      "status": "open",
+      "is_new": false,
+      "title": "경영자문부문 Monitor Deloitte M&A Professional",
+      "company": "딜로이트 안진",
+      "deadline": "2027-01-14",
+      "posted_date": "2026-06-25",
+      "location": "",
+      "emp_type": "",
+      "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5137",
+      "dday": 12,
+      "first_seen": "2027-01-02T00:31:39"
     },
     {
       "source": "anjin",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:02:00",
+  "generated_at": "2027-01-01T11:31:39",
   "items": [
     {
       "source": "gnews_감사",
@@ -248,12 +248,6 @@
           "published": "2026-12-31"
         },
         {
-          "title": "11월까지 국세 453.9조…전년보다 100조 더 걷혔다",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1adzhDX0RoT2FXdU40anhEM0xFdVV5ZkkyNWRiLTROX3BvVmtLV2czTms0VHZDQlVKZTdxd1NobGFEcXpNWWlGQ2hwMXR5ZW1LOURNQmpERjJPVEx5U3JRaW45RWE2c1ZzNW5UaE5hWTJWV282?oc=5",
-          "source_label": "조세일보",
-          "published": "2026-12-31"
-        },
-        {
           "title": "11월까지 국세, 작년보다 100조 더 걷혀…'역대 최대'",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fcEJmWDM4RUdIS051bFBJU09xOHc0VHYyX1BFQy1fWGxETDB4ZGJLSUY4Yy1YM090ZkhDRjdvMlFlN1ZsS3JpQkd2SnRoVTFWSkxv0gFYQVVfeXFMTmxmMDM3Z1NES0xsYzJhZVZVYk1zNmJIeUxoR3hKaDFEdXZhZEtyZGdQYlJVaHdNZkc4Vkczdm0yTUItYmc2MlFKN3BaWEVBdTV3WFlmRjFxcg?oc=5",
           "source_label": "SBS Biz",
@@ -405,7 +399,7 @@
       "source": "gnews_감사_2",
       "source_label": "뉴데일리",
       "title": "[단독] 한양증권, 회계법인 상대 손배소 패소 … 法 \"감사인 임무 해태 인정 어려워\"",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRR2UzckktQmZMaDF2NnYzTDlua2pNdkF1TUJBaDhJSnVVblNXT3Rra3BHUkppT0xnNW5jVHpoa1JsUjBmTWVjUk9EY2NTQXJVVmNmeWZLVWM3UjNPRXl5d01kMWV0VjNWNEhQUzE0djNjNFJpak1EaWVVOA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRR2UzckktQmZMaDF2NnYzTDlua2pNdkF1TUJBaDhJSnVVblNXT3Rra3BHUkppT0xnNW5jVHpoa1JsUjBmTWVjUk9EY2NTQXJVVmNmeWZLVWM3UjNPRXl5d01kMWV0VjNWNEhQUzE0djNjNFJpak1EaWVVONIBgAFBVV95cUxQdXp4TnQ4OXlSRUJaZ3JTTE1SWWc1dy1FZTVwS0lxZVpQMGJ5elE5S1M0UzNmRVVqX01UYzh4ZDN1RU1ka2xKNnp5eVU1a3p1YlJDVjJ4MXcwczB4LUxmVUdxM2xWOHlTU0kyMWVURjdBVllwX3JtRDhOVXIzMUtEbg?oc=5",
       "published": "2026-12-30",
       "published_at": "2026-12-30T04:49:48",
       "summary": "",
@@ -843,7 +837,15 @@
       "published": "2026-12-21",
       "published_at": "2026-12-21T12:22:00",
       "summary": "",
-      "category": "세무"
+      "category": "세무",
+      "dupes": [
+        {
+          "title": "회삿돈 해외 빼돌려 호화 생활…역외탈세자 46명 세무조사",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiQ0JCN2VuNURkc2c5SndpUF91NW01MnpocUpXQzBuZkVlT08tWGRaeGpONkNtQ0t5ZnZEcF9qakZ6S1hwekVxUVl2Z0pTTWtkRlNJdE85UFhCUUE?oc=5",
+          "source_label": "KBS 뉴스",
+          "published": "2026-12-21"
+        }
+      ]
     },
     {
       "source": "gnews_세무",
@@ -936,16 +938,6 @@
       "category": "감사"
     },
     {
-      "source": "gnews_세무",
-      "source_label": "연합뉴스TV",
-      "title": "반도체 호황에 법인세도 ’껑충’…삼성·SK하이닉스가 절반↑",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pVW1jcFZaZm5rME5xWTVGRXRWa1Y4bWNZR2s4V1lkT0dYNGFNbTQ1VXFwM0pscGU0X0Z1WE5kMzlhdXNWRUVwZ3g2dFU4MUNrNU5MQWl3ZnVpb1pJNG9jVDBJN0pmUnc?oc=5",
-      "published": "2026-12-16",
-      "published_at": "2026-12-16T08:00:00",
-      "summary": "",
-      "category": "세무"
-    },
-    {
       "source": "gnews_감사",
       "source_label": "연합뉴스",
       "title": "상장폐지 피하려 매출 부풀릴라…금감원, 회계부정 경고",
@@ -971,7 +963,7 @@
       "title": "소노, 한남동 법인주택 '업무무관' 판정…법인세 추가 부담",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UNDRVLVNlMmJYNVpfWVBDdlRVRy14SkMtV3N3a1NWeUMxUU44MUhQT3dOUERNOUFpVnRvcnFHdFN3SHcxbXpqTVFLVG14MUk?oc=5",
       "published": "2026-12-14",
-      "published_at": "2026-12-14T05:24:03",
+      "published_at": "2026-12-14T08:00:00",
       "summary": "",
       "category": "세무"
     },

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T16:06:35",
+  "generated_at": "2027-01-01T16:31:40",
   "items": [
     {
       "source": "gnews_감사_2",
-      "source_label": "한국공공정책신문",
+      "source_label": "한국IT산업뉴스",
       "title": "‘8개 AI 기업, 12월 31일 시한 지켰다’…외부 감사인 세웠지만 ‘처벌·공개는 없다’",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9FT2RZQ1pfVXdyZnRzMllHbUxPQ21yd05aMERFcXBuaWM2SGRLMlZTdUdMLVk5b1dlTmZJb3FqVUJZalk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fRjVjVnB3WUlZZ09Odi1Ic0pCYllLUXJXTkZtVHRwTWpXTHpxeVVGenpiaXFNN2Y1V1FDWFcwZjA5TFBwM1lxN01xN3MzZw?oc=5",
       "published": "2027-01-01",
       "published_at": "2027-01-01T05:30:53",
       "summary": "",
@@ -223,6 +223,12 @@
           "title": "11월까지 국세수입 454조, 전년比 100조 증가…법인세 52조↑",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TYTlJMXk5aFduaEVIclJnalRGWWRFaHh6WjFqejFjcDZHZVJOa1R5dHVtX2ZCcTY4NTU1VHNMay1Mc1RoSUdFaUlKTF9WMDUxOW9CU3VpN1VmWnFWYUVfSw?oc=5",
           "source_label": "아시아경제",
+          "published": "2026-12-31"
+        },
+        {
+          "title": "올해 11월까지 국세수입 453.9조원…전년比 100.3조원 증가",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yTkpycUZDdFI0aDRIdUQxYlJQdmN2LTFHbUExUVpnMjRkTk1CQzNqeHdhSmNZeTVYaFl2dmFlakxsSG9ZSDRiQ0YwVzZTRnc1My1xek11RXZxVnM5dTZGV1ZGMi1aYzVmX2c?oc=5",
+          "source_label": "Daily NTN",
           "published": "2026-12-31"
         },
         {
@@ -920,6 +926,16 @@
       ]
     },
     {
+      "source": "gnews_세무",
+      "source_label": "축산신문",
+      "title": "한국농축산연합회, 농협 추가이자 법인세 추징 검토 중단 촉구",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtTUlRSFRzUjYxZHM0MWlYTUNZWWN5NjhHWWs2X2dlcUhNMDdMRmgyc0pkcHVwdVV1NERBN3VoMm51SEljR1I2ZS1xN1FfM2N1TGRNbEc5Y1FQdTlxWG5udWtiR0FTMXFE?oc=5",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T02:01:06",
+      "summary": "",
+      "category": "세무"
+    },
+    {
       "source": "gnews_감사_2",
       "source_label": "비즈워치",
       "title": "가짜 매출에 남의 회사 재고까지…감사인 속인 코스닥 상장사",
@@ -1120,15 +1136,15 @@
           "published": "2026-10-22"
         },
         {
-          "title": "금감원·거래소 회계사 채용 3.4배 늘렸지만…실무역량은 과제",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6dWpzSFlDeGdSNWFicVcyTVA5X0VZSTBISVVDNXJ4NzlaYTNLZE1Xdk45STRGQXlUc0pnME9WdFBaY2E4WjVGMWhuUnNHTC1RSkVoaERuYXNEckJOUHl2cUIyTHJLYllHcVE?oc=5",
-          "source_label": "금융소비자뉴스",
-          "published": "2026-10-26"
-        },
-        {
           "title": "금감원·거래소 회계사 채용 늘렸지만…실무역량은 과제",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vTWxXeklpa0o0VkJzZjh2Z1JpV0ZsYkYyRV9LVUhhbEtzOUZseHhQSG1BZFZSZ2ctd2dValZBNGtBWFVaMjFpd0V0c3p0a0FOc1ROQ2dZeTJUNWNOVThQWFRNSVJRNVk?oc=5",
           "source_label": "청년일보",
+          "published": "2026-10-26"
+        },
+        {
+          "title": "금감원·거래소 회계사 채용 3.4배 늘렸지만…실무역량은 과제",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6dWpzSFlDeGdSNWFicVcyTVA5X0VZSTBISVVDNXJ4NzlaYTNLZE1Xdk45STRGQXlUc0pnME9WdFBaY2E4WjVGMWhuUnNHTC1RSkVoaERuYXNEckJOUHl2cUIyTHJLYllHcVE?oc=5",
+          "source_label": "금융소비자뉴스",
           "published": "2026-10-26"
         },
         {

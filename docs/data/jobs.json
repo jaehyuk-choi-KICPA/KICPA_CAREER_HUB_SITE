@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-02T14:04:48",
+  "generated_at": "2027-01-02T14:31:32",
   "soon_days": 7,
   "counts": {
-    "total": 80,
+    "total": 79,
     "open": 25,
-    "closed": 55,
+    "closed": 54,
     "new": 0,
     "soon": 12,
     "by_firm": {
@@ -12,16 +12,16 @@
       "삼정": 1,
       "안진": 8,
       "한영": 19,
-      "로컬": 47,
+      "로컬": 46,
       "기타": 2
     },
     "by_qualification": {
-      "수습CPA": 47,
+      "수습CPA": 46,
       "자격무관": 33
     },
     "by_emp_kind": {
       "인턴": 19,
-      "정규직": 28,
+      "정규직": 27,
       "계약직": 4,
       "파트타임": 29
     }
@@ -93,15 +93,15 @@
       "emp_kind": "인턴",
       "status": "open",
       "is_new": false,
-      "title": "감사부문 ESG 경영 컨설턴트 인턴",
+      "title": "감사부문 AI 솔루션 개발 및 IT 보안 인턴",
       "company": "EY한영",
       "deadline": "2027-01-05",
       "posted_date": "2026-12-29",
       "location": "",
       "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138677",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138694",
       "dday": 3,
-      "first_seen": "2026-12-29T11:32:09"
+      "first_seen": "2026-12-29T13:31:29"
     },
     {
       "source": "hanyoung",
@@ -112,15 +112,15 @@
       "emp_kind": "인턴",
       "status": "open",
       "is_new": false,
-      "title": "감사부문 AI 솔루션 개발 및 IT 보안 인턴",
+      "title": "감사부문 ESG 경영 컨설턴트 인턴",
       "company": "EY한영",
       "deadline": "2027-01-05",
       "posted_date": "2026-12-29",
       "location": "",
       "emp_type": "인턴",
-      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138694",
+      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138677",
       "dday": 3,
-      "first_seen": "2026-12-29T13:31:29"
+      "first_seen": "2026-12-29T11:32:09"
     },
     {
       "source": "kicpa_susup",
@@ -1051,25 +1051,6 @@
       "emp_type": "Full Time",
       "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795572934794",
       "dday": -12,
-      "first_seen": ""
-    },
-    {
-      "source": "kicpa_susup",
-      "source_label": "구인(수습CPA)",
-      "firm": "로컬",
-      "field": "감사",
-      "qualification": "수습CPA",
-      "emp_kind": "정규직",
-      "status": "closed",
-      "is_new": false,
-      "title": "[회계법인 창천]수습회계사 정기 채용",
-      "company": "회계법인 창천 중부지점",
-      "deadline": "2026-12-25",
-      "posted_date": "2026-12-09",
-      "location": "지역무관 지역무관",
-      "emp_type": "Full Time",
-      "url": "https://www.kicpa.or.kr/home/jobOffrSrchNewGnrl/detail.face?ijIdNum=1795593001795",
-      "dday": -8,
       "first_seen": ""
     },
     {

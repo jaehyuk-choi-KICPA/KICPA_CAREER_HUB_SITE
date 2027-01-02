@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:34:01",
+  "generated_at": "2027-01-02T17:01:40",
   "items": [
     {
       "source": "gnews_감사_2",
@@ -49,7 +49,15 @@
       "published": "2027-01-01",
       "published_at": "2027-01-01T05:17:41",
       "summary": "",
-      "category": "세무"
+      "category": "세무",
+      "dupes": [
+        {
+          "title": "국세청 패소에도 세법개정 더뎌…조세소송 대응·환류체계 개선해야",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xUlBuX1NCUnZNNmtydGI1NWF5RlZxMjlaTVlGRFJ1WnozaW8wRUhzQ19FR3FJQ1FBSzRnTDlNcURMY1V3V2M3YzBfc0RNTEx0YW0yak92YXF4ZkhkeEtSNE9JbUMyYXVzdlE?oc=5",
+          "source_label": "Daily NTN",
+          "published": "2026-12-20"
+        }
+      ]
     },
     {
       "source": "gnews_감사",
@@ -99,6 +107,16 @@
     },
     {
       "source": "gnews_세무",
+      "source_label": "로톡",
+      "title": "조세포탈 미수, 부가가치세와 법인세 신고기한 전에 바로잡았다면",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ESklBcWJwUnpYdExrYUdtOUxoX1pZdFFUZUZEUlhyMlRGWnFRdmk4MlVieDFKSnRoUGlqdTZmdUpRclBqSm93WXFqMU9YRm8?oc=5",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T22:06:31",
+      "summary": "",
+      "category": "세무"
+    },
+    {
+      "source": "gnews_세무",
       "source_label": "조세일보",
       "title": "정미년 첫 세금 신고… 부가가치세 '25일'까지 [1월 세무일지]",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FaHdXZkMxekY1RUdTRk9FZVRsSHlSTGI3M3hBV0JEYndmSGFUTHllam5VRDlubmxrNV9FdXNfWDg4cFZ3S1JiMF92STE1TnpLamo1aENUcVY1UWxib2Jn?oc=5",
@@ -127,6 +145,12 @@
           "title": "농업법인 법인세 감면 상시화…농업인 세금 부담 던다",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TWk5uOEpiWnJjTURvQTZRZ3EtcjBteFoxUDFMUkI5azBfUFVySVY2SExSRGFsYnV4WWFQZWEzSHNncnRhZmNmNFY1UHBhNkVTNGRPZjZLQ25iMW5lQkwta9IBeEFVX3lxTE5pcWdpYmdOdEpEUTdVQUFfN3V5QlV0ZGI4cGY0Uk9WYUY2bzhpVVRuN1c5MHhHODNwRHFEZ1BaSUJNdi1lQ0NaNV9PRWFITUw1cTFJeTgxRFlTNFhXQnR6cWowWUpESllfRkRNbUd4NFVhZkdDTU1nTA?oc=5",
           "source_label": "뉴시스",
+          "published": "2026-12-31"
+        },
+        {
+          "title": "농업법인 세제 혜택 상시화...농업 관련 '국세·지방세' 일몰 연장",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QbHF0b2UtMWVFQ2ptblNUOHFQeFdzRnh2RkRmSE9pVHBnbFBWZGM2OElrYllZdnp2aU1VV2pPM2dZejZYLU8xRU5YN2I1dmFwSGdHaUZBVk9DS2IzX2c1VUd1T3MxMHVNLUw4Xw?oc=5",
+          "source_label": "도농라이프타임즈",
           "published": "2026-12-31"
         }
       ]
@@ -184,21 +208,9 @@
       "category": "세무",
       "dupes": [
         {
-          "title": "1~11월 국세 453.9조원 역대 최대…법인세 51.8조원 급증",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tbm5Fd0k5T1NReHVnOXpOM1otN2gyc01iWlg2dDI1WWV2WTU5T2MzLUtBLTF2YUlhbHZ5aXQwZWVuVWtFZ3VJeER2UE1qeE5kaU03Q05rb00tQ3JuY0ExdXU1SnNUZXNhbzFZMGN3?oc=5",
-          "source_label": "알파경제",
-          "published": "2026-12-31"
-        },
-        {
           "title": "국세 100조 증가, 증가액 절반이 법인세",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMcmhQQlZMRFRfQmIyVWUwOXVmRHVxaW5zMGptVEo1X3BCMXN5NzZsRkVXaS1SZmRJakkwNFZwTl9KSURxRmkzdkdFVXdCZnhHaFdiMXo2eTRqX00?oc=5",
           "source_label": "에너지경제신문",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "11월까지 국세 454조 걷혔다…세수 전망치까지 24.7조 남아",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94UWpibjdXZWJrZElMdy1YSi1QTTRSZ05FLU1JS3BDS29RRkpMNmpZTUFVeGxDZHNpY2pPWnhXT3BiWjBtWFdBbHRhd3JNQ2c1Mm9DRjEwOW9EZ3VoQ2twc1d6XzYwV0xzdVE?oc=5",
-          "source_label": "금융소비자뉴스",
           "published": "2026-12-31"
         },
         {
@@ -214,18 +226,6 @@
           "published": "2026-12-31"
         },
         {
-          "title": "올해 11월까지 국세수입 453.9조원…전년比 100.3조원 증가",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yTkpycUZDdFI0aDRIdUQxYlJQdmN2LTFHbUExUVpnMjRkTk1CQzNqeHdhSmNZeTVYaFl2dmFlakxsSG9ZSDRiQ0YwVzZTRnc1My1xek11RXZxVnM5dTZGV1ZGMi1aYzVmX2c?oc=5",
-          "source_label": "Daily NTN",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "1~11월 국세 100조 더 걷혔다 … 법인세·증시 거래가 끌어올려",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxamFQTmtueThTcmFObVdhT3dDbjByOG8wcmhYVHNWUk14ajd0MEdybTZkN0lseGdNejVBMnJ2NHRuRHVtZ25wZGpxNXhMR0gwdlFWNnpEdDBVUGJfY3hWYk5LcmNXcWJfU1d5MzR6cXJIZ3BxUDJFNnpuMNIBgAFBVV95cUxQeU5yNVpuVUViX0RXVkM0VU9zeGY0aXkzc1ZyYTh2RXg3bWFQa3NXNE1laHUwR3RHZ2d1OG1ndndCeTBTUzkxNEZhd20zQzQ2YTA2dmVwd3hIbDk5Q0Q4SEFoUHFzUTNMaVE0ZmhBTWRvcHA1a1Q3Ykd2VDYtTkF3SA?oc=5",
-          "source_label": "뉴데일리 경제",
-          "published": "2026-12-31"
-        },
-        {
           "title": "11월까지 국세수입 453조9천억원…100조3천억원 증가",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kSlFseUwyWGVZbHN2c01PTVljbzZ0SXQyN0puQ2VVeEczWEt2R25GcnlsQXV2SnNQc3N4NlRmVHRDTzlZeHlPVUxZT19LaGYtVHJFbUsySk80TExleG93?oc=5",
           "source_label": "한국세정신문",
@@ -235,12 +235,6 @@
           "title": "올해 11월까지 국세 453.9조원 걷혀…작년보다 100조원 늘어",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWS19wcUxkTlNWM1cxd1UyOHFnWU9vQno5YkxTZEVCYVcxYXNFODNONTZ4WnBfTUw1Y0pDQWk2R0lPV0hoWU9qSHlhZHBTYjdsWmxGUk9DUlozbHfSAWBBVV95cUxNWnBobUFJVlBBS2RwQ19Za25CTVUxNUw1Rl9YRXY5dDN5bGJac2RsdlEyTEhsQXloa3d5QURpTjNXWWo4cDgydnJWTVRQVmNNeXUxcnQxMVd1ek0wakdqdkY?oc=5",
           "source_label": "연합뉴스",
-          "published": "2026-12-31"
-        },
-        {
-          "title": "11월까지 국세 100.3조원 더 걷혀…지난달 국세수입은 감소",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mUS00Tml6YkwxNWEyZGl4cW1lN2FZcFgtc2FOVk0ycEs0Y1RfbTRMTXV6dTljenQ0WFNRTW1vcXJkY2hhNGllelVrT3hhaThEeHhYVUVYWm1SMmlTQk5kcWVMTFpzMG1aZldGMTFkeFF0UQ?oc=5",
-          "source_label": "KB Think",
           "published": "2026-12-31"
         },
         {
@@ -914,6 +908,16 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UNDRVLVNlMmJYNVpfWVBDdlRVRy14SkMtV3N3a1NWeUMxUU44MUhQT3dOUERNOUFpVnRvcnFHdFN3SHcxbXpqTVFLVG14MUk?oc=5",
       "published": "2026-12-14",
       "published_at": "2026-12-14T08:00:00",
+      "summary": "",
+      "category": "세무"
+    },
+    {
+      "source": "gnews_세무",
+      "source_label": "주간조선",
+      "title": "초상집 DL, 불행 중 다행? 국세청 특별세무조사 사실상 빈손 종료",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jSUs2NzlkWmJNb3FJZjFXSHhGRkZueTVGWGExY21zLVYyeUJrTU5oNi1ibDNLclJ5bl9COXpiTXdwSnFpN0liX3pMRWlEeGxwUkJzSnpsUnNtV2F5MDJYV1U3Q2dEajBDVTNz?oc=5",
+      "published": "2026-12-13",
+      "published_at": "2026-12-13T08:00:00",
       "summary": "",
       "category": "세무"
     },
